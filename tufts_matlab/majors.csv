@@ -1,0 +1,22 @@
+major_id,weight,name,courses
+1,278.0,Psychology & brain science,34
+2,257.0,Computer science & data,132
+3,222.0,Biology & biochemistry,37
+4,224.0,Politics & international affairs,121
+5,210.0,Economics,38
+6,155.0,Visual arts & architecture,26
+7,127.0,"Health, child development & education",23
+8,88.0,"Literature, film & media",21
+9,74.0,Mechanical & general engineering,236
+10,69.0,Biomedical & chemical engineering,242
+11,66.0,Environmental & earth science,37
+12,72.0,Human factors,167
+13,35.0,Society & culture,17
+14,52.0,Mathematics,24
+15,50.0,History,33
+16,28.0,Physics,33
+17,35.0,Civil & environmental engineering,252
+18,33.0,Philosophy & religion,22
+19,32.0,Electrical & computer engineering,238
+20,22.0,Chemistry,48
+21,22.0,Performing arts,36

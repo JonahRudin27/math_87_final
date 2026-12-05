@@ -1,0 +1,194 @@
+room_id,b,capacity,general,room
+1,1,12,1,26 Winthrop St 101
+2,1,50,1,26 Winthrop St 113
+3,2,56,1,574 Boston Avenue 201
+4,2,36,1,574 Boston Avenue 202
+5,2,30,1,574 Boston Avenue 204
+6,2,16,1,574 Boston Avenue 206
+7,2,14,0,574 Boston Avenue 301
+8,2,14,0,574 Boston Avenue 302
+9,2,14,0,574 Boston Avenue 303
+10,2,20,1,574 Boston Avenue 316
+11,2,60,1,574 Boston Avenue 401
+12,2,45,1,574 Boston Avenue 404
+13,3,25,1,Aidekman Arts Center 009
+14,3,50,1,Aidekman Arts Center 012
+15,3,20,1,Aidekman Arts Center 013
+16,3,15,1,Aidekman Arts Center 021
+17,3,10,1,Aidekman Arts Center 027
+18,3,16,1,Aidekman Arts Center 1
+19,3,16,1,Aidekman Arts Center 75
+20,3,285,1,Aidekman Arts Center Cohen Au
+21,3,17,1,Aidekman Arts Ctr Costume Sho
+22,4,30,1,Anderson Wing TTC 022(Blake
+23,4,35,1,Anderson Wing TTC 108(Burden)
+24,4,48,1,Anderson Wing TTC 112(Nelson)
+25,4,70,1,Anderson Wing TTC 206
+26,4,40,1,Anderson Wing TTC 208
+27,4,30,1,Anderson Wing TTC 210
+28,4,40,1,Anderson Wing TTC 211
+29,4,39,1,Anderson Wing TTC 212
+30,4,35,1,Anderson Wing TTC 306
+31,4,38,1,Anderson Wing TTC 309
+32,4,35,1,Anderson Wing TTC 312
+33,4,20,1,Anderson Wing TTC Comp Lab318
+34,4,9,0,Anderson Wing TTC Lab 006
+35,4,8,0,Anderson Wing TTC Lab 019
+36,4,14,0,Anderson Wing TTC Lab 307
+37,5,50,1,Barnum Dana Complex 100 Rabb
+38,5,99,1,Barnum Dana Complex 104
+39,5,20,1,Barnum Dana Complex 200
+40,5,12,1,Barnum Dana Complex 204
+41,5,30,1,Barnum Dana Complex 208
+42,5,27,1,Barnum Dana Complex 216F
+43,5,15,1,Barnum Dana Complex 231
+44,5,15,0,Barnum Dana Complex LL01
+45,5,226,1,Barnum Dana Complex LL08
+46,5,17,1,Barnum Dana Complex LL26
+47,5,17,1,Barnum Dana Complex LL34
+48,6,123,1,Braker Hall 001
+49,6,35,1,Braker Hall 113
+50,6,35,1,Braker Hall 118
+51,6,42,1,Braker Hall 222
+52,6,30,1,Braker Hall 223
+53,6,26,1,Braker Hall 225
+54,6,35,1,Braker Hall 226
+55,7,25,1,Bromfield-Pearson 002
+56,7,22,1,Bromfield-Pearson 003
+57,7,16,1,Bromfield-Pearson 005
+58,7,16,1,Bromfield-Pearson 006
+59,7,24,1,Bromfield-Pearson 007
+60,8,60,1,Cabot Intercultural Ctr 205
+61,8,259,1,Cabot Intercultural Ctr ASEAN
+62,31,9,1,Dowling Hall 701A
+63,9,15,1,East Hall 015
+64,9,20,1,East Hall 016
+65,9,25,1,East Hall Lounge
+66,10,20,1,Eaton Hall 112
+67,10,24,1,Eaton Hall 170
+68,10,20,1,Eaton Hall 171
+69,10,45,1,Eaton Hall 201
+70,10,25,1,Eaton Hall 211
+71,10,30,1,Eaton Hall 215
+72,10,12,1,Eaton Hall 221
+73,10,35,1,Eaton Hall 225
+74,10,58,1,Eaton Hall 250
+75,10,24,1,Eaton Hall 273
+76,10,22,1,Eaton Hall 370
+77,10,24,1,Eaton Hall 371
+78,11,40,1,Eliot-Pearson 157
+79,11,12,1,Eliot-Pearson 163
+80,11,40,1,Eliot-Pearson Curriculum
+81,13,16,1,Granoff Music Center 038
+82,13,75,1,Granoff Music Center 075
+83,13,21,1,Granoff Music Center 085
+84,13,300,1,Granoff Music Center 120
+85,13,75,1,Granoff Music Center 155
+86,13,25,1,Granoff Music Center 251
+87,13,12,1,Granoff Music Center 252
+88,13,37,1,Granoff Music Center 271
+89,14,24,1,Halligan Hall 169
+90,14,24,1,Halligan Hall Adv EE Lab 267
+91,14,25,1,Halligan Hall Intro Lab 109
+92,15,30,1,Jackson Hall
+93,15,13,1,Jackson Hall 002B - Drama Lab
+94,15,12,0,Jackson Hall 004 Photo Lab
+95,15,39,1,Jackson Hall 006
+96,15,27,1,Jackson Hall 5
+97,15,21,1,Jackson Hall Dance Lab
+98,15,19,1,Jackson Hall Dance Studio
+99,16,24,1,Joyce Cummings Center 074
+100,16,31,1,Joyce Cummings Center 076
+101,16,40,1,Joyce Cummings Center 140
+102,16,85,1,Joyce Cummings Center 160
+103,16,80,1,Joyce Cummings Center 170
+104,16,84,1,Joyce Cummings Center 180
+105,16,30,1,Joyce Cummings Center 201
+106,16,12,0,Joyce Cummings Center 220
+107,16,30,1,Joyce Cummings Center 225
+108,16,25,1,Joyce Cummings Center 235
+109,16,25,0,Joyce Cummings Center 240
+110,16,40,1,Joyce Cummings Center 260
+111,16,47,1,Joyce Cummings Center 265
+112,16,164,1,Joyce Cummings Center 270
+113,16,48,1,Joyce Cummings Center 280
+114,16,31,1,Joyce Cummings Center 301
+115,16,31,1,Joyce Cummings Center 302
+116,16,31,1,Joyce Cummings Center 402
+117,16,40,1,Joyce Cummings Center 435
+118,16,30,1,Joyce Cummings Center 502
+119,16,30,1,Joyce Cummings Center 610
+120,16,35,1,Joyce Cummings Center 614
+121,17,86,1,Lane Hall 100
+122,17,30,1,Lane Hall 100A
+123,18,30,1,Lincoln-Filene Ctr 201
+124,19,26,1,Miner Hall 112
+125,19,12,1,Miner Hall 221
+126,19,40,1,Miner Hall 224
+127,19,30,1,Miner Hall 225
+128,20,40,1,Mugar Hall 200
+129,20,25,1,Mugar Hall 235
+130,21,10,1,Olin Language Arts Ctr 001
+131,21,20,1,Olin Language Arts Ctr 002
+132,21,16,1,Olin Language Arts Ctr 005
+133,21,15,1,Olin Language Arts Ctr 006
+134,21,25,1,Olin Language Arts Ctr 007
+135,21,30,1,Olin Language Arts Ctr 011
+136,21,40,1,Olin Language Arts Ctr 012
+137,21,16,1,Olin Language Arts Ctr 101
+138,21,18,1,Olin Language Arts Ctr 102
+139,21,16,1,Olin Language Arts Ctr 103
+140,21,16,1,Olin Language Arts Ctr 107
+141,21,20,1,Olin Language Arts Ctr 108
+142,21,16,1,Olin Language Arts Ctr 109
+143,21,16,1,Olin Language Arts Ctr 110
+144,21,14,1,Olin Language Arts Ctr 111
+145,21,16,1,Olin Language Arts Ctr 112
+146,21,17,1,Olin Language Arts Ctr 113
+147,21,19,1,Olin Language Arts Ctr 116
+148,21,16,1,Olin Language Arts Ctr 218
+149,21,10,0,Olin Language Arts Ctr 301
+150,21,16,1,Olin Language Arts Ctr 318
+151,21,12,1,Olin Language Arts Ctr 334
+152,30,15,1,Packard Hall Conference
+153,22,10,1,Paige Hall 007 Garden
+154,22,15,1,Paige Hall Conference 201
+155,22,75,1,Paige Hall Crane 113
+156,22,50,1,Paige Hall Terrace 010
+157,23,225,1,Pearson Hall 104
+158,23,78,1,Pearson Hall 106
+159,23,28,1,Pearson Hall 112
+160,23,14,0,Pearson Hall 200 - Chem Lab
+161,23,14,0,Pearson Hall 201 - Chem Lab
+162,23,12,0,Pearson Hall 204 - Chem Lab
+163,23,12,0,Pearson Hall 207A - Chem Lab
+164,23,24,0,Pearson Hall 210
+165,23,24,0,Pearson Hall 210C - Chem Lab
+166,29,17,1,Psychology Building 109
+167,29,17,1,Psychology Building 111
+168,29,17,1,Psychology Building 201
+169,29,17,1,Psychology Building 301
+170,4,20,1,Research Lab Wing TTC 027A
+171,4,20,1,Research Lab Wing TTC 027E
+172,4,30,0,Research Lab Wing TTC 029A
+173,4,30,1,Research Lab Wing TTC 029D
+174,4,20,1,Research Lab Wing TTC 120
+175,4,20,1,Research Lab Wing TTC 223
+176,4,15,1,Research Lab Wing TTC 327
+177,4,20,1,Research Lab Wing TTC 338
+178,4,25,1,Robinson Wing TCC 357
+179,4,160,1,Robinson Wing TTC 253
+180,24,12,0,Sci-Tech Ctr 120
+181,24,25,1,Sci-Tech Ctr 132
+182,24,18,1,Sci-Tech Ctr 134
+183,24,30,1,Sci-Tech Ctr 135
+184,24,65,1,Sci-Tech Ctr 136
+185,24,15,1,Sci-Tech Ctr 138
+186,24,18,0,Sci-Tech Ctr 252
+187,25,15,1,Tisch Library 103
+188,25,74,1,Tisch Library 304-Auditorium
+189,25,15,1,Tisch Library 310
+190,25,20,1,Tisch Library 314
+191,25,30,1,Tisch Library 316
+192,25,28,1,Tisch Library Data Lab
+193,33,31,1,Tisch Sports Multi-Purpose

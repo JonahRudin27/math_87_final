@@ -1,0 +1,1993 @@
+classes,start_min,end_min,mo,tu,we,th,fr,class_size,size_is_estimate,old_room,new_room,moved
+ENG-0010 01-LEC,810,960,0,0,1,0,0,10,0,26 Winthrop St 101,Lincoln-Filene Ctr 201,1
+CSHD-0285 01-LEC,800,980,0,1,0,0,0,7,0,26 Winthrop St 101,26 Winthrop St 101,0
+SPN-0002 K-LEC,720,770,0,1,0,1,1,12,1,26 Winthrop St 101,Packard Hall Conference,1
+HIST-0090 01-LEC,810,960,0,0,0,0,1,6,0,26 Winthrop St 113,26 Winthrop St 113,0
+ANTH-0012 01-LEC / WGSS-0012 01-LEC,630,705,0,1,0,1,0,42,1,26 Winthrop St 113,26 Winthrop St 113,0
+ANTH-0148 01-LEC / STS-0148 01-LEC / WGSS-0148 01-LEC,810,885,0,1,0,1,0,43,1,26 Winthrop St 113,26 Winthrop St 113,0
+HIST-0022 01-LEC,900,975,0,1,0,1,0,19,0,26 Winthrop St 113,Barnum Dana Complex 104,1
+ED-0130 01-LEC,800,980,1,0,0,0,0,27,0,26 Winthrop St 113,26 Winthrop St 113,0
+BIO-0004 01-LEC / OTS-0102 01-LEC,510,660,0,0,0,1,0,37,0,574 Boston Avenue 201,Granoff Music Center 075,1
+BIO-0004 01LA-LAB / OTS-0102 01LA-LAB,660,720,0,0,0,1,0,20,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+BIO-0004 01LB-LAB / OTS-0102 01LB-LAB,720,780,0,0,0,1,0,17,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+ENP-0105 01-LEC / OTS-0105 01-LEC,990,1170,0,0,0,1,0,56,0,574 Boston Avenue 201,Pearson Hall 106,1
+OTS-0207 01-LEC,810,990,0,0,1,0,0,38,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+OTS-0106 01-LEC,585,765,0,1,0,0,0,45,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+OTS-0202 01-LEC,780,960,0,1,0,0,0,43,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+OTS-0205 01-LEC,810,990,1,0,0,0,0,43,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+OTS-0226 01-LEC,510,690,1,0,1,0,0,40,0,574 Boston Avenue 201,574 Boston Avenue 201,0
+CSHD-0143 28-LEC,540,690,0,0,0,0,1,14,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+CEE-0154 02-LEC / CH-0114 02-LEC,810,960,0,0,0,0,1,27,0,574 Boston Avenue 202,Granoff Music Center 075,1
+PHY-0001 RI-RCT,900,950,0,0,0,1,0,25,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+ED-0285 02-LEC / HAA-0285 02-LEC / HIST-0285 02-LEC,1080,1260,0,0,0,1,0,24,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+PHY-0012 RA-RCT,900,950,0,1,0,0,0,19,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+PHY-0001 RA-RCT,1080,1130,0,1,0,0,0,24,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+PHY-0011 RC-RCT,1170,1220,0,1,0,0,0,25,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+AST-0031 01-LEC,540,615,0,1,0,1,0,12,0,574 Boston Avenue 202,Jackson Hall 5,1
+PHY-0068 01-LEC / PHY-0118 01-LEC,630,705,0,1,0,1,0,17,1,574 Boston Avenue 202,Granoff Music Center 085,1
+PHY-0145 01-LEC,720,795,0,1,0,1,0,17,1,574 Boston Avenue 202,Granoff Music Center 085,1
+CH-0130 01-LEC,810,885,0,1,0,1,0,10,0,574 Boston Avenue 202,Research Lab Wing TTC 327,1
+CSHD-0001 RA-RCT,990,1040,1,0,0,0,0,30,0,574 Boston Avenue 202,574 Boston Avenue 202,0
+BME-0215 01-LEC / PHY-0031 01-LEC / PHY-0115 01-LEC,540,615,1,0,1,0,0,36,1,574 Boston Avenue 202,Anderson Wing TTC 212,1
+CH-0001 01-LEC,630,705,1,0,1,0,0,29,0,574 Boston Avenue 202,Joyce Cummings Center 435,1
+PHY-0061 01-LEC,810,885,1,0,1,0,0,17,1,574 Boston Avenue 202,Research Lab Wing TTC 223,1
+CH-0001 02-LEC,1080,1155,1,0,1,0,0,30,0,574 Boston Avenue 202,Joyce Cummings Center 270,1
+MATH-0032 R05-RCT,630,705,0,0,0,0,1,15,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0001 RH-RCT,570,620,0,0,0,1,0,18,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0001 RE-RCT,990,1040,0,0,0,1,0,22,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RG-RCT,1170,1220,0,0,0,1,0,18,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RM-RCT,810,860,0,0,1,0,0,27,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0001 RG-RCT,900,950,0,0,1,0,0,24,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0012 RB-RCT,990,1040,0,0,1,0,0,25,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RH-RCT,1080,1130,0,0,1,0,0,29,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RF-RCT,1170,1220,0,0,1,0,0,26,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0001 RD-RCT,570,620,0,1,0,0,0,18,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RA-RCT,990,1040,0,1,0,0,0,27,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0011 RL-RCT,1080,1130,0,1,0,0,0,28,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+CH-0030 01-LEC,485,560,0,1,0,1,0,26,0,574 Boston Avenue 204,Anderson Wing TTC 210,1
+CH-0030 02-LEC,630,705,0,1,0,1,0,27,0,574 Boston Avenue 204,Anderson Wing TTC 108(Burden),1
+CS-0031 01-LEC,720,795,0,1,0,1,0,22,0,574 Boston Avenue 204,Aidekman Arts Center 009,1
+CH-0011 01-LEC,810,885,0,1,0,1,0,29,0,574 Boston Avenue 204,Anderson Wing TTC 212,1
+CH-0011 02-LEC,900,975,0,1,0,1,0,29,0,574 Boston Avenue 204,Anderson Wing TTC 212,1
+OTS-0234 01-LEC,840,960,1,0,0,0,0,2,0,574 Boston Avenue 204,574 Boston Avenue 204,0
+PHY-0042 01-LEC,630,705,1,0,1,0,0,17,1,574 Boston Avenue 204,Research Lab Wing TTC 338,1
+MATH-0034 R09-RCT,810,885,0,0,0,0,1,13,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+OTS-0219 LA-LAB,510,570,0,0,0,1,0,11,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+OTS-0219 LB-LAB,600,660,0,0,0,1,0,11,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+OTS-0219 LC-LAB,690,750,0,0,0,1,0,11,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+CH-0199 02-LEC,810,960,0,0,0,1,0,14,0,574 Boston Avenue 206,Research Lab Wing TTC 338,1
+MATH-0034 R06-RCT,990,1065,0,0,0,1,0,14,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+MATH-0034 R07-RCT,1080,1155,0,0,0,1,0,13,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+CH-0199 01-LEC,810,960,0,0,1,0,0,8,0,574 Boston Avenue 206,Joyce Cummings Center 301,1
+CH-0187 01-LEC,540,690,0,1,0,0,0,13,0,574 Boston Avenue 206,Research Lab Wing TTC 327,1
+CH-0188 01-SEM,810,960,0,1,0,0,0,14,0,574 Boston Avenue 206,Research Lab Wing TTC 027A,1
+OTS-0219 LD-LAB,510,570,1,0,0,0,0,10,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+CH-0183 01-LEC,810,960,1,0,0,0,0,15,0,574 Boston Avenue 206,Joyce Cummings Center 225,1
+OTS-0274 01-LEC,1050,1230,1,0,0,0,0,6,0,574 Boston Avenue 206,574 Boston Avenue 206,0
+PHY-0001 LW-LAB,810,960,0,0,0,0,1,13,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LY-LAB,975,1125,0,0,0,0,1,11,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLP-LAB,540,690,0,0,0,1,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LO-LAB,810,960,0,0,0,1,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LR-LAB,975,1125,0,0,0,1,0,13,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LU-LAB,1140,1290,0,0,0,1,0,13,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLE-LAB,540,690,0,0,1,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLH-LAB,810,960,0,0,1,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLJ-LAB,975,1125,0,0,1,0,0,13,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLM-LAB,1140,1290,0,0,1,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LI-LAB / PHY-0001 LJ-LAB,540,690,0,1,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LK-LAB / PHY-0001 LL-LAB,810,960,0,1,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLA-LAB,975,1125,0,1,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LLC-LAB,1140,1290,0,1,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LA-LAB / PHY-0001 LB-LAB,540,690,1,0,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LC-LAB / PHY-0001 LD-LAB,810,960,1,0,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LE-LAB / PHY-0001 LF-LAB,975,1125,1,0,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0001 LG-LAB / PHY-0001 LH-LAB,1140,1290,1,0,0,0,0,14,0,574 Boston Avenue 301,574 Boston Avenue 301,0
+PHY-0002 LG-LAB,540,690,0,0,0,1,0,11,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LH-LAB,810,960,0,0,0,1,0,13,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LI-LAB,1140,1290,0,0,0,1,0,11,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LD-LAB,540,690,0,0,1,0,0,13,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LE-LAB,810,960,0,0,1,0,0,12,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LF-LAB,975,1125,0,0,1,0,0,13,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LA-LAB,540,690,0,1,0,0,0,10,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LB-LAB,810,960,0,1,0,0,0,8,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0002 LC-LAB,975,1125,0,1,0,0,0,12,0,574 Boston Avenue 302,574 Boston Avenue 302,0
+PHY-0001 LX-LAB,810,960,0,0,0,0,1,13,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LZ-LAB,975,1125,0,0,0,0,1,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LM-LAB,540,690,0,0,0,1,0,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LP-LAB,810,960,0,0,0,1,0,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LS-LAB,975,1125,0,0,0,1,0,11,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LV-LAB,1140,1290,0,0,0,1,0,11,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLF-LAB,540,690,0,0,1,0,0,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLI-LAB,810,960,0,0,1,0,0,13,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLK-LAB,975,1125,0,0,1,0,0,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLN-LAB,1140,1290,0,0,1,0,0,11,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLB-LAB,975,1125,0,1,0,0,0,14,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+PHY-0001 LLD-LAB,1140,1290,0,1,0,0,0,13,0,574 Boston Avenue 303,574 Boston Avenue 303,0
+CSHD-0066 01-LEC / CVS-0143 01-LEC,900,975,0,1,0,1,0,9,0,574 Boston Avenue 316,574 Boston Avenue 316,0
+PHY-0268 01-LEC,540,615,1,0,1,0,0,17,1,574 Boston Avenue 316,574 Boston Avenue 316,0
+ENP-0130 01-LEC / PSY-0130 01-LEC,540,690,0,0,0,0,1,45,1,574 Boston Avenue 401,Eaton Hall 250,1
+PHY-0103 01-LEC,720,795,0,0,0,0,1,17,1,574 Boston Avenue 401,574 Boston Avenue 401,0
+PHY-0107 01-LEC,870,990,0,0,0,0,1,17,1,574 Boston Avenue 401,574 Boston Avenue 401,0
+OTS-0229 LA-LAB,480,590,0,0,0,1,0,19,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+OTS-0229 LB-LAB,600,710,0,0,0,1,0,19,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+ED-0285 01-LEC / HAA-0285 01-LEC / HIST-0285 01-LEC,1080,1260,0,0,0,1,0,26,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+OTS-0242 01-LEC,540,720,0,0,1,0,0,43,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+PHY-0013 RC-RCT,1080,1130,0,0,1,0,0,23,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+OTS-0229 01-LEC,480,690,0,1,0,0,0,38,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+PSY-0111 01-LEC,1110,1260,0,1,0,0,0,17,1,574 Boston Avenue 401,Research Lab Wing TTC 120,1
+ES-0008 01-LEC,720,795,0,1,0,1,0,39,0,574 Boston Avenue 401,Anderson Wing TTC 211,1
+PHY-0013 01-LEC,810,885,0,1,0,1,0,46,0,574 Boston Avenue 401,Aidekman Arts Center 012,1
+ENP-0193 01-LEC,990,1065,0,1,0,1,0,29,0,574 Boston Avenue 401,Anderson Wing TTC 022(Blake,1
+OTS-0219 01-LEC,585,705,1,0,0,0,0,43,0,574 Boston Avenue 401,574 Boston Avenue 401,0
+PHY-0107 01-LEC,990,1080,1,0,0,0,0,17,1,574 Boston Avenue 401,574 Boston Avenue 401,0
+BME-0010 01-LEC,810,885,1,0,1,0,0,50,0,574 Boston Avenue 401,Paige Hall Terrace 010,1
+PHY-0006 01-LEC,900,975,1,0,1,0,0,16,0,574 Boston Avenue 401,Anderson Wing TTC Comp Lab318,1
+EM-0293 26-SEM,540,720,0,0,0,0,1,12,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+DATA-0200 LA-LAB,1095,1170,0,0,0,1,0,15,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+CH-0140 01-INT,495,560,0,0,1,0,0,26,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+PHY-0011 RE-RCT,570,620,0,0,1,0,0,27,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+PSY-0115 01-LEC / PSY-0215 01-LEC,810,960,0,0,1,0,0,17,1,574 Boston Avenue 404,Eaton Hall 273,1
+PHY-0011 RJ-RCT,1020,1070,0,0,1,0,0,28,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+PHY-0001 RC-RCT,1080,1130,0,0,1,0,0,20,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+PHY-0013 RA-RCT,1080,1130,0,1,0,0,0,23,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+AST-0191 01-LEC,540,615,0,1,0,1,0,8,0,574 Boston Avenue 404,Aidekman Arts Center 027,1
+CH-0002 01-LEC,630,705,0,1,0,1,0,43,0,574 Boston Avenue 404,Anderson Wing TTC 112(Nelson),1
+CH-0002 02-LEC,720,795,0,1,0,1,0,44,0,574 Boston Avenue 404,Anderson Wing TTC 112(Nelson),1
+AAST-0062 01-LEC / CSHD-0062 01-LEC / LST-0062 01-LEC,810,885,0,1,0,1,0,41,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+CHBE-0039 01-LEC,900,975,0,1,0,1,0,31,0,574 Boston Avenue 404,Pearson Hall 104,1
+DATA-0200 01-LEC,990,1065,0,1,0,1,0,15,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+OTS-0210 01-LEC,810,990,1,0,0,0,0,38,0,574 Boston Avenue 404,574 Boston Avenue 404,0
+ME-0020 01-LEC,630,705,1,0,1,0,0,41,0,574 Boston Avenue 404,Joyce Cummings Center 170,1
+CHEM-0010 04-LEC,810,860,0,0,0,0,1,4,0,Aidekman Arts Center 009,Aidekman Arts Center 009,0
+CS-0160 RG-RCT,990,1065,0,0,0,1,0,12,0,Aidekman Arts Center 009,Aidekman Arts Center 009,0
+EC-0005 RL-RCT,990,1040,0,1,0,0,0,25,0,Aidekman Arts Center 009,Aidekman Arts Center 009,0
+LST-0051 01-LEC / TPS-0016 01-LEC,630,705,0,1,0,1,0,21,1,Aidekman Arts Center 009,574 Boston Avenue 204,1
+FMS-0118 01-LEC / REL-0103 01-LEC,810,885,0,1,0,1,0,17,1,Aidekman Arts Center 009,Mugar Hall 200,1
+TPS-0058 01-LEC,540,615,1,0,1,0,0,17,1,Aidekman Arts Center 009,Aidekman Arts Center 009,0
+TPS-0058 02-LEC,630,705,1,0,1,0,0,17,1,Aidekman Arts Center 009,Aidekman Arts Center 009,0
+TPS-0001 01-LEC,900,975,1,0,1,0,0,17,1,Aidekman Arts Center 009,Tisch Sports Multi-Purpose,1
+CHEM-0043 RU-RCT,660,710,0,0,0,0,1,25,0,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+PS-0011 RF-RCT,810,860,0,0,0,0,1,19,1,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+CHEM-0001 RQ-RCT,990,1045,0,0,0,1,0,30,0,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+PHY-0012 RC-RCT,990,1040,0,1,0,0,0,17,0,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+ENV-0001 01-LEC,540,615,0,1,0,1,0,38,0,Aidekman Arts Center 012,Anderson Wing TTC 309,1
+ENV-0006 01-LEC,630,705,0,1,0,1,0,33,0,Aidekman Arts Center 012,Anderson Wing TTC 208,1
+TPS-0093 02-LEC,720,795,0,1,0,1,0,17,1,Aidekman Arts Center 012,Eaton Hall 211,1
+FMS-0045 01-LEC / HIST-0039 01-LEC / JS-0025 01-LEC / TPS-0025 01-LEC / TPS-0125 01-LEC,810,885,0,1,0,1,0,29,1,Aidekman Arts Center 012,Barnum Dana Complex LL08,1
+PE-0131 02-LEC / UCOE-CPE131 02-LEC,1080,1320,0,1,0,1,0,37,1,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+HAA-0006 01-LEC,540,615,1,0,1,0,0,38,0,Aidekman Arts Center 012,Paige Hall Terrace 010,1
+EE-0020 02-LEC,630,705,1,0,1,0,0,41,0,Aidekman Arts Center 012,Anderson Wing TTC 112(Nelson),1
+TPS-0057 01-LEC,810,885,1,0,1,0,0,17,1,Aidekman Arts Center 012,Sci-Tech Ctr 132,1
+ENV-0009 01-LEC,900,975,1,0,1,0,0,49,0,Aidekman Arts Center 012,Joyce Cummings Center 160,1
+PE-0131 01-LEC / UCOE-CPE131 01-LEC,1080,1320,1,0,1,0,0,31,1,Aidekman Arts Center 012,Aidekman Arts Center 012,0
+UEP-0279 01-LEC,540,690,0,0,0,0,1,17,1,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+MATH-0042 R08-RCT,990,1065,0,0,0,1,0,20,0,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+MATH-0032 R19-RCT,1080,1155,0,0,0,1,0,16,0,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+TPS-0002 01-LEC,630,705,0,1,0,1,0,17,1,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+ENG-0001 32-LEC,810,885,1,0,1,0,0,15,0,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+TPS-0012 01-LEC,900,975,1,0,1,0,0,17,1,Aidekman Arts Center 013,Aidekman Arts Center 013,0
+MUS-0071 02-LEC / MUS-0071 NC2-LEC,1110,1290,0,0,1,0,0,11,0,Aidekman Arts Center 021,Cabot Intercultural Ctr 205,1
+MUS-0071 01-LEC / MUS-0071 NC-LEC,1110,1290,1,0,0,0,0,8,0,Aidekman Arts Center 021,Jackson Hall,1
+MUS-0087 01-LEC / MUS-0087 NC-LEC,1110,1260,0,1,0,0,0,7,0,Aidekman Arts Center 027,Pearson Hall 106,1
+HAA-0001 RE-RCT,990,1045,0,0,0,1,0,14,0,Aidekman Arts Center 1,Aidekman Arts Center 1,0
+HAA-0001 RD-RCT,1080,1130,0,0,1,0,0,14,0,Aidekman Arts Center 1,Aidekman Arts Center 1,0
+HAA-0001 RB-RCT,570,620,0,1,0,0,0,16,0,Aidekman Arts Center 1,Aidekman Arts Center 1,0
+HAA-0090 01-LEC,810,960,0,1,0,0,0,12,0,Aidekman Arts Center 1,Lincoln-Filene Ctr 201,1
+HAA-0001 RC-RCT,990,1040,0,1,0,0,0,13,0,Aidekman Arts Center 1,Aidekman Arts Center 1,0
+HAA-0001 RA-RCT,1080,1130,1,0,0,0,0,12,0,Aidekman Arts Center 1,Aidekman Arts Center 1,0
+MUS-0097 01-LEC / TPS-0055 01-LEC,630,705,0,1,0,1,0,16,1,Aidekman Arts Center 75,Aidekman Arts Center 009,1
+TPS-0045 01-LEC,720,795,0,1,0,1,0,16,1,Aidekman Arts Center 75,Aidekman Arts Center 75,0
+TPS-0145 01-LEC,800,980,1,0,0,0,0,16,1,Aidekman Arts Center 75,Aidekman Arts Center 75,0
+TPS-0155 01-LEC,600,705,1,0,1,0,0,16,1,Aidekman Arts Center 75,Aidekman Arts Center 75,0
+CHEM-0053 01-LEC,630,705,0,0,0,0,1,276,0,Aidekman Arts Center Cohen Au,Granoff Music Center 120,1
+BIO-0152 RA-RCT,900,975,0,0,1,0,0,113,0,Aidekman Arts Center Cohen Au,Aidekman Arts Center Cohen Au,0
+BIO-0013 02-LEC,540,615,0,1,0,1,0,280,0,Aidekman Arts Center Cohen Au,Granoff Music Center 120,1
+BIO-0013 01-LEC,630,705,0,1,0,1,0,283,0,Aidekman Arts Center Cohen Au,Aidekman Arts Center Cohen Au,0
+PSY-0001 01-LEC,810,885,0,1,0,1,0,17,1,Aidekman Arts Center Cohen Au,Research Lab Wing TTC 027E,1
+CHEM-0051 01-LEC,720,770,0,1,0,1,1,279,0,Aidekman Arts Center Cohen Au,Granoff Music Center 120,1
+CHEM-0001 01-LEC,540,615,1,0,1,0,0,199,0,Aidekman Arts Center Cohen Au,Pearson Hall 104,1
+CVS-0035 01-LEC / PSY-0013 01-LEC,630,705,1,0,1,0,0,147,1,Aidekman Arts Center Cohen Au,Barnum Dana Complex LL08,1
+HIST-0053 01-LEC / HIST-0253 01-IND,810,885,1,0,1,0,0,189,0,Aidekman Arts Center Cohen Au,Aidekman Arts Center Cohen Au,0
+CLS-0039 01-LEC / HIST-0058 01-LEC / HIST-0258 01-IND / MDVL-0058 01-LEC,990,1065,1,0,1,0,0,196,0,Aidekman Arts Center Cohen Au,Aidekman Arts Center Cohen Au,0
+TPS-0065 01-LEC,800,980,0,0,0,0,1,17,1,Aidekman Arts Ctr Costume Sho,Aidekman Arts Ctr Costume Sho,0
+TPS-0073 01-LEC / TPS-0173 01-LEC,800,980,0,0,0,1,0,17,1,Aidekman Arts Ctr Costume Sho,Aidekman Arts Ctr Costume Sho,0
+ME-0035 01-LEC,630,705,1,0,1,0,0,29,0,Anderson Wing TTC 022(Blake,Anderson Wing TTC 211,1
+EN-0003 07-LEC,540,590,0,0,0,0,1,30,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+EN-0003 08-LEC,630,680,0,0,0,0,1,30,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+EN-0003 09-LEC,720,770,0,0,0,0,1,30,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+BIO-0197 01-LEC,810,885,0,0,0,0,1,19,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+EN-0003 05-LEC,1080,1130,0,0,1,0,0,29,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+EN-0003 06-LEC,1170,1220,0,0,1,0,0,13,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+EN-0001 03-LEC,1080,1260,0,1,0,0,0,30,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+CEE-0246 01-LEC,540,615,0,1,0,1,0,4,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0193 03-LEC,630,705,0,1,0,1,0,32,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 309,1
+ME-0074 01-LEC,720,795,0,1,0,1,0,34,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0074 02-LEC,810,885,0,1,0,1,0,35,0,Anderson Wing TTC 108(Burden),Miner Hall 224,1
+ME-0074 03-LEC,900,975,0,1,0,1,0,35,0,Anderson Wing TTC 108(Burden),Aidekman Arts Center Cohen Au,1
+ES-0005 01-LEC,990,1065,0,1,0,1,0,20,0,Anderson Wing TTC 108(Burden),Jackson Hall Dance Lab,1
+ACL-0015 01-LEC,720,795,1,0,0,0,0,21,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0140 01-LEC,630,705,1,0,1,0,0,26,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0120 01-LEC,810,885,1,0,1,0,0,13,0,Anderson Wing TTC 108(Burden),Bromfield-Pearson 006,1
+ME-0102 01-LEC,900,975,1,0,1,0,0,32,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0140 02-LEC,990,1065,1,0,1,0,0,35,0,Anderson Wing TTC 108(Burden),Anderson Wing TTC 108(Burden),0
+ME-0291 02-LEC,630,705,0,0,0,0,1,33,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+EC-0011 RI-RCT,720,770,0,0,0,0,1,20,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+CS-0123 LA-LAB,900,975,0,0,0,0,1,11,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+MATH-0070 R06-RCT,990,1065,0,0,0,1,0,17,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+CEE-0143 01-LEC / CHBE-0143 01-LEC,1080,1260,0,0,0,1,0,8,0,Anderson Wing TTC 112(Nelson),Granoff Music Center 252,1
+EM-0204 02-LEC / TML-0204 02-LEC,1080,1260,0,0,1,0,0,17,1,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+EN-0003 01-LEC,990,1040,0,1,0,0,0,30,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+EN-0003 02-LEC,1080,1130,0,1,0,0,0,29,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+EN-0003 03-LEC,1170,1220,0,1,0,0,0,17,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+MATH-0190 01-LEC,540,615,0,1,0,1,0,18,0,Anderson Wing TTC 112(Nelson),Granoff Music Center 251,1
+EE-0018 01-LEC / EE-0135 01-LEC,630,705,0,1,0,1,0,22,0,Anderson Wing TTC 112(Nelson),Bromfield-Pearson 007,1
+BIO-0103 A-LEC,720,795,0,1,0,1,0,44,0,Anderson Wing TTC 112(Nelson),Granoff Music Center 075,1
+CEE-0006 01-LEC / CH-0116 01-LEC,810,885,0,1,0,1,0,46,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+BIO-0112 01-LEC,900,975,0,1,0,1,0,48,0,Anderson Wing TTC 112(Nelson),Granoff Music Center 075,1
+EC-0012 RA-RCT,1080,1130,1,0,0,0,0,24,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+CEE-0032 01-LEC,540,615,1,0,1,0,0,27,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+ME-0020 03-LEC,630,705,1,0,1,0,0,46,0,Anderson Wing TTC 112(Nelson),Joyce Cummings Center 280,1
+ENV-0011 01-LEC / UEP-0011 01-LEC,810,885,1,0,1,0,0,35,1,Anderson Wing TTC 112(Nelson),Joyce Cummings Center 140,1
+ES-0004 02-LEC,900,975,1,0,1,0,0,39,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 112(Nelson),0
+ES-0004 01-LEC,990,1065,1,0,1,0,0,38,0,Anderson Wing TTC 112(Nelson),Anderson Wing TTC 309,1
+EE-0097 01-LEC,720,795,0,0,0,0,1,64,0,Anderson Wing TTC 206,Granoff Music Center 075,1
+EE-0097 LA-LAB,795,885,0,0,0,0,1,64,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+EC-0060 RF-RCT,990,1040,0,0,0,1,0,20,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+CS-0170 RB-RCT / MATH-0191 RB-RCT,810,885,0,0,1,0,0,30,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+ES-0085 BME-LEC / ES-0085 CEE-LEC / ES-0085 CS-LEC / ES-0085 EE-LEC / ES-0085 ME-LEC,900,975,0,0,1,0,0,53,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+CSHD-0202 01-LEC / CSHD-0243 02-LEC,990,1140,0,1,0,0,0,48,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+ES-0015 01-LEC,540,615,0,1,0,1,0,53,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+BME-0045 01-LEC,630,705,0,1,0,1,0,50,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+ME-0020 02-LEC,720,795,0,1,0,1,0,41,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+ES-0055 01-LEC,900,975,0,1,0,1,0,39,0,Anderson Wing TTC 206,Aidekman Arts Center 012,1
+ENT-0101 01-LEC,800,980,1,0,0,0,0,30,0,Anderson Wing TTC 206,Anderson Wing TTC 206,0
+MATH-0136 01-LEC,540,615,1,0,1,0,0,35,0,Anderson Wing TTC 206,Anderson Wing TTC 108(Burden),1
+BME-0033 01-LEC,990,1065,1,0,1,0,0,57,0,Anderson Wing TTC 206,Joyce Cummings Center 160,1
+EE-0125 01-LEC / ME-0136 01-LEC,1080,1155,1,0,1,0,0,34,0,Anderson Wing TTC 206,Anderson Wing TTC 208,1
+BIO-0142 01-LEC / ENV-0142 01-LEC,630,680,1,0,1,0,1,41,0,Anderson Wing TTC 206,Joyce Cummings Center 160,1
+MATH-0032 R02-RCT,630,705,0,0,0,0,1,16,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+EC-0005 RH-RCT,720,770,0,0,0,0,1,24,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+EN-0003 10-LEC,810,860,0,0,0,0,1,30,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+EN-0003 11-LEC,870,920,0,0,0,0,1,29,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+EN-0003 12-LEC,930,980,0,0,0,0,1,29,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+BIO-0049 R-RCT,990,1045,0,0,0,1,0,31,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+BIO-0132 RB-RCT,1080,1200,0,0,0,1,0,38,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+EC-0014 RA-RCT,990,1040,0,0,1,0,0,24,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+CEE-0132 01-LEC / DS-0143 01-LEC / ME-0173 01-LEC,990,1155,0,1,0,0,0,16,0,Anderson Wing TTC 208,Jackson Hall,1
+ES-0056 01-LEC,540,615,0,1,0,1,0,33,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+CEE-0022 01-LEC,630,705,0,1,0,1,0,27,0,Anderson Wing TTC 208,Jackson Hall 5,1
+EN-0001 19-LEC,720,795,0,1,0,1,0,24,0,Anderson Wing TTC 208,Joyce Cummings Center 301,1
+BIO-0156 01-LEC,810,885,0,1,0,1,0,15,0,Anderson Wing TTC 208,Granoff Music Center 038,1
+ME-0030 02-LEC,540,615,1,0,1,0,0,30,0,Anderson Wing TTC 208,Anderson Wing TTC 210,1
+ME-0030 03-LEC,630,705,1,0,1,0,0,31,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+ME-0030 01-LEC,810,885,1,0,1,0,0,31,0,Anderson Wing TTC 208,Anderson Wing TTC 208,0
+CEE-0106 01-LEC / ME-0178 01-LEC,900,975,1,0,1,0,0,13,0,Anderson Wing TTC 208,Granoff Music Center 085,1
+EE-0170 01-LEC,1080,1155,1,0,1,0,0,19,0,Anderson Wing TTC 208,Granoff Music Center 155,1
+EN-0001 09-LEC,540,690,0,0,0,0,1,25,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ME-0010 L4-LAB,720,795,0,0,0,0,1,29,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ENP-0264 01-LEC,1110,1260,0,0,1,0,0,6,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+EN-0001 18-LEC,630,705,0,1,0,0,0,7,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ME-0010 01-LEC,720,795,0,1,0,1,0,26,0,Anderson Wing TTC 210,Miner Hall 225,1
+ME-0010 02-LEC,810,885,0,1,0,1,0,29,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ME-0101 01-LEC,900,975,0,1,0,1,0,16,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ME-0158 01-LEC,990,1065,0,1,0,1,0,5,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+ES-0005 RA-RCT,1170,1245,1,0,0,0,0,20,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+CEE-0123 01-LEC,540,615,1,0,1,0,0,6,0,Anderson Wing TTC 210,Anderson Wing TTC Comp Lab318,1
+CEE-0293 01-LEC,630,705,1,0,1,0,0,8,0,Anderson Wing TTC 210,Eaton Hall 171,1
+ME-0193 01-LEC,810,885,1,0,1,0,0,16,0,Anderson Wing TTC 210,Granoff Music Center 271,1
+ME-0030 04-LEC,900,975,1,0,1,0,0,19,0,Anderson Wing TTC 210,Research Lab Wing TTC 223,1
+ENP-0114 01-LEC,990,1065,1,0,1,0,0,28,0,Anderson Wing TTC 210,Anderson Wing TTC 210,0
+CS-0153 01-LEC,540,720,0,0,0,0,1,9,0,Anderson Wing TTC 211,Granoff Music Center 252,1
+EC-0011 RJ-RCT,810,860,0,0,0,0,1,21,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+MATH-0002 04-LEC,1080,1130,0,0,0,1,0,18,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+ES-0056 RA-RCT,1170,1245,0,0,0,1,0,33,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+CS-0170 RE-RCT / MATH-0191 RE-RCT,1080,1155,0,0,1,0,0,12,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+EM-0295 01-SEM,1080,1170,0,1,0,0,0,12,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+ME-0051 01-LEC,540,615,0,1,0,1,0,20,0,Anderson Wing TTC 211,Jackson Hall,1
+ME-0051 02-LEC,630,705,0,1,0,1,0,37,0,Anderson Wing TTC 211,Miner Hall 224,1
+ME-0051 03-LEC,720,795,0,1,0,1,0,37,0,Anderson Wing TTC 211,Anderson Wing TTC 208,1
+ME-0041 02-LEC,810,885,0,1,0,1,0,38,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+ME-0010 04-LEC,900,975,0,1,0,1,0,34,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+EE-0105 01-LEC,990,1065,0,1,0,1,0,17,0,Anderson Wing TTC 211,Jackson Hall Dance Studio,1
+EXP-0013 F-LEC,1080,1230,1,0,0,0,0,13,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+ME-0134 01-LEC,540,615,1,0,1,0,0,23,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+ME-0041 03-LEC,630,705,1,0,1,0,0,28,0,Anderson Wing TTC 211,Joyce Cummings Center 302,1
+ME-0041 01-LEC,810,885,1,0,1,0,0,34,0,Anderson Wing TTC 211,Anderson Wing TTC 211,0
+CS-0123 01-LEC,900,975,1,0,1,0,0,11,0,Anderson Wing TTC 211,Research Lab Wing TTC 327,1
+CEE-0242 01-LEC,990,1065,1,0,1,0,0,6,0,Anderson Wing TTC 211,26 Winthrop St 101,1
+DATA-0100 LA-LAB,540,615,0,0,0,0,1,15,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+ME-0010 L3-LAB,630,705,0,0,0,0,1,29,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+UEP-0264 01-LEC,720,870,0,0,0,0,1,17,1,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+LEAD-0214 01-LEC / UEP-0285 01-LEC,810,960,0,0,1,0,0,24,1,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+EN-0003 04-LEC,990,1040,0,0,1,0,0,30,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+DATA-0100 01-LEC,540,615,0,1,0,1,0,15,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+ME-0010 03-LEC,630,705,0,1,0,1,0,39,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+CEE-0159 01-LEC,720,795,0,1,0,1,0,7,0,Anderson Wing TTC 212,Jackson Hall Dance Lab,1
+UEP-0194 05-LEC,810,885,0,1,0,1,0,17,1,Anderson Wing TTC 212,Aidekman Arts Center 013,1
+CS-0039 01-LEC,990,1065,0,1,0,1,0,9,0,Anderson Wing TTC 212,Aidekman Arts Center 027,1
+EE-0129 01-LEC,1080,1155,0,1,0,1,0,26,0,Anderson Wing TTC 212,Granoff Music Center 271,1
+BIO-0185 01-LEC / ENV-0182 01-LEC,800,980,1,0,0,0,0,14,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+EC-0018 01-LEC / EC-0019 01-LEC,630,705,1,0,1,0,0,35,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+BIO-0196 23-LEC,1080,1155,1,0,1,0,0,9,0,Anderson Wing TTC 212,Anderson Wing TTC 212,0
+MATH-0135 R02-RCT,630,680,0,0,0,0,1,10,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+EE-0193 06-LEC,840,990,0,0,0,0,1,8,0,Anderson Wing TTC 306,Granoff Music Center 038,1
+UEP-0243 01-SEM,630,705,0,0,1,0,0,6,1,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+EC-0012 RB-RCT,1080,1130,0,0,1,0,0,24,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+CEE-0092 01-LEC,1170,1215,0,1,0,0,0,12,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+CEE-0251 01-LEC / CH-0191 01-LEC,540,615,0,1,0,1,0,28,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+ENP-0064 01-LEC,630,705,0,1,0,1,0,28,0,Anderson Wing TTC 306,Jackson Hall,1
+ME-0140 03-LEC,720,795,0,1,0,1,0,24,0,Anderson Wing TTC 306,Tisch Library 316,1
+CEE-0025 01-LEC,810,885,0,1,0,1,0,9,0,Anderson Wing TTC 306,Aidekman Arts Center 027,1
+CEE-0201 01-LEC,900,975,0,1,0,1,0,12,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+CSHD-0124 01-LEC,990,1065,0,1,0,1,0,15,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+CSHD-0124 02-LEC,1080,1155,0,1,0,1,0,16,0,Anderson Wing TTC 306,Anderson Wing TTC 306,0
+CEE-0245 01-LEC,540,615,1,0,1,0,0,3,0,Anderson Wing TTC 306,Aidekman Arts Center 013,1
+CS-0045 01-LEC / EE-0025 01-LEC,810,885,1,0,1,0,0,31,0,Anderson Wing TTC 306,Anderson Wing TTC 108(Burden),1
+CEE-0154 03-LEC / CH-0114 03-LEC,900,975,1,0,1,0,0,27,0,Anderson Wing TTC 306,Joyce Cummings Center 435,1
+EN-0001 26-LEC,990,1065,1,0,1,0,0,25,0,Anderson Wing TTC 306,Joyce Cummings Center 265,1
+BIO-0196 20-LEC,1080,1230,0,0,1,0,0,21,0,Anderson Wing TTC 309,Anderson Wing TTC 309,0
+MATH-0145 02-LEC,540,615,0,1,0,1,0,18,0,Anderson Wing TTC 309,Aidekman Arts Center 013,1
+BIO-0012 01-LEC,630,705,0,1,0,1,0,37,0,Anderson Wing TTC 309,Granoff Music Center 271,1
+ENP-0161 01-LEC,720,795,0,1,0,1,0,35,0,Anderson Wing TTC 309,Anderson Wing TTC 309,0
+ENP-0162 01-LEC,810,885,0,1,0,1,0,31,0,Anderson Wing TTC 309,Anderson Wing TTC 309,0
+ENP-0164 01-LEC,900,975,0,1,0,1,0,33,0,Anderson Wing TTC 309,Granoff Music Center 271,1
+CSHD-0125 01-LEC,990,1065,0,1,0,1,0,13,0,Anderson Wing TTC 309,Anderson Wing TTC 309,0
+CSHD-0125 02-LEC,1080,1155,0,1,0,1,0,5,0,Anderson Wing TTC 309,Anderson Wing TTC 309,0
+ENP-0166 01-LEC,630,705,1,0,1,0,0,12,0,Anderson Wing TTC 309,Research Lab Wing TTC 327,1
+ENV-0025 CE-LEC / ES-0025 01-LEC,810,885,1,0,1,0,0,24,0,Anderson Wing TTC 309,Joyce Cummings Center 402,1
+ES-0018 01-LEC,990,1065,1,0,1,0,0,29,0,Anderson Wing TTC 309,Anderson Wing TTC 306,1
+MATH-0145 R01-RCT,630,680,0,0,0,0,1,26,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+UEP-0280 01-SEM,1080,1260,0,0,0,1,0,6,1,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+CEE-0212 01-LEC,540,615,0,1,0,1,0,4,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+ME-0154 01-LEC,630,705,0,1,0,1,0,30,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+ME-0130 01-LEC,720,795,0,1,0,1,0,31,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+CHBE-0111 01-LEC / ME-0150 01-LEC,810,885,0,1,0,1,0,12,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+CSHD-0126 01-LEC,900,975,0,1,0,1,0,16,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+CSHD-0126 02-LEC,990,1065,0,1,0,1,0,16,0,Anderson Wing TTC 312,Joyce Cummings Center 435,1
+EN-0001 27-LEC,540,615,1,0,1,0,0,20,0,Anderson Wing TTC 312,574 Boston Avenue 202,1
+CEE-0057 01-LEC,630,705,1,0,1,0,0,29,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+MATH-0190 03-LEC,810,885,1,0,1,0,0,4,0,Anderson Wing TTC 312,Anderson Wing TTC 312,0
+EN-0001 15-LEC,900,975,1,0,1,0,0,24,0,Anderson Wing TTC 312,Barnum Dana Complex LL08,1
+CHBE-0114 01-LEC / ME-0114 01-LEC / MSE-0171 01-LEC,990,1065,1,0,1,0,0,20,0,Anderson Wing TTC 312,Research Lab Wing TTC 120,1
+ENV-0100 01-LEC,1080,1155,1,0,1,0,0,24,0,Anderson Wing TTC 312,Joyce Cummings Center 160,1
+ES-0018 LA-LAB,810,885,0,1,0,0,0,19,0,Anderson Wing TTC Comp Lab318,Anderson Wing TTC Comp Lab318,0
+ES-0018 LC-LAB,900,975,0,1,0,0,0,3,0,Anderson Wing TTC Comp Lab318,Anderson Wing TTC Comp Lab318,0
+ES-0018 LB-LAB,1170,1245,0,1,0,0,0,7,0,Anderson Wing TTC Comp Lab318,Anderson Wing TTC Comp Lab318,0
+CEE-0152 01-LEC,810,885,1,0,1,0,0,13,0,Anderson Wing TTC Comp Lab318,Research Lab Wing TTC 327,1
+CEE-0042 LB-LAB,540,690,0,0,0,0,1,9,0,Anderson Wing TTC Lab 006,Anderson Wing TTC Lab 006,0
+CEE-0042 LA-LAB,810,960,0,0,0,1,0,9,0,Anderson Wing TTC Lab 006,Anderson Wing TTC Lab 006,0
+CEE-0042 LC-LAB,1080,1260,0,0,0,1,0,8,0,Anderson Wing TTC Lab 006,Anderson Wing TTC Lab 006,0
+CEE-0034 LB-LAB,510,690,0,0,0,0,1,6,0,Anderson Wing TTC Lab 019,Anderson Wing TTC Lab 019,0
+CEE-0034 LA-LAB,800,980,0,0,0,0,1,5,0,Anderson Wing TTC Lab 019,Anderson Wing TTC Lab 019,0
+CEE-0022 LA-LAB,810,960,0,1,0,0,0,14,0,Anderson Wing TTC Lab 307,Anderson Wing TTC Lab 307,0
+CEE-0022 LB-LAB,1110,1260,0,1,0,0,0,13,0,Anderson Wing TTC Lab 307,Anderson Wing TTC Lab 307,0
+CVS-0083A 01-LEC,540,690,0,0,0,0,1,20,0,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0099 02-INT / SPN-0191 D-LEC,720,810,0,0,0,0,1,26,1,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0084 01-LEC,720,795,0,0,1,0,0,25,0,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0099 01-INT,990,1080,0,0,1,0,0,5,0,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0150 01-LEC,810,885,0,1,0,1,0,5,0,Barnum Dana Complex 100 Rabb,Joyce Cummings Center 302,1
+CVS-0081 01-LEC,900,975,0,1,0,1,0,8,0,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0150 03-LEC,900,975,1,0,0,0,0,16,0,Barnum Dana Complex 100 Rabb,Barnum Dana Complex 100 Rabb,0
+CVS-0020 01-LEC / PHIL-0020 01-LEC / PS-0020 01-LEC,630,705,1,0,1,0,0,46,1,Barnum Dana Complex 100 Rabb,Eaton Hall 250,1
+FMS-0094 03-LEC / PS-0008 03-LEC,1080,1260,0,0,0,1,0,17,1,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+PSY-0028 01-LEC,1110,1260,0,1,0,0,0,17,1,Barnum Dana Complex 104,Anderson Wing TTC 212,1
+CSHD-0151 01-LEC,630,705,0,1,0,1,0,32,0,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+HAA-0008 01-LEC,720,795,0,1,0,1,0,48,0,Barnum Dana Complex 104,Braker Hall 001,1
+HIST-0070 01-LEC / HIST-0270 01-IND,810,885,0,1,0,1,0,62,0,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+ANTH-0032 01-LEC / STS-0032 01-LEC,900,975,0,1,0,1,0,34,1,Barnum Dana Complex 104,574 Boston Avenue 401,1
+CS-0116 01-LEC,990,1065,0,1,0,1,0,73,0,Barnum Dana Complex 104,Granoff Music Center 075,1
+CHEM-0043 01-LEC,570,620,0,1,1,0,1,73,0,Barnum Dana Complex 104,Aidekman Arts Center Cohen Au,1
+CLS-0041 01-LEC / CVS-0018 01-LEC / PHIL-0041 01-LEC / PS-0041 01-LEC,630,705,1,0,1,0,0,95,1,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+FMS-0002 01-LEC / ILVS-0052 01-LEC,810,885,1,0,1,0,0,33,0,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+CVS-0014 01-LEC / PHIL-0024 01-LEC,900,975,1,0,1,0,0,98,0,Barnum Dana Complex 104,Braker Hall 001,1
+FMS-0002 RA-RCT / ILVS-0052 RA-RCT,1080,1230,1,0,1,0,0,33,0,Barnum Dana Complex 104,Barnum Dana Complex 104,0
+DRWM-0003 01-STU,540,840,0,0,0,0,1,10,0,Barnum Dana Complex 200,Barnum Dana Complex 200,0
+FMS-0198 01-LEC,810,960,0,0,0,1,0,6,0,Barnum Dana Complex 200,Barnum Dana Complex 200,0
+DRWM-0063 01-STU,510,810,0,0,1,0,0,12,0,Barnum Dana Complex 200,Barnum Dana Complex 200,0
+DRWM-0026 02-STU,870,1170,0,1,0,0,0,11,0,Barnum Dana Complex 200,Barnum Dana Complex 200,0
+HAA-0096 01-LEC / HAA-0097 01-LEC,510,690,0,1,0,1,0,15,0,Barnum Dana Complex 200,East Hall Lounge,1
+DRWM-0026 01-STU,870,1020,1,0,1,0,0,13,0,Barnum Dana Complex 200,Barnum Dana Complex 200,0
+FMS-0019 01-LEC,630,780,0,0,0,0,1,12,0,Barnum Dana Complex 204,Barnum Dana Complex 204,0
+FMS-0010 01-LEC,630,780,0,1,0,0,0,12,0,Barnum Dana Complex 204,Barnum Dana Complex 204,0
+FMS-0014 01-LEC,810,960,0,1,0,0,0,8,0,Barnum Dana Complex 204,Aidekman Arts Center 021,1
+CHNS-0001 E-LEC,720,770,0,0,0,0,1,17,0,Barnum Dana Complex 208,Olin Language Arts Ctr 012,1
+CVS-0047 01-LEC / FMS-0037 01-LEC,540,690,0,0,0,1,0,16,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+ED-0020 01-LEC,1020,1140,0,0,0,1,0,16,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+ED-0280 01-LEC,1080,1260,0,0,1,0,0,22,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+ED-0230 01-LEC,540,720,0,1,0,0,0,27,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+CVS-0013 01-LEC / FMS-0036 01-LEC / STS-0036 01-LEC,720,795,0,1,0,1,0,17,1,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+CVS-0182 01-LEC / ED-0164 01-LEC,810,885,0,1,0,1,0,23,0,Barnum Dana Complex 208,Joyce Cummings Center 610,1
+CHNS-0001 E-LEC,900,975,0,1,0,1,0,17,0,Barnum Dana Complex 208,Olin Language Arts Ctr 007,1
+EM-0263 02-SEM,800,980,1,0,0,0,0,20,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+AAST-0194 02-LEC / AFR-0147 04-LEC / AMER-0194 08-LEC / CST-0194 05-LEC / RCD-0179 02-SEM,1110,1260,1,0,0,0,0,11,1,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+ENG-0138 01-LEC / WGSS-0185 13-LEC,540,615,1,0,1,0,0,19,1,Barnum Dana Complex 208,Braker Hall 223,1
+PS-0138 01-LEC,630,705,1,0,1,0,0,17,1,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+ENG-0001 38-LEC,990,1065,1,0,1,0,0,14,0,Barnum Dana Complex 208,Barnum Dana Complex 208,0
+AFR-0147 03-LEC / AMER-0194 04-LEC / ENV-0148 01-LEC / RCD-0110 01-LEC,810,960,0,0,0,1,0,17,1,Barnum Dana Complex 216F,Anderson Wing TTC 022(Blake,1
+AMER-0194 07-LEC / CST-0194 04-LEC / LST-0194 01-SEM / RCD-0194 03-LEC / TPS-0233 01-SEM,540,690,0,0,1,0,0,17,1,Barnum Dana Complex 216F,Barnum Dana Complex 216F,0
+AAST-0194 01-LEC / AMER-0194 03-LEC / RCD-0161 01-LEC,810,960,0,0,1,0,0,17,1,Barnum Dana Complex 216F,Barnum Dana Complex 216F,0
+AFR-0147 02-LEC / AMER-0194 02-LEC / CST-0194 01-LEC / HIST-0173 01-LEC / RCD-0179 01-SEM / SOC-0149 03-LEC,810,960,0,1,0,0,0,17,1,Barnum Dana Complex 216F,Barnum Dana Complex 216F,0
+AFR-0047 01-LEC / AMER-0094 04-LEC / RCD-0053 01-LEC,630,705,0,1,0,1,0,24,1,Barnum Dana Complex 216F,Barnum Dana Complex 216F,0
+AFR-0047 03-LEC / AMER-0094 03-LEC / RCD-0094 01-LEC / SOC-0094 11-LEC,720,795,0,1,0,1,0,17,1,Barnum Dana Complex 216F,Eaton Hall 273,1
+AMER-0094 05-LEC / CST-0094 04-LEC / RCD-0056 01-LEC,1080,1155,1,0,1,0,0,17,1,Barnum Dana Complex 216F,Barnum Dana Complex 216F,0
+ENG-0001 22-LEC,630,705,0,1,0,1,0,15,0,Barnum Dana Complex 231,Eaton Hall 250,1
+PAI-0080 01-STU / PAIM-0080 01-STU,660,960,0,0,0,0,1,10,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+PAIM-0055 01-STU,870,1170,0,0,0,1,0,9,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+PAIM-0002 01-STU,510,810,0,0,1,0,0,9,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+PAIM-0054 02-STU,870,1170,0,0,1,0,0,14,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+PAIM-0056 01-STU,780,1080,0,1,0,0,0,12,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+DRWM-0027 01-STU,630,780,0,1,0,1,0,12,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+PAIM-0054 01-STU,780,1080,1,0,0,0,0,15,0,Barnum Dana Complex LL01,Barnum Dana Complex LL01,0
+CS-0135 01-LEC,540,615,0,1,0,1,0,55,0,Barnum Dana Complex LL08,Granoff Music Center 155,1
+BIO-0132 01-LEC,630,705,0,1,0,1,0,112,0,Barnum Dana Complex LL08,Robinson Wing TTC 253,1
+BIO-0152 01-LEC,810,885,0,1,0,1,0,198,0,Barnum Dana Complex LL08,Granoff Music Center 120,1
+PS-0011 01-LEC,990,1065,0,1,0,1,0,17,1,Barnum Dana Complex LL08,Barnum Dana Complex LL08,0
+ECS-0001 01-LEC,720,770,0,1,0,1,1,117,0,Barnum Dana Complex LL08,Aidekman Arts Center Cohen Au,1
+MATH-0042 01-LEC,540,615,1,0,1,0,0,220,0,Barnum Dana Complex LL08,Granoff Music Center 120,1
+FMS-0001 01-LEC / ILVS-0051 01-LEC / TPS-0020 01-LEC,630,705,1,0,1,0,0,36,1,Barnum Dana Complex LL08,26 Winthrop St 113,1
+CS-0015 01-LEC,810,885,1,0,1,0,0,77,0,Barnum Dana Complex LL08,Joyce Cummings Center 180,1
+BIO-0115 01-LEC,900,975,1,0,1,0,0,178,0,Barnum Dana Complex LL08,Pearson Hall 104,1
+PSY-0031 01-LEC,990,1065,1,0,1,0,0,17,1,Barnum Dana Complex LL08,Eaton Hall 370,1
+FMS-0001 RA-RCT / ILVS-0051 RA-RCT / TPS-0020 RA-RCT,1110,1260,1,0,1,0,0,58,1,Barnum Dana Complex LL08,Barnum Dana Complex LL08,0
+FMS-0010 01-LEC,630,780,0,0,0,1,0,12,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0013 01-LEC,810,960,0,0,0,1,0,10,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0142 01-STU / MDIA-0166 01-STU,870,1170,0,0,1,0,0,12,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0171 01-LEC / ILVS-0072 01-LEC / TPS-0121 01-LEC,630,780,0,1,0,0,0,17,1,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0194 RA-RCT,1110,1260,0,1,0,0,0,17,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0020 01-LEC / TPS-0079 01-LEC,900,1050,1,0,0,0,0,17,1,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0194 01-LEC,1110,1260,1,0,0,0,0,17,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+FMS-0010 02-LEC,630,780,1,0,1,0,0,12,0,Barnum Dana Complex LL26,Barnum Dana Complex LL26,0
+ENG-0005 09-LEC,1110,1260,0,0,0,1,0,11,0,Barnum Dana Complex LL34,Braker Hall 226,1
+PS-0119 01-LEC,810,960,0,0,1,0,0,17,1,Barnum Dana Complex LL34,Barnum Dana Complex LL34,0
+FR-0022 C-LEC,810,885,0,1,0,1,0,16,0,Barnum Dana Complex LL34,Olin Language Arts Ctr 218,1
+FR-0001 D-LEC,900,950,0,1,0,1,0,17,0,Barnum Dana Complex LL34,Olin Language Arts Ctr 116,1
+FR-0001 D-LEC,990,1040,1,0,0,0,0,17,0,Barnum Dana Complex LL34,Olin Language Arts Ctr 116,1
+CLS-0039 RE-RCT / HIST-0058 RE-RCT / MDVL-0058 RE-RCT,570,620,0,0,0,0,1,49,0,Braker Hall 001,Braker Hall 001,0
+CS-0097 01-LEC,720,885,0,0,0,0,1,55,0,Braker Hall 001,Granoff Music Center 155,1
+HIST-0053 RA-RCT,570,620,0,0,0,1,0,39,0,Braker Hall 001,Braker Hall 001,0
+BIO-0105 01-LEC,630,705,0,1,0,1,0,107,0,Braker Hall 001,Braker Hall 001,0
+JS-0191 02-LEC / PS-0138 03-LEC,720,795,0,1,0,1,0,59,1,Braker Hall 001,Joyce Cummings Center 180,1
+CS-0040 01-LEC,810,885,0,1,0,1,0,54,0,Braker Hall 001,Pearson Hall 106,1
+ECS-0005 01-LEC,900,975,0,1,0,1,0,76,0,Braker Hall 001,Robinson Wing TTC 253,1
+EC-0011 01-LEC,540,615,1,0,1,0,0,84,0,Braker Hall 001,Joyce Cummings Center 180,1
+CSHD-0001 01-LEC,630,705,1,0,1,0,0,115,0,Braker Hall 001,Cabot Intercultural Ctr ASEAN,1
+EC-0011 02-LEC,810,885,1,0,1,0,0,80,0,Braker Hall 001,Joyce Cummings Center 160,1
+CVS-0061 01-LEC / PS-0061 01-LEC,900,975,1,0,1,0,0,118,1,Braker Hall 001,Cabot Intercultural Ctr ASEAN,1
+AST-0010 01-LEC,990,1065,1,0,1,0,0,116,0,Braker Hall 001,Granoff Music Center 120,1
+ED-0249 01-LEC,540,720,0,0,0,1,0,27,0,Braker Hall 113,Braker Hall 113,0
+CVS-0116 01-LEC / ED-0163 01-LEC,990,1140,0,0,0,1,0,14,0,Braker Hall 113,Braker Hall 113,0
+ED-0161 01-LEC / LEAD-0205 01-LEC,990,1170,0,0,1,0,0,12,0,Braker Hall 113,Braker Hall 113,0
+CVS-0015 01-LEC / REL-0001 01-LEC,540,690,0,1,0,0,0,34,1,Braker Hall 113,Cabot Intercultural Ctr 205,1
+ED-0101 01-LEC,1020,1110,0,1,0,0,0,17,0,Braker Hall 113,Braker Hall 113,0
+ENG-0109 01-LEC,810,885,1,0,1,0,0,16,0,Braker Hall 113,Braker Hall 113,0
+ENG-0029 01-LEC,900,975,1,0,1,0,0,31,0,Braker Hall 113,Braker Hall 113,0
+PS-0011 RE-RCT,720,770,0,0,0,0,1,19,1,Braker Hall 118,Braker Hall 118,0
+ED-0101 01-LEC,780,870,0,0,0,0,1,17,0,Braker Hall 118,Braker Hall 118,0
+CVS-0050 01-LEC,540,615,0,0,0,1,0,35,0,Braker Hall 118,Braker Hall 118,0
+CLS-0037 RA-RCT / HIST-0050 RA-RCT,660,710,0,0,0,1,0,15,0,Braker Hall 118,Braker Hall 118,0
+MATH-0032 R10-RCT,1080,1155,0,0,0,1,0,14,0,Braker Hall 118,Braker Hall 118,0
+EC-0005 RM-RCT,1080,1130,0,1,0,0,0,13,0,Braker Hall 118,Braker Hall 118,0
+ENG-0049 01-LEC,720,795,0,1,0,1,0,24,0,Braker Hall 118,Braker Hall 118,0
+SOC-0142 01-LEC,810,885,0,1,0,1,0,17,1,Braker Hall 118,Eaton Hall 250,1
+ENG-0001 15-LEC,900,975,0,1,0,1,0,15,0,Braker Hall 118,Braker Hall 118,0
+ENG-0050 01-LEC,990,1065,0,1,0,1,0,25,0,Braker Hall 118,Braker Hall 118,0
+PHIL-0002 12-LEC,630,705,1,0,1,0,0,14,0,Braker Hall 118,Braker Hall 222,1
+ENG-0001 30-LEC,810,885,1,0,1,0,0,12,0,Braker Hall 118,Braker Hall 118,0
+PHIL-0002 08-LEC,900,975,1,0,1,0,0,14,0,Braker Hall 118,Eaton Hall 215,1
+PHIL-0002 09-LEC,990,1065,1,0,1,0,0,14,0,Braker Hall 118,Braker Hall 118,0
+HIST-0053 RD-RCT,630,680,0,0,0,0,1,41,0,Braker Hall 222,Braker Hall 222,0
+HIST-0053 RE-RCT,720,770,0,0,0,0,1,41,0,Braker Hall 222,Braker Hall 222,0
+CLS-0039 RD-RCT / HIST-0058 RD-RCT / MDVL-0058 RD-RCT,810,860,0,0,0,0,1,39,0,Braker Hall 222,Braker Hall 222,0
+CLS-0039 RC-RCT / HIST-0058 RC-RCT / MDVL-0058 RC-RCT,870,920,0,0,0,0,1,20,0,Braker Hall 222,Braker Hall 222,0
+HIST-0046 RA-RCT,810,860,0,0,0,1,0,14,0,Braker Hall 222,Braker Hall 222,0
+HIST-0077 01-LEC,810,960,0,0,1,0,0,11,0,Braker Hall 222,Aidekman Arts Center 021,1
+EXP-0019 F-LEC,1080,1230,0,0,1,0,0,19,0,Braker Hall 222,Braker Hall 222,0
+MATH-0123 01-LEC,540,615,0,1,0,1,0,26,0,Braker Hall 222,Granoff Music Center 271,1
+JS-0191 01-LEC / PS-0138 02-LEC,630,705,0,1,0,1,0,35,1,Braker Hall 222,574 Boston Avenue 202,1
+HIST-0083 01-LEC,720,795,0,1,0,1,0,8,0,Braker Hall 222,Barnum Dana Complex 231,1
+PS-0134 01-LEC,900,975,0,1,0,1,0,17,1,Braker Hall 222,Braker Hall 222,0
+HIST-0080 01-LEC,990,1065,0,1,0,1,0,13,0,Braker Hall 222,Barnum Dana Complex LL26,1
+ENV-0200 01-LEC / UEP-0200 01-LEC,810,960,1,0,0,0,0,25,1,Braker Hall 222,Mugar Hall 200,1
+ED-0142 01-LEC,980,1160,1,0,0,0,0,34,0,Braker Hall 222,Braker Hall 222,0
+EN-0001 05-LEC,630,705,1,0,1,0,0,28,0,Braker Hall 222,Tisch Library 304-Auditorium,1
+CLS-0041 RD-RCT / CVS-0018 RD-RCT / PHIL-0041 RD-RCT / PS-0041 RD-RCT,630,680,0,0,0,0,1,19,1,Braker Hall 223,Braker Hall 223,0
+EXP-0050 G-LEC,1080,1230,0,1,0,0,0,12,0,Braker Hall 223,Braker Hall 223,0
+ENG-0001 16-LEC,540,615,0,1,0,1,0,15,0,Braker Hall 223,Braker Hall 223,0
+MATH-0135 02-LEC,720,795,0,1,0,1,0,11,0,Braker Hall 223,Aidekman Arts Center 021,1
+PS-0126 01-LEC,810,885,0,1,0,1,0,17,1,Braker Hall 223,Joyce Cummings Center 260,1
+ENG-0001 05-LEC,990,1065,0,1,0,1,0,14,0,Braker Hall 223,Halligan Hall Intro Lab 109,1
+ENG-0066 01-LEC,630,705,1,0,1,0,0,23,0,Braker Hall 223,Braker Hall 223,0
+ENG-0091 01-LEC,810,885,1,0,1,0,0,9,0,Braker Hall 223,Braker Hall 223,0
+ENG-0091 02-LEC,900,975,1,0,1,0,0,21,0,Braker Hall 223,Braker Hall 223,0
+ENG-0191 01-LEC / WGSS-0185 19-LEC,990,1065,1,0,1,0,0,17,1,Braker Hall 223,Braker Hall 223,0
+ENG-0091 03-LEC,1080,1155,1,0,1,0,0,12,0,Braker Hall 223,Braker Hall 223,0
+CHNS-0001 C-LEC,630,680,0,0,0,0,1,17,0,Braker Hall 225,Olin Language Arts Ctr 007,1
+CHNS-0001 D-LEC,810,860,0,0,0,0,1,18,0,Braker Hall 225,Olin Language Arts Ctr 007,1
+ED-0011 01-LEC,630,705,0,1,0,0,0,21,0,Braker Hall 225,Braker Hall 225,0
+SPN-0003 L-LEC,720,770,0,1,0,1,0,17,1,Braker Hall 225,Olin Language Arts Ctr 108,1
+FR-0191 A-LEC,900,975,0,1,0,1,0,16,0,Braker Hall 225,Olin Language Arts Ctr 101,1
+CHNS-0001 C-LEC,630,705,1,0,1,0,0,17,0,Braker Hall 225,Olin Language Arts Ctr 108,1
+CHNS-0001 D-LEC,810,885,1,0,1,0,0,18,0,Braker Hall 225,Olin Language Arts Ctr 102,1
+ED-0011 01-LEC,420,690,0,0,0,1,0,21,0,Braker Hall 226,Braker Hall 226,0
+ENT-0010 01-LEC / TML-0010 01-LEC,800,980,0,0,0,1,0,31,1,Braker Hall 226,Braker Hall 226,0
+MATH-0032 R14-RCT,990,1065,0,0,0,1,0,15,0,Braker Hall 226,Braker Hall 226,0
+EXP-0050 A-LEC,1080,1230,0,0,1,0,0,14,0,Braker Hall 226,Braker Hall 226,0
+ED-0238 02-LEC,540,720,0,1,0,0,0,10,0,Braker Hall 226,Braker Hall 226,0
+EC-0060 RA-RCT,990,1040,0,1,0,0,0,26,0,Braker Hall 226,Braker Hall 226,0
+EXP-0050 J-LEC,1080,1230,0,1,0,0,0,14,0,Braker Hall 226,Braker Hall 226,0
+CVS-0024 01-LEC / REL-0035 01-LEC,1110,1260,1,0,0,0,0,31,1,Braker Hall 226,Olin Language Arts Ctr 012,1
+SOC-0101 01-LEC,630,705,1,0,1,0,0,17,1,Braker Hall 226,Miner Hall 112,1
+PHIL-0002 13-LEC,810,885,1,0,1,0,0,14,0,Braker Hall 226,Braker Hall 226,0
+ENG-0001 14-LEC,990,1065,1,0,1,0,0,15,0,Braker Hall 226,Granoff Music Center 085,1
+MATH-0034 R14-RCT,540,615,0,0,0,0,1,13,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+MATH-0070 R10-RCT,630,705,0,0,0,0,1,12,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+CVS-0183 01-LEC / UEP-0130 01-LEC,720,870,0,0,0,0,1,19,1,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+MATH-0032 R01-RCT,540,615,0,0,0,1,0,15,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+MATH-0034 R05-RCT,720,795,0,0,0,1,0,16,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+UEP-0113 01-LEC / UEP-0213 01-LEC,1080,1260,0,0,0,1,0,17,1,Bromfield-Pearson 002,Granoff Music Center 251,1
+UEP-0203 01-SEM,540,690,0,0,1,0,0,6,1,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+ACL-0100 02-LEC,900,975,0,0,1,0,0,12,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+EC-0005 RJ-RCT,990,1040,0,0,1,0,0,23,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+UEP-0170 01-SEM,1080,1230,0,0,1,0,0,6,1,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+UEP-0273 01-LEC,540,690,0,1,0,0,0,17,1,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+BIOE-0291 01-LEC,990,1065,0,1,0,0,0,22,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+UEP-0202 01-LEC,1080,1260,0,1,0,0,0,17,1,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+UEP-0254 03-LEC,810,885,0,1,0,1,0,17,1,Bromfield-Pearson 002,Eaton Hall 215,1
+EN-0003 13-LEC,900,975,0,1,0,1,0,20,0,Bromfield-Pearson 002,Eaton Hall 371,1
+PSY-0106 01-LEC,540,690,1,0,0,0,0,17,1,Bromfield-Pearson 002,Eaton Hall 371,1
+EC-0005 RI-RCT,990,1040,1,0,0,0,0,25,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+EXP-0007 F-LEC,1110,1260,1,0,0,0,0,17,0,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+HEB-0003 A-LEC,810,885,1,0,1,0,0,15,0,Bromfield-Pearson 002,Olin Language Arts Ctr 218,1
+PS-0011 RC-RCT,630,680,0,0,0,0,1,19,1,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+CS-0062 02-WKS,690,750,0,0,0,0,1,7,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0032 R03-RCT,810,885,0,0,0,0,1,14,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+CS-0105 RA-RCT,630,705,0,0,0,1,0,15,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0032 R29-RCT,720,795,0,0,0,1,0,16,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+ENV-0120 RA-RCT,800,980,0,0,0,1,0,15,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+EXP-0080 F-LEC,990,1140,0,0,0,1,0,18,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+PSY-0163 01-LEC,540,690,0,0,1,0,0,17,1,Bromfield-Pearson 003,Eaton Hall 215,1
+ENV-0269 01-LEC / UEP-0269 01-LEC,810,960,0,0,1,0,0,17,1,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0002 03-LEC,1020,1070,0,0,1,0,0,17,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+EXP-0003 F-LEC,1080,1230,0,0,1,0,0,17,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0051 R02-RCT,630,705,0,1,0,0,0,20,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0051 R03-RCT,720,795,0,1,0,0,0,17,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+ENV-0120 01-LEC,810,885,0,1,0,0,0,15,0,Bromfield-Pearson 003,Research Lab Wing TTC 223,1
+NU-0128 01-LEC / PSY-0128 01-LEC,960,1110,0,1,0,0,0,21,1,Bromfield-Pearson 003,Anderson Wing TTC 208,1
+MATH-0002 01-LEC,1020,1070,1,0,0,0,0,20,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+EXP-0004 F-LEC,1110,1260,1,0,0,0,0,14,0,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+MATH-0032 R08-RCT,720,795,0,0,0,0,1,15,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+MATH-0032 R25-RCT,810,885,0,0,0,0,1,5,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+CS-0105 RF-RCT,1080,1155,0,0,0,1,0,8,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+ENV-0196 03-LEC,810,960,0,0,1,0,0,0,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+EXP-0050 F-LEC,1080,1230,0,0,1,0,0,10,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+EXP-0050 E-LEC,1080,1230,0,1,0,0,0,12,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+ENG-0002 03-LEC,810,885,0,1,0,1,0,15,0,Bromfield-Pearson 005,Miner Hall 225,1
+ENG-0002 04-LEC,900,975,0,1,0,1,0,15,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+ENG-0002 05-LEC,990,1065,0,1,0,1,0,15,0,Bromfield-Pearson 005,Research Lab Wing TTC 327,1
+EXP-0050 D-LEC,1080,1230,1,0,0,0,0,14,0,Bromfield-Pearson 005,Bromfield-Pearson 005,0
+MATH-0032 R15-RCT,540,615,0,0,0,0,1,14,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+MATH-0034 R15-RCT,630,705,0,0,0,0,1,15,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+MATH-0034 R11-RCT,720,795,0,0,0,0,1,15,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+CHNS-0021 D-LEC,810,860,0,0,0,0,1,11,0,Bromfield-Pearson 006,Olin Language Arts Ctr 218,1
+AMER-0194 06-LEC / CVS-0141 91-LEC / RCD-0194 02-LEC / UEP-0287 01-LEC,570,690,0,0,0,1,0,16,1,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+MATH-0034 R02-RCT,720,795,0,0,0,1,0,14,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+ANTH-0187 01-SEM / UEP-0204 01-SEM,810,960,0,0,0,1,0,13,1,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+MATH-0034 R20-RCT,990,1065,0,0,0,1,0,13,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+MATH-0034 R18-RCT,1080,1155,0,0,0,1,0,16,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+EXP-0050 C-LEC,1080,1230,0,0,1,0,0,10,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+AMER-0194 05-LEC / RCD-0194 01-LEC / UEP-0262 01-SEM,720,870,0,1,0,0,0,16,1,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+EXP-0050 K-LEC,1080,1230,0,1,0,0,0,11,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+CHNS-0021 D-LEC,810,885,1,0,1,0,0,11,0,Bromfield-Pearson 006,Olin Language Arts Ctr 006,1
+EE-0193 07-LEC,900,975,1,0,1,0,0,8,0,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+CS-0062 01-WKS,630,690,0,0,0,0,1,4,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+MATH-0032 R16-RCT,720,795,0,0,0,0,1,14,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+HEB-0003 A-LEC,810,860,0,0,0,0,1,15,0,Bromfield-Pearson 007,Olin Language Arts Ctr 011,1
+CS-0105 RB-RCT,720,795,0,0,0,1,0,15,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+MATH-0034 R17-RCT,990,1065,0,0,0,1,0,15,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+EXP-0015 F-LEC / TPS-0094 01-LEC,1080,1230,0,0,0,1,0,17,1,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+EXP-0008 F-LEC,1080,1230,0,0,1,0,0,11,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+PSY-0124 01-LEC / PSY-0224 01-LEC,540,690,0,1,0,0,0,17,1,Bromfield-Pearson 007,Research Lab Wing TTC 027E,1
+MATH-0042 R17-RCT,990,1065,0,1,0,0,0,20,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+SPN-0003 N-LEC,810,860,0,1,0,1,0,17,1,Bromfield-Pearson 007,Olin Language Arts Ctr 007,1
+ACL-0013 01-LEC,900,975,0,1,0,1,0,23,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+EXP-0005 F-LEC,1080,1230,1,0,0,0,0,19,0,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+PHY-0163 01-LEC,630,705,1,0,1,0,0,17,1,Bromfield-Pearson 007,Research Lab Wing TTC 120,1
+PHY-0131 01-LEC,810,885,1,0,1,0,0,17,1,Bromfield-Pearson 007,Research Lab Wing TTC 120,1
+CH-0099 03-LEC,900,975,1,0,1,0,0,14,0,Bromfield-Pearson 007,Joyce Cummings Center 074,1
+CS-0182 01-LEC,720,800,1,0,1,0,0,48,0,Cabot Intercultural Ctr 205,Anderson Wing TTC 112(Nelson),1
+EC-0012 01-LEC,630,705,0,1,0,1,0,123,0,Cabot Intercultural Ctr ASEAN,Joyce Cummings Center 270,1
+LING-0015 01-LEC / PHIL-0015 01-LEC / PSY-0064 01-LEC,720,795,0,1,0,1,0,215,1,Cabot Intercultural Ctr ASEAN,Barnum Dana Complex LL08,1
+MATH-0070 01-LEC,810,885,0,1,0,1,0,142,0,Cabot Intercultural Ctr ASEAN,Pearson Hall 104,1
+MATH-0032 02-LEC,630,705,1,0,1,0,0,245,0,Cabot Intercultural Ctr ASEAN,Granoff Music Center 120,1
+MATH-0051 01-LEC,810,885,1,0,1,0,0,143,0,Cabot Intercultural Ctr ASEAN,Robinson Wing TTC 253,1
+ACL-0003 01-LEC,720,795,1,0,0,0,0,9,0,Dowling Hall 701A,Dowling Hall 701A,0
+HIST-0198 01-THS,540,690,0,0,0,0,1,8,0,East Hall 015,East Hall 015,0
+CVS-0044 03-LEC,630,690,0,0,1,0,0,10,0,East Hall 015,East Hall 015,0
+ENG-0007 01-LEC / FMS-0030 01-LEC,1110,1260,0,0,1,0,0,8,0,East Hall 015,Braker Hall 118,1
+ENG-0001 17-LEC,630,705,0,1,0,1,0,15,0,East Hall 015,East Hall 015,0
+ENG-0001 03-LEC,720,795,0,1,0,1,0,15,0,East Hall 015,Joyce Cummings Center 435,1
+ENG-0005 08-LEC,810,885,0,1,0,1,0,12,0,East Hall 015,Braker Hall 223,1
+ENG-0001 25-LEC,900,975,0,1,0,1,0,11,0,East Hall 015,East Hall 015,0
+ENG-0001 12-LEC,540,615,1,0,1,0,0,15,0,East Hall 015,East Hall 015,0
+ENG-0001 28-LEC,810,885,1,0,1,0,0,12,0,East Hall 015,East Hall 015,0
+HIST-0220 VBB-IND,900,975,1,0,1,0,0,6,0,East Hall 015,East Hall 015,0
+ENG-0001 06-LEC,990,1065,1,0,1,0,0,15,0,East Hall 015,East Hall 015,0
+HIST-0070 RB-RCT,720,770,0,0,0,0,1,20,0,East Hall 016,East Hall 016,0
+HIST-0070 RC-RCT,810,860,0,0,0,0,1,16,0,East Hall 016,East Hall 016,0
+HIST-0070 RD-RCT,870,920,0,0,0,0,1,9,0,East Hall 016,East Hall 016,0
+EXP-0050 B-LEC,1080,1230,0,0,0,1,0,14,0,East Hall 016,East Hall 016,0
+HIST-0089 03-LEC,1080,1230,0,0,1,0,0,4,0,East Hall 016,Aidekman Arts Center Cohen Au,1
+ENG-0001 21-LEC,540,615,0,1,0,1,0,15,0,East Hall 016,East Hall 016,0
+ENG-0001 34-LEC,630,705,0,1,0,1,0,15,0,East Hall 016,East Hall 016,0
+ENG-0007 02-LEC / FMS-0030 02-LEC,810,885,0,1,0,1,0,12,0,East Hall 016,Braker Hall 118,1
+ENG-0001 27-LEC,990,1065,0,1,0,1,0,11,0,East Hall 016,East Hall 016,0
+ENG-0001 33-LEC,540,615,1,0,1,0,0,14,0,East Hall 016,East Hall 016,0
+FMS-0127 01-LEC / SPN-0181 A-LEC,630,705,1,0,1,0,0,17,1,East Hall 016,Olin Language Arts Ctr 007,1
+ENG-0002 06-LEC,810,885,1,0,1,0,0,14,0,East Hall 016,East Hall 016,0
+ENG-0002 07-LEC,990,1065,1,0,1,0,0,15,0,East Hall 016,East Hall 016,0
+HIST-0070 RA-RCT,900,950,0,0,0,1,0,17,0,East Hall Lounge,East Hall Lounge,0
+ENG-0006 06-LEC,1080,1260,0,0,0,1,0,11,0,East Hall Lounge,Braker Hall 223,1
+CVS-0044 02-LEC,900,960,0,1,0,0,0,7,0,East Hall Lounge,East Hall Lounge,0
+PHIL-0002 06-LEC,540,615,0,1,0,1,0,14,0,East Hall Lounge,Barnum Dana Complex LL26,1
+PHIL-0002 07-LEC,630,705,0,1,0,1,0,14,0,East Hall Lounge,Barnum Dana Complex 231,1
+ENG-0006 01-LEC,720,795,0,1,0,1,0,12,0,East Hall Lounge,Braker Hall 113,1
+PHIL-0002 11-LEC,810,885,0,1,0,1,0,14,0,East Hall Lounge,Barnum Dana Complex 100 Rabb,1
+AFR-0155 01-LEC / AMER-0155 01-LEC / CVS-0135 01-LEC / ENG-0155 01-LEC / WGSS-0152 01-LEC,990,1065,0,1,0,1,0,19,1,East Hall Lounge,Braker Hall 225,1
+HIST-0089 01-LEC,810,885,1,0,0,0,0,15,0,East Hall Lounge,Aidekman Arts Center 009,1
+CLS-0049 01-LEC,720,795,1,0,1,0,0,9,0,East Hall Lounge,East Hall Lounge,0
+HIST-0023 01-LEC,900,975,1,0,1,0,0,12,0,East Hall Lounge,Aidekman Arts Ctr Costume Sho,1
+ENG-0021 01-LEC,990,1065,1,0,1,0,0,25,0,East Hall Lounge,Braker Hall 226,1
+ENG-0002 08-LEC,1080,1155,1,0,1,0,0,15,0,East Hall Lounge,East Hall Lounge,0
+CLS-0191 02-LEC,660,720,0,0,0,0,1,5,0,Eaton Hall 112,Eaton Hall 112,0
+ANTH-0177 01-LEC / BIO-0182 01-LEC,800,980,0,0,0,1,0,14,0,Eaton Hall 112,Granoff Music Center 085,1
+MATH-0034 R13-RCT,1080,1155,0,0,0,1,0,10,0,Eaton Hall 112,Eaton Hall 112,0
+STS-0010 01-LEC / WGSS-0085 94-LEC,720,795,0,1,0,0,0,17,1,Eaton Hall 112,Eaton Hall 112,0
+HIST-0193 01-LEC,810,960,0,1,0,0,0,10,0,Eaton Hall 112,Barnum Dana Complex 204,1
+ENG-0001 20-LEC,485,560,0,1,0,1,0,10,0,Eaton Hall 112,Eaton Hall 112,0
+REL-0099 01-LEC,630,705,0,1,0,1,0,17,1,Eaton Hall 112,Eaton Hall 112,0
+ENG-0013 01-LEC,990,1065,0,1,0,1,0,8,0,Eaton Hall 112,Braker Hall 001,1
+REL-0098 01-LEC,720,795,1,0,0,0,0,17,1,Eaton Hall 112,Eaton Hall 112,0
+ANTH-0184 01-LEC / ARCH-0184 01-LEC,1080,1260,1,0,0,0,0,8,0,Eaton Hall 112,Eaton Hall 112,0
+REL-0177 01-LEC,630,705,1,0,1,0,0,17,1,Eaton Hall 112,Eaton Hall 112,0
+GRK-0001 01-LEC / GRK-0001 MH-LEC / GRK-0111 01-LEC,900,975,1,0,1,0,0,10,0,Eaton Hall 112,Olin Language Arts Ctr 218,1
+ANTH-0161 01-LEC,540,690,0,0,0,0,1,16,0,Eaton Hall 170,Eaton Hall 170,0
+MATH-0070 R09-RCT,720,795,0,0,0,0,1,11,0,Eaton Hall 170,Eaton Hall 170,0
+MATH-0032 R09-RCT,810,885,0,0,0,0,1,16,0,Eaton Hall 170,Eaton Hall 170,0
+MATH-0034 R16-RCT,540,615,0,0,0,1,0,16,0,Eaton Hall 170,Eaton Hall 170,0
+CLS-0041 RB-RCT / CVS-0018 RB-RCT / PHIL-0041 RB-RCT / PS-0041 RB-RCT,810,860,0,0,0,1,0,20,1,Eaton Hall 170,Eaton Hall 170,0
+BIO-0179 01-LEC,870,1020,0,0,0,1,0,9,0,Eaton Hall 170,Jackson Hall,1
+SPN-0022 RH-RCT,1035,1075,0,0,0,1,0,19,1,Eaton Hall 170,Eaton Hall 170,0
+EXP-0001 F-LEC,1080,1230,0,0,0,1,0,18,0,Eaton Hall 170,Eaton Hall 170,0
+CVS-0145 01-LEC / SOC-0149 04-LEC,810,960,0,0,1,0,0,17,1,Eaton Hall 170,Eaton Hall 170,0
+MATH-0042 R15-RCT,540,615,0,1,0,0,0,20,0,Eaton Hall 170,Eaton Hall 170,0
+ENG-0191 02-LEC / WGSS-0185 02-LEC,810,960,0,1,0,0,0,17,1,Eaton Hall 170,Braker Hall 226,1
+MATH-0051 R06-RCT,990,1065,0,1,0,0,0,15,0,Eaton Hall 170,Eaton Hall 170,0
+EXP-0009 F-LEC,1080,1230,0,1,0,0,0,18,0,Eaton Hall 170,Eaton Hall 170,0
+ENG-0001 18-LEC,630,705,0,1,0,1,0,10,0,Eaton Hall 170,Eaton Hall 170,0
+ACL-0007 01-LEC,810,885,1,0,0,0,0,0,0,Eaton Hall 170,Eaton Hall 170,0
+ENG-0001 26-LEC,540,615,1,0,1,0,0,12,0,Eaton Hall 170,Eaton Hall 170,0
+PHIL-0002 05-LEC,630,705,1,0,1,0,0,17,0,Eaton Hall 170,East Hall 016,1
+ANTH-0128 01-LEC / ARCH-0128 01-LEC / LAS-0128 01-LEC,1080,1155,1,0,1,0,0,24,0,Eaton Hall 170,Eaton Hall 170,0
+MATH-0070 R03-RCT,540,615,0,0,0,0,1,8,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0070 R04-RCT,630,705,0,0,0,0,1,19,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0070 R02-RCT,810,885,0,0,0,0,1,19,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0042 R10-RCT,540,615,0,0,0,1,0,20,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0034 R01-RCT,720,795,0,0,0,1,0,14,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0051 R05-RCT,900,975,0,0,0,1,0,17,0,Eaton Hall 171,Eaton Hall 171,0
+EXP-0011 F-LEC,1110,1260,0,0,0,1,0,14,0,Eaton Hall 171,Eaton Hall 171,0
+MATH-0042 R03-RCT,540,615,0,1,0,0,0,19,0,Eaton Hall 171,Eaton Hall 171,0
+TPS-0242 01-SEM / WGSS-0185 24-LEC,800,980,0,1,0,0,0,17,1,Eaton Hall 171,Eaton Hall 171,0
+MATH-0002 02-LEC,1080,1130,0,1,0,0,0,20,0,Eaton Hall 171,Eaton Hall 171,0
+ED-0014 01-LEC,630,705,0,1,0,1,0,20,0,Eaton Hall 171,Halligan Hall Intro Lab 109,1
+BIO-0181 01-LEC,990,1065,0,1,0,1,0,14,0,Eaton Hall 171,Granoff Music Center 038,1
+HIST-0196 01-LEC,540,690,1,0,0,0,0,12,0,Eaton Hall 171,Aidekman Arts Ctr Costume Sho,1
+AMER-0031 01-LEC / HIST-0031 01-LEC / WGSS-0031 01-LEC,810,960,1,0,0,0,0,19,1,Eaton Hall 171,Tisch Library Data Lab,1
+EXP-0050 H-LEC,1080,1230,1,0,0,0,0,13,0,Eaton Hall 171,Eaton Hall 171,0
+ENG-0001 36-LEC,990,1065,1,0,1,0,0,15,0,Eaton Hall 171,Eaton Hall 171,0
+CSHD-0167 01-LEC / CVS-0147 01-LEC / FMS-0100 01-LEC,540,690,0,0,0,0,1,38,0,Eaton Hall 201,Eaton Hall 201,0
+STS-0001 01-LEC,720,795,0,0,0,0,1,17,1,Eaton Hall 201,Eaton Hall 201,0
+SOC-0001 RB-RCT,720,770,0,0,0,1,0,19,1,Eaton Hall 201,Eaton Hall 201,0
+MATH-0042 R02-RCT,1080,1155,0,0,0,1,0,18,0,Eaton Hall 201,Eaton Hall 201,0
+ANTH-0040 LA-LAB,540,615,0,0,1,0,0,21,0,Eaton Hall 201,Eaton Hall 201,0
+PS-0008 02-LEC,720,795,0,0,1,0,0,17,1,Eaton Hall 201,Eaton Hall 201,0
+SOC-0001 RA-RCT,720,770,0,1,0,0,0,19,1,Eaton Hall 201,Eaton Hall 201,0
+UEP-0277 01-SEM,1080,1260,0,1,0,0,0,6,1,Eaton Hall 201,Eaton Hall 201,0
+SOC-0020 01-LEC,540,615,0,1,0,1,0,17,1,Eaton Hall 201,Eaton Hall 201,0
+SOC-0031 01-LEC,630,705,0,1,0,1,0,17,1,Eaton Hall 201,Eaton Hall 201,0
+BIO-0162 02-LEC / BME-0162 02-LEC / CHBE-0162 02-LEC,810,885,0,1,0,1,0,43,0,Eaton Hall 201,Granoff Music Center 155,1
+SOC-0085 01-LEC,900,975,0,1,0,1,0,17,1,Eaton Hall 201,Eaton Hall 201,0
+SOC-0094 MM3-LEC,990,1065,0,1,0,1,0,17,1,Eaton Hall 201,Eaton Hall 201,0
+ANTH-0040 01-LEC,630,705,1,0,1,0,0,43,0,Eaton Hall 201,Eaton Hall 201,0
+HEB-0070 01-LEC / JS-0034 01-LEC / REL-0018 01-LEC,810,885,1,0,1,0,0,40,1,Eaton Hall 201,Olin Language Arts Ctr 012,1
+HIST-0009 01-LEC / MDVL-0072 01-LEC / REL-0063 01-LEC,900,975,1,0,1,0,0,37,1,Eaton Hall 201,Granoff Music Center 271,1
+CS-0005 01-LEC / CS-0005 02-LEC / CS-0005 03-LEC / CS-0250 01-LEC / CS-0250 02-LEC / CS-0250 03-LEC,1080,1155,1,0,1,0,0,15,0,Eaton Hall 201,Eaton Hall 201,0
+ACL-0007 02-LEC,630,705,0,0,0,0,1,14,0,Eaton Hall 211,Eaton Hall 211,0
+MATH-0032 R06-RCT,720,795,0,0,0,0,1,14,0,Eaton Hall 211,Eaton Hall 211,0
+MATH-0070 R05-RCT,810,885,0,0,0,0,1,7,0,Eaton Hall 211,Eaton Hall 211,0
+MATH-0032 R07-RCT,990,1065,0,0,0,1,0,14,0,Eaton Hall 211,Eaton Hall 211,0
+MATH-0070 R07-RCT,1080,1155,0,0,0,1,0,17,0,Eaton Hall 211,Eaton Hall 211,0
+ENE-0193 A-LEC,990,1140,0,1,0,0,0,4,0,Eaton Hall 211,Eaton Hall 211,0
+ENG-0001 01-LEC,540,615,0,1,0,1,0,15,0,Eaton Hall 211,Eaton Hall 211,0
+AMER-0094 02-LEC / CST-0094 02-LEC / ED-0091 03-LEC / RCD-0070 01-LEC,630,705,0,1,0,1,0,17,1,Eaton Hall 211,Eaton Hall 211,0
+LAT-0181 01-LEC,720,795,0,1,0,1,0,25,0,Eaton Hall 211,Olin Language Arts Ctr 011,1
+LAT-0001 01-LEC / LAT-0001 AM-LEC / LAT-0111 01-LEC,810,885,0,1,0,1,0,20,0,Eaton Hall 211,Olin Language Arts Ctr 002,1
+ENG-0001 04-LEC,900,975,0,1,0,1,0,15,0,Eaton Hall 211,Eaton Hall 211,0
+GRK-0102 01-LEC,1080,1230,1,0,0,0,0,10,0,Eaton Hall 211,Olin Language Arts Ctr 334,1
+ENG-0001 19-LEC,485,560,1,0,1,0,0,10,0,Eaton Hall 211,Eaton Hall 211,0
+ENG-0001 09-LEC,630,705,1,0,1,0,0,15,0,Eaton Hall 211,Eaton Hall 211,0
+ANTH-0125 01-LEC,810,885,1,0,1,0,0,15,0,Eaton Hall 211,Eaton Hall 211,0
+LAT-0002 01-LEC / LAT-0112 01-LEC,900,975,1,0,1,0,0,16,0,Eaton Hall 211,Olin Language Arts Ctr 011,1
+ENG-0003 04-LEC,990,1065,1,0,1,0,0,15,0,Eaton Hall 211,Eaton Hall 211,0
+CLS-0037 RB-RCT / HIST-0050 RB-RCT,630,705,0,0,0,0,1,23,0,Eaton Hall 215,Eaton Hall 215,0
+ACL-0007 03-LEC,540,615,0,0,0,1,0,15,0,Eaton Hall 215,Eaton Hall 215,0
+EC-0013 RC-RCT,990,1045,0,0,0,1,0,25,0,Eaton Hall 215,Eaton Hall 215,0
+MATH-0051 R10-RCT,1080,1155,0,0,0,1,0,9,0,Eaton Hall 215,Eaton Hall 215,0
+ACL-0012 01-SEM,720,795,0,0,1,0,0,10,0,Eaton Hall 215,Eaton Hall 215,0
+EXP-0014 F-LEC,1080,1230,0,0,1,0,0,11,0,Eaton Hall 215,Eaton Hall 215,0
+ACL-0007 04-LEC,540,615,0,1,0,0,0,9,0,Eaton Hall 215,Eaton Hall 215,0
+MATH-0166 R01-RCT,990,1040,0,1,0,0,0,13,0,Eaton Hall 215,Eaton Hall 215,0
+MATH-0166 R03-RCT,1080,1130,0,1,0,0,0,18,0,Eaton Hall 215,Eaton Hall 215,0
+CLS-0031 01-LEC,630,680,0,1,0,1,0,17,0,Eaton Hall 215,Eaton Hall 215,0
+CVS-0112 01-LEC / SOC-0103 01-LEC,720,795,0,1,0,1,0,26,1,Eaton Hall 215,Eaton Hall 215,0
+LAT-0003 02-LEC / LAT-0003 MH-LEC / LAT-0113 02-LEC,810,885,0,1,0,1,0,17,0,Eaton Hall 215,Olin Language Arts Ctr 011,1
+SOC-0021 01-LEC / STS-0021 01-LEC,900,975,0,1,0,1,0,17,1,Eaton Hall 215,Eaton Hall 215,0
+CLS-0031 01-LEC,570,620,1,0,0,0,0,17,0,Eaton Hall 215,Eaton Hall 215,0
+EXP-0102 F-LEC,720,795,1,0,0,0,0,14,0,Eaton Hall 215,Eaton Hall 215,0
+ED-0286 01-LEC,1080,1260,1,0,0,0,0,12,0,Eaton Hall 215,Eaton Hall 215,0
+CLS-0073 01-LEC / CLS-0173 01-LEC / HIST-0016 01-LEC / HIST-0119 01-LEC / ILVS-0033 01-LEC,810,885,1,0,1,0,0,24,0,Eaton Hall 215,Granoff Music Center 251,1
+HIST-0159 01-LEC,900,975,1,0,1,0,0,25,0,Eaton Hall 215,Aidekman Arts Center 009,1
+SOC-0149 02-LEC,810,885,0,0,0,1,0,12,1,Eaton Hall 221,Eaton Hall 221,0
+ENG-0006 02-LEC,540,690,0,0,1,0,0,12,0,Eaton Hall 221,Braker Hall 225,1
+HIST-0190 01-LEC,810,960,0,0,1,0,0,12,0,Eaton Hall 221,Aidekman Arts Center 75,1
+ENG-0005 01-LEC,540,690,0,1,0,0,0,12,0,Eaton Hall 221,Braker Hall 118,1
+AFR-0047 02-LEC / HIST-0091 01-LEC,810,960,0,1,0,0,0,10,0,Eaton Hall 221,Packard Hall Conference,1
+CVS-0044 01-LEC,900,960,1,0,0,0,0,10,0,Eaton Hall 221,Eaton Hall 221,0
+CLS-0114 01-LEC / ED-0114 01-LEC / LING-0114 01-LEC / ML-0114 01-LEC,540,690,0,0,0,0,1,7,0,Eaton Hall 225,Eaton Hall 225,0
+MATH-0145 R02-RCT,720,770,0,0,0,0,1,17,0,Eaton Hall 225,Eaton Hall 225,0
+EC-0205 RA-RCT,810,860,0,0,0,0,1,15,0,Eaton Hall 225,Eaton Hall 225,0
+MATH-0051 R01-RCT,540,615,0,0,0,1,0,18,0,Eaton Hall 225,Eaton Hall 225,0
+PSY-0196 14-LEC,810,960,0,0,0,1,0,17,1,Eaton Hall 225,Robinson Wing TCC 357,1
+EXP-0018 F-LEC,990,1140,0,0,0,1,0,24,0,Eaton Hall 225,Eaton Hall 225,0
+ENG-0006 03-LEC,810,960,0,0,1,0,0,12,0,Eaton Hall 225,Braker Hall 222,1
+EM-0202 02-LEC / TML-0202 02-LEC,800,980,0,1,0,0,0,17,1,Eaton Hall 225,Eaton Hall 225,0
+EC-0015 02RA-RCT,990,1040,0,1,0,0,0,29,0,Eaton Hall 225,Eaton Hall 225,0
+SOC-0100 01-LEC,630,705,0,1,0,1,0,17,1,Eaton Hall 225,Eaton Hall 225,0
+ED-0189 01-LEC,720,795,0,1,0,1,0,13,0,Eaton Hall 225,Eaton Hall 225,0
+CLS-0161 01-LEC / DH-0101 01-LEC,810,960,1,0,0,0,0,21,0,Eaton Hall 225,Eaton Hall 225,0
+CLS-0055 01-LEC / TPS-0028 01-LEC,630,705,1,0,1,0,0,17,1,Eaton Hall 225,Eaton Hall 225,0
+ENV-0195 02-LEC / UEP-0238 02-LEC,990,1065,1,0,1,0,0,17,1,Eaton Hall 225,Joyce Cummings Center 502,1
+PS-0118 02-LEC,540,690,0,0,0,0,1,17,1,Eaton Hall 250,Research Lab Wing TTC 027E,1
+PSY-0195 01-LEC,810,960,0,0,0,0,1,17,1,Eaton Hall 250,Eaton Hall 250,0
+PSY-0071 01-LEC,810,960,0,0,1,0,0,17,1,Eaton Hall 250,Eaton Hall 250,0
+BIO-0035 01-LEC,1080,1155,0,0,1,0,0,56,0,Eaton Hall 250,Granoff Music Center 120,1
+UEP-0252 01-LEC,900,1035,0,1,0,0,0,17,1,Eaton Hall 250,Eaton Hall 250,0
+ENV-0135 01-LEC / PS-0194 01-LEC,1110,1260,0,1,0,0,0,35,1,Eaton Hall 250,Robinson Wing TTC 253,1
+ANTH-0024 01-LEC,540,615,0,1,0,1,0,46,0,Eaton Hall 250,Anderson Wing TTC 112(Nelson),1
+SOC-0001 01-LEC,630,705,0,1,0,1,0,17,1,Eaton Hall 250,Eaton Hall 171,1
+PS-0131 01-LEC,720,795,0,1,0,1,0,17,1,Eaton Hall 250,Eaton Hall 250,0
+PSY-0103 01-LEC,810,885,0,1,0,1,0,17,1,Eaton Hall 250,Research Lab Wing TTC 120,1
+PSY-0027 01-LEC,810,960,1,0,0,0,0,17,1,Eaton Hall 250,Eaton Hall 201,1
+RCD-0050 01-LEC,630,705,1,0,1,0,0,17,1,Eaton Hall 250,Joyce Cummings Center 301,1
+PS-0188 01-LEC,990,1065,1,0,1,0,0,17,1,Eaton Hall 250,Eaton Hall 250,0
+GER-0003 A-LEC,630,680,0,0,0,0,1,17,0,Eaton Hall 273,Olin Language Arts Ctr 011,1
+MATH-0070 R11-RCT,810,885,0,0,0,0,1,5,0,Eaton Hall 273,Eaton Hall 273,0
+MATH-0042 R01-RCT,540,615,0,0,0,1,0,19,0,Eaton Hall 273,Eaton Hall 273,0
+MATH-0034 R04-RCT,900,975,0,0,0,1,0,14,0,Eaton Hall 273,Eaton Hall 273,0
+MATH-0032 R18-RCT,990,1065,0,0,0,1,0,14,0,Eaton Hall 273,Eaton Hall 273,0
+EXP-0002 F-LEC,1080,1230,0,0,0,1,0,13,0,Eaton Hall 273,Eaton Hall 273,0
+HIST-0138 01-LEC,810,960,0,0,1,0,0,17,0,Eaton Hall 273,Tisch Library Data Lab,1
+ED-0238 01-LEC,540,720,0,1,0,0,0,13,0,Eaton Hall 273,Eaton Hall 273,0
+MATH-0042 R13-RCT,990,1065,0,1,0,0,0,20,0,Eaton Hall 273,Eaton Hall 273,0
+EXP-0006 F-LEC,1110,1260,0,1,0,0,0,22,0,Eaton Hall 273,Eaton Hall 273,0
+PHIL-0002 03-LEC,810,885,0,1,0,1,0,14,0,Eaton Hall 273,Barnum Dana Complex 231,1
+GER-0021 A-LEC,720,770,0,1,0,1,1,13,0,Eaton Hall 273,Olin Language Arts Ctr 318,1
+SPN-0003 O-LEC,990,1040,1,0,0,0,0,17,1,Eaton Hall 273,Olin Language Arts Ctr 113,1
+GER-0003 A-LEC,630,705,1,0,1,0,0,17,0,Eaton Hall 273,Olin Language Arts Ctr 002,1
+PS-0011 RD-RCT,630,680,0,0,0,0,1,19,1,Eaton Hall 370,Eaton Hall 370,0
+MATH-0034 R12-RCT,810,885,0,0,0,0,1,13,0,Eaton Hall 370,Eaton Hall 370,0
+CLS-0041 RA-RCT / CVS-0018 RA-RCT / PHIL-0041 RA-RCT / PS-0041 RA-RCT,810,860,0,0,0,1,0,19,1,Eaton Hall 370,Eaton Hall 370,0
+MATH-0042 R16-RCT,900,975,0,0,0,1,0,20,0,Eaton Hall 370,Eaton Hall 370,0
+MATH-0042 R20-RCT,990,1065,0,0,0,1,0,19,0,Eaton Hall 370,Eaton Hall 370,0
+MATH-0042 R11-RCT,1080,1155,0,0,0,1,0,16,0,Eaton Hall 370,Eaton Hall 370,0
+WGSS-0190 01-LEC,810,960,0,0,1,0,0,17,1,Eaton Hall 370,Eaton Hall 370,0
+CVS-0160 01-LEC / SOC-0180 01-LEC,540,690,0,1,0,0,0,17,1,Eaton Hall 370,Eaton Hall 370,0
+MATH-0051 R04-RCT,810,885,0,1,0,0,0,18,0,Eaton Hall 370,Eaton Hall 370,0
+HIST-0096 01-LEC,900,1065,0,1,0,0,0,14,0,Eaton Hall 370,Barnum Dana Complex 208,1
+CVS-0061 RD-RCT / PS-0061 RD-RCT,1080,1130,0,1,0,0,0,19,1,Eaton Hall 370,Eaton Hall 370,0
+ENG-0001 37-LEC,720,795,0,1,0,1,0,15,0,Eaton Hall 370,Eaton Hall 370,0
+ENG-0001 23-LEC,540,615,1,0,1,0,0,12,0,Eaton Hall 370,Eaton Hall 370,0
+MATH-0032 R27-RCT,630,705,0,0,0,0,1,15,0,Eaton Hall 371,Eaton Hall 371,0
+MATH-0032 R17-RCT,810,885,0,0,0,0,1,15,0,Eaton Hall 371,Eaton Hall 371,0
+MATH-0032 R26-RCT,540,615,0,0,0,1,0,15,0,Eaton Hall 371,Eaton Hall 371,0
+MATH-0042 R05-RCT,1080,1155,0,0,0,1,0,18,0,Eaton Hall 371,Eaton Hall 371,0
+EC-0205 01-LEC,540,720,0,0,1,0,0,15,0,Eaton Hall 371,Eaton Hall 371,0
+REL-0130 01-LEC,810,960,0,0,1,0,0,17,1,Eaton Hall 371,Eaton Hall 371,0
+ANTH-0040 LB-LAB,990,1065,0,0,1,0,0,22,0,Eaton Hall 371,Eaton Hall 371,0
+ANTH-0189 01-LEC / FMS-0109 01-LEC / STS-0189 01-LEC,540,690,0,1,0,0,0,17,1,Eaton Hall 371,Eaton Hall 371,0
+HAA-0284 01-LEC,1080,1260,0,1,0,0,0,17,0,Eaton Hall 371,Eaton Hall 371,0
+ANTH-0130 01-LEC,720,795,0,1,0,1,0,22,0,Eaton Hall 371,Eaton Hall 371,0
+ENG-0191 03-LEC,810,885,0,1,0,1,0,11,0,Eaton Hall 371,Braker Hall 113,1
+REL-0014 01-LEC,900,975,0,1,0,1,0,17,1,Eaton Hall 371,26 Winthrop St 113,1
+ENG-0003 02-LEC,990,1065,0,1,0,1,0,15,0,Eaton Hall 371,Eaton Hall 371,0
+HAA-0092 05-LEC / HAA-0192 05-LEC,810,960,1,0,0,0,0,17,0,Eaton Hall 371,Miner Hall 225,1
+ED-0020 02-LEC,1020,1140,1,0,0,0,0,20,0,Eaton Hall 371,Eaton Hall 371,0
+CSHD-0144 01-LEC,810,960,0,0,0,0,1,16,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0120 01-LEC,540,690,0,0,0,1,0,10,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0166 01-LEC,810,960,0,0,0,1,0,19,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+PSY-0196 11-LEC,990,1140,0,0,0,1,0,17,1,Eliot-Pearson 157,Research Lab Wing TTC 338,1
+CSHD-0001 RB-RCT,1170,1220,0,0,0,1,0,30,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+AFR-0147 01-LEC / AMER-0194 01-LEC / CSHD-0143 03-LEC / RCD-0179 04-SEM,540,690,0,0,1,0,0,28,1,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0162 01-LEC / CVS-0188 01-LEC / FMS-0170 01-LEC,800,980,0,0,1,0,0,21,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0164 01-LEC / CVS-0164 01-LEC / WGSS-0170 01-LEC,990,1140,0,0,1,0,0,20,1,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0001 RD-RCT,1170,1220,0,0,1,0,0,27,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0140 01-LEC / LEAD-0273 01-LEC,540,690,0,1,0,0,0,26,0,Eliot-Pearson 157,Anderson Wing TTC 022(Blake,1
+CSHD-0192 01-LEC / ED-0143 01-LEC,810,960,0,1,0,0,0,27,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0001 RC-RCT,1080,1130,0,1,0,0,0,28,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0163 01-LEC,720,795,0,1,0,1,0,37,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0159 01-LEC,800,980,1,0,0,0,0,19,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0203 01-LEC,990,1080,1,0,0,0,0,31,0,Eliot-Pearson 157,Eliot-Pearson 157,0
+CSHD-0201 01-LEC,570,720,0,0,0,0,1,9,0,Eliot-Pearson 163,Eliot-Pearson 163,0
+CSHD-0099 01-LEC / CSHD-0199 01-LEC / CVS-0088 01-LEC,810,885,1,0,0,0,0,9,0,Eliot-Pearson 163,Eliot-Pearson 163,0
+CH-0121 01-LEC / CSHD-0190 01-LEC,540,720,0,0,1,0,0,31,0,Eliot-Pearson Curriculum,Joyce Cummings Center 076,1
+CSHD-0042 01-LEC,630,705,0,1,0,1,0,32,0,Eliot-Pearson Curriculum,Eliot-Pearson Curriculum,0
+CSHD-0068 01-LEC,810,885,0,1,0,1,0,36,0,Eliot-Pearson Curriculum,Eliot-Pearson Curriculum,0
+CSHD-0175 01-LEC,800,980,1,0,0,0,0,20,0,Eliot-Pearson Curriculum,Eliot-Pearson Curriculum,0
+CSHD-0204 01-WKS,1020,1140,1,0,0,0,0,5,0,Eliot-Pearson Curriculum,Eliot-Pearson Curriculum,0
+MUS-0125 01-LEC,540,690,0,0,1,0,0,16,0,Granoff Music Center 038,Granoff Music Center 038,0
+MUS-0201 01-LEC,810,960,0,0,1,0,0,11,0,Granoff Music Center 038,Eliot-Pearson 163,1
+MUS-0147 01-LEC,540,690,0,1,0,0,0,7,0,Granoff Music Center 038,Jackson Hall 002B - Drama Lab,1
+MUS-0030 01-LEC,900,975,0,1,0,1,0,14,0,Granoff Music Center 038,Jackson Hall Dance Studio,1
+MUS-0069 LC-LAB,810,870,0,0,0,1,0,44,0,Granoff Music Center 075,Granoff Music Center 075,0
+MUS-0076 01-LEC / MUS-0076 NC-LEC,1110,1260,0,0,1,0,0,13,0,Granoff Music Center 075,Jackson Hall 002B - Drama Lab,1
+MUS-0070 01-LEC / MUS-0070 NC-LEC,990,1110,0,1,0,1,0,15,0,Granoff Music Center 075,Aidekman Arts Center 021,1
+MUS-0073 01-LEC / MUS-0073 NC-LEC,1110,1185,0,1,0,1,0,26,0,Granoff Music Center 075,Jackson Hall 006,1
+MUS-0078 03-LEC,1110,1185,1,0,0,0,0,21,0,Granoff Music Center 075,Granoff Music Center 075,0
+MUS-0078 01-LEC,540,615,1,0,1,0,0,16,0,Granoff Music Center 075,Granoff Music Center 085,1
+MUS-0078 02-LEC,900,975,1,0,1,0,0,16,0,Granoff Music Center 075,Jackson Hall Dance Studio,1
+MUS-0074 01-LEC / MUS-0074 NC-LEC,990,1095,1,0,1,0,0,31,0,Granoff Music Center 075,Granoff Music Center 075,0
+MUS-0080 01-LEC / MUS-0080 NC-LEC,1110,1200,0,1,0,1,0,11,0,Granoff Music Center 085,Jackson Hall 002B - Drama Lab,1
+MUS-0078 01-LEC,540,615,1,0,1,0,0,16,0,Granoff Music Center 085,Joyce Cummings Center 301,1
+MUS-0078 02-LEC,900,975,1,0,1,0,0,16,0,Granoff Music Center 085,East Hall Lounge,1
+MUS-0078 03-LEC,1110,1185,1,0,1,0,0,21,0,Granoff Music Center 085,Granoff Music Center 085,0
+MUS-0069 01-LEC / MUS-0069 NC-LEC,930,1050,0,0,0,0,1,182,0,Granoff Music Center 120,Granoff Music Center 120,0
+MUS-0082 01-LEC / MUS-0082 NC-LEC,540,615,0,1,0,1,0,32,0,Granoff Music Center 120,Jackson Hall 006,1
+MUS-0081 01-LEC / MUS-0081 NC-LEC,630,705,0,1,0,1,0,49,0,Granoff Music Center 120,Pearson Hall 106,1
+MUS-0084 01-LEC / MUS-0084 NC-LEC,990,1065,0,1,0,1,0,53,0,Granoff Music Center 120,Pearson Hall 104,1
+MUS-0085 01-LEC / MUS-0085 NC-LEC,1080,1155,0,1,0,1,0,47,0,Granoff Music Center 120,Pearson Hall 104,1
+FMS-0032 01-LEC,570,720,0,0,1,0,0,35,0,Granoff Music Center 155,Granoff Music Center 155,0
+MUS-0069 LB-LAB,990,1050,0,0,1,0,0,68,0,Granoff Music Center 155,Granoff Music Center 155,0
+ARB-0051 01-LEC / MUS-0079 01-LEC / MUS-0079 NC-LEC,1110,1260,0,1,0,0,0,32,0,Granoff Music Center 155,Olin Language Arts Ctr 012,1
+AFR-0039 01-LEC / AMER-0039 01-LEC / MUS-0022 01-LEC,720,795,0,1,0,1,0,50,0,Granoff Music Center 155,Pearson Hall 106,1
+ME-0062 01-LEC / MUS-0062 01-LEC,810,885,0,1,0,1,0,25,0,Granoff Music Center 155,Aidekman Arts Center 009,1
+ME-0062 02-LEC / MUS-0062 02-LEC,900,975,0,1,0,1,0,30,0,Granoff Music Center 155,Pearson Hall 106,1
+MUS-0118 01-LEC / MUS-0118 NC-LEC,540,690,1,0,0,0,0,10,0,Granoff Music Center 155,Granoff Music Center 155,0
+MUS-0069 LA-LAB,990,1050,1,0,0,0,0,69,0,Granoff Music Center 155,Granoff Music Center 155,0
+ANTH-0078 01-LEC / MUS-0038 01-LEC,810,885,1,0,1,0,0,62,0,Granoff Music Center 155,Cabot Intercultural Ctr ASEAN,1
+MUS-0005 01-LEC,900,975,1,0,1,0,0,23,0,Granoff Music Center 155,Tisch Library 316,1
+MUS-0083 01-LEC / MUS-0083 NC-LEC,990,1110,0,1,0,0,0,15,0,Granoff Music Center 251,Granoff Music Center 251,0
+MUS-0116 01-LEC,630,705,0,1,0,1,0,11,0,Granoff Music Center 251,Jackson Hall Dance Studio,1
+MUS-0011 LB-LAB,720,770,0,1,0,1,0,18,0,Granoff Music Center 251,Granoff Music Center 251,0
+MUS-0130 01-LEC,540,690,1,0,0,0,0,15,0,Granoff Music Center 251,Granoff Music Center 251,0
+MUS-0011 LA-LAB,900,950,1,0,1,0,0,16,0,Granoff Music Center 251,Granoff Music Center 251,0
+ES-0065 01-LEC / MUS-0142 01-LEC,900,975,0,0,0,1,0,5,0,Granoff Music Center 252,Granoff Music Center 252,0
+MUS-0007 01-LEC,990,1035,0,0,1,0,0,6,0,Granoff Music Center 252,Cabot Intercultural Ctr 205,1
+MUS-0007 02-LEC,1035,1080,0,0,1,0,0,6,0,Granoff Music Center 252,Jackson Hall 002B - Drama Lab,1
+ES-0065 01-LEC / MUS-0140 01-LEC / MUS-0142 01-LEC,630,705,0,1,0,1,0,7,0,Granoff Music Center 252,Granoff Music Center 252,0
+MUS-0102 01-LEC,720,795,0,1,0,1,0,5,0,Granoff Music Center 252,Jackson Hall 002B - Drama Lab,1
+MUS-0064 01-LEC,810,885,0,1,0,1,0,9,0,Granoff Music Center 252,Jackson Hall 002B - Drama Lab,1
+FMS-0048 01-LEC / MUS-0017 01-LEC,900,1050,1,0,0,0,0,11,0,Granoff Music Center 252,Barnum Dana Complex 204,1
+MUS-0061 01-LEC,810,885,1,0,1,0,0,10,0,Granoff Music Center 252,Jackson Hall Dance Studio,1
+MUS-0011 02-LEC,630,705,0,1,0,1,0,21,0,Granoff Music Center 271,Jackson Hall Dance Lab,1
+CLS-0029 01-LEC / CVS-0053 01-LEC / JS-0029 01-LEC / MDVL-0071 01-LEC / PHIL-0029 01-LEC / REL-0029 01-LEC,720,795,0,1,0,1,0,36,1,Granoff Music Center 271,Barnum Dana Complex 100 Rabb,1
+ENV-0036 01-LEC / MUS-0036 01-LEC,810,885,0,1,0,1,0,24,0,Granoff Music Center 271,Anderson Wing TTC 108(Burden),1
+MUS-0083 01-LEC / MUS-0083 NC-LEC,990,1110,0,1,0,1,0,15,0,Granoff Music Center 271,Aidekman Arts Center 75,1
+MUS-0088 01-LEC / MUS-0088 NC-LEC,1155,1245,1,0,0,0,0,7,0,Granoff Music Center 271,Granoff Music Center 271,0
+MUS-0011 01-LEC,630,705,1,0,1,0,0,13,0,Granoff Music Center 271,Jackson Hall,1
+MUS-0029 01-LEC,810,885,1,0,1,0,0,30,0,Granoff Music Center 271,Jackson Hall,1
+CVS-0030 01-LEC / SOC-0030 01-LEC / WGSS-0040 01-LEC,900,975,1,0,1,0,0,34,1,Granoff Music Center 271,Miner Hall 224,1
+DS-0097 01-LEC,540,690,0,0,0,0,1,16,0,Halligan Hall 169,Granoff Music Center 155,1
+MATH-0032 R28-RCT,810,885,0,0,0,0,1,9,0,Halligan Hall 169,Halligan Hall 169,0
+CS-0105 RC-RCT,810,885,0,0,0,1,0,14,0,Halligan Hall 169,Halligan Hall 169,0
+MATH-0032 R21-RCT,990,1065,0,0,0,1,0,16,0,Halligan Hall 169,Halligan Hall 169,0
+EE-0113 01-LEC / MSE-0110 01-LEC,1110,1260,0,0,0,1,0,16,0,Halligan Hall 169,Granoff Music Center 038,1
+BIO-0256 01-LEC,540,690,0,0,1,0,0,15,0,Halligan Hall 169,Halligan Hall 169,0
+MATH-0291 01-LEC,810,885,0,1,0,0,0,7,0,Halligan Hall 169,Halligan Hall 169,0
+BIO-0051 RCT-RCT,990,1040,0,1,0,0,0,24,0,Halligan Hall 169,Halligan Hall 169,0
+MATH-0042 R18-RCT,1080,1155,0,1,0,0,0,20,0,Halligan Hall 169,Halligan Hall 169,0
+EC-0091 02-LEC,540,615,0,1,0,1,0,7,0,Halligan Hall 169,Joyce Cummings Center 260,1
+CEE-0111 01-LEC / ENV-0112 01-LEC,630,705,0,1,0,1,0,16,0,Halligan Hall 169,Research Lab Wing TTC 338,1
+EE-0103 01-LEC,720,795,0,1,0,1,0,18,0,Halligan Hall 169,Aidekman Arts Center 013,1
+EE-0013 01-LEC / EE-0210 01-LEC,900,975,0,1,0,1,0,16,0,Halligan Hall 169,Granoff Music Center 038,1
+CVS-0061 RB-RCT / PS-0061 RB-RCT,1080,1130,1,0,0,0,0,20,1,Halligan Hall 169,Halligan Hall 169,0
+BME-0123 01-LEC / EE-0123 01-LEC,900,975,1,0,1,0,0,23,0,Halligan Hall 169,Anderson Wing TTC 211,1
+EE-0031 01-LEC,720,795,0,1,0,1,0,24,0,Halligan Hall Adv EE Lab 267,Jackson Hall 5,1
+EE-0031 02-LEC,810,885,0,1,0,1,0,21,0,Halligan Hall Adv EE Lab 267,Jackson Hall Dance Lab,1
+EN-0001 25-LEC,810,885,0,1,0,1,0,25,0,Halligan Hall Intro Lab 109,Halligan Hall Intro Lab 109,0
+EN-0001 01-LEC,900,975,0,1,0,1,0,20,0,Halligan Hall Intro Lab 109,Halligan Hall Intro Lab 109,0
+EN-0001 17-LEC,1080,1155,0,1,0,1,0,20,0,Halligan Hall Intro Lab 109,Halligan Hall Intro Lab 109,0
+PE-0006 A-LEC,900,975,1,0,1,0,0,28,0,Jackson Hall,Jackson Hall,0
+PE-0008 A-LEC,990,1065,1,0,1,0,0,27,0,Jackson Hall,Jackson Hall,0
+FMS-0025 01-LEC / TPS-0071 01-LEC,800,980,0,0,1,0,0,13,1,Jackson Hall 002B - Drama Lab,Jackson Hall 002B - Drama Lab,0
+TPS-0064 01-LEC,900,975,0,1,0,1,0,13,1,Jackson Hall 002B - Drama Lab,Jackson Hall 002B - Drama Lab,0
+PHTM-0063 01-STU,690,840,0,1,0,1,0,11,0,Jackson Hall 004 Photo Lab,Jackson Hall 004 Photo Lab,0
+PHTM-0063 02-STU,900,1050,0,1,0,1,0,12,0,Jackson Hall 004 Photo Lab,Jackson Hall 004 Photo Lab,0
+CHEM-0172 RT-RCT,660,710,0,0,0,0,1,32,0,Jackson Hall 006,Jackson Hall 006,0
+CHEM-0051 RV-RCT,810,860,0,0,0,0,1,29,0,Jackson Hall 006,Jackson Hall 006,0
+PHY-0011 RK-RCT,720,770,0,0,0,1,0,27,0,Jackson Hall 006,Jackson Hall 006,0
+BIO-0132 RA-RCT,810,930,0,0,0,1,0,39,0,Jackson Hall 006,Jackson Hall 006,0
+TPS-0193 01-LEC,540,690,0,0,1,0,0,17,1,Jackson Hall 006,Jackson Hall 006,0
+PHY-0012 RE-RCT,900,950,0,0,1,0,0,19,0,Jackson Hall 006,Jackson Hall 006,0
+MATH-0166 R02-RCT,720,770,0,1,0,0,0,25,0,Jackson Hall 006,Jackson Hall 006,0
+BIO-0050 R-RCT,810,885,0,1,0,0,0,30,0,Jackson Hall 006,Jackson Hall 006,0
+ANTH-0149 02-LEC / CLS-0096 01-LEC / HAA-0092 03-LEC,630,705,0,1,0,1,0,26,0,Jackson Hall 006,Braker Hall 222,1
+CHEM-0051 RA-RCT,570,620,1,0,0,0,0,28,0,Jackson Hall 006,Jackson Hall 006,0
+CHEM-0002 RB-RCT,900,950,1,0,0,0,0,28,0,Jackson Hall 006,Jackson Hall 006,0
+PS-0141 01-LEC,810,885,1,0,1,0,0,17,1,Jackson Hall 006,Jackson Hall 006,0
+CS-0105 RD-RCT,900,975,0,0,0,1,0,14,0,Jackson Hall 5,Jackson Hall 5,0
+EC-0005 RK-RCT,990,1045,0,0,0,1,0,15,0,Jackson Hall 5,Jackson Hall 5,0
+PHY-0001 RB-RCT,570,620,0,0,1,0,0,26,0,Jackson Hall 5,Jackson Hall 5,0
+CHEM-0011 RK-RCT,900,950,0,0,1,0,0,27,0,Jackson Hall 5,Jackson Hall 5,0
+CHEM-0031 RL-RCT,990,1040,0,0,1,0,0,21,0,Jackson Hall 5,Jackson Hall 5,0
+CHEM-0001 RH-RCT,810,860,0,1,0,0,0,25,0,Jackson Hall 5,Jackson Hall 5,0
+CHEM-0011 RG-RCT,960,1010,0,1,0,0,0,17,0,Jackson Hall 5,Jackson Hall 5,0
+CHEM-0001 RA-RCT,810,860,1,0,0,0,0,25,0,Jackson Hall 5,Jackson Hall 5,0
+DNC-0075 01-LEC,570,705,0,0,0,0,1,6,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0030 RA-RCT,1155,1230,0,0,0,1,0,13,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0091 01-LEC / DNC-0193 01-LEC,1080,1230,0,0,1,0,0,20,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0046 01-LEC,540,615,0,1,0,1,0,17,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0172 01-LEC / ENV-0172 01-LEC,720,795,0,1,0,1,0,19,0,Jackson Hall Dance Lab,Robinson Wing TCC 357,1
+DNC-0043 01-LEC,810,885,0,1,0,1,0,20,0,Jackson Hall Dance Lab,East Hall Lounge,1
+DNC-0022 01-LEC,900,975,0,1,0,1,0,11,0,Jackson Hall Dance Lab,574 Boston Avenue 206,1
+DNC-0035 01-LEC,990,1065,0,1,0,1,0,20,0,Jackson Hall Dance Lab,Miner Hall 224,1
+DNC-0030 01-LEC,1080,1155,0,1,0,1,0,13,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0012 01-LEC,540,615,1,0,1,0,0,21,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0014 01-LEC,630,705,1,0,1,0,0,20,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+DNC-0071 01-LEC,810,885,1,0,1,0,0,20,0,Jackson Hall Dance Lab,Jackson Hall Dance Lab,0
+CSHD-0178 01-LEC / DNC-0189 01-LEC,630,705,1,0,1,0,0,17,0,Jackson Hall Dance Studio,Jackson Hall Dance Studio,0
+DNC-0067 01-LEC / LAS-0060 A-LEC,810,885,1,0,1,0,0,19,0,Jackson Hall Dance Studio,574 Boston Avenue 202,1
+MATH-0032 R11-RCT,540,615,0,0,0,0,1,13,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+CS-0105 RH-RCT,630,705,0,0,0,0,1,16,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+MATH-0032 R12-RCT,720,795,0,0,0,0,1,15,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+EC-0132 01-SEM,810,960,0,0,0,0,1,18,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+EM-0295 02-SEM,540,720,0,0,0,1,0,12,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+EM-0051 01-LEC,1080,1260,0,0,0,1,0,8,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+EC-0148 01-SEM,540,690,0,1,0,0,0,24,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+EM-0051 02-LEC,1080,1260,0,1,0,0,0,23,0,Joyce Cummings Center 074,Granoff Music Center 155,1
+EM-0052 03-LEC,720,795,0,1,0,1,0,21,0,Joyce Cummings Center 074,Joyce Cummings Center 074,0
+CEE-0034 01-LEC,810,885,0,1,0,1,0,11,0,Joyce Cummings Center 074,Bromfield-Pearson 005,1
+EM-0052 04-LEC,900,975,0,1,0,1,0,20,0,Joyce Cummings Center 074,Jackson Hall Dance Lab,1
+EM-0052 06-LEC,990,1065,0,1,0,1,0,18,0,Joyce Cummings Center 074,East Hall Lounge,1
+EC-0091 01-LEC,540,615,1,0,1,0,0,8,0,Joyce Cummings Center 074,Robinson Wing TCC 357,1
+BME-0144 01-LEC / CS-0166 01-LEC,630,705,1,0,1,0,0,15,0,Joyce Cummings Center 074,Granoff Music Center 085,1
+CS-0151 01-LEC,810,885,1,0,1,0,0,6,0,Joyce Cummings Center 074,Research Lab Wing TTC 027A,1
+EM-0052 05-LEC,900,975,1,0,1,0,0,21,0,Joyce Cummings Center 074,Jackson Hall Dance Lab,1
+EM-0052 01-LEC,990,1065,1,0,1,0,0,20,0,Joyce Cummings Center 074,Anderson Wing TTC Comp Lab318,1
+EM-0054 02-LEC,1080,1155,1,0,1,0,0,21,0,Joyce Cummings Center 074,Granoff Music Center 251,1
+EC-0179 01-LEC,540,690,0,0,0,0,1,20,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+MATH-0034 R08-RCT,720,795,0,0,0,0,1,15,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+CS-0062 03-WKS,810,870,0,0,0,0,1,4,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+MATH-0032 R23-RCT,540,615,0,0,0,1,0,15,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+MATH-0042 R07-RCT,720,795,0,0,0,1,0,20,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+CS-0160 RC-RCT / CS-0160 RD-RCT,810,885,0,0,0,1,0,15,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+CS-0160 RF-RCT,900,975,0,0,0,1,0,17,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+MATH-0034 R19-RCT,1170,1245,0,0,0,1,0,5,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+EE-0193 02-LEC,540,720,0,0,1,0,0,6,0,Joyce Cummings Center 076,Joyce Cummings Center 201,1
+AMER-0141 01-LEC / CVS-0187 01-LEC / ENT-0141 01-LEC / TCS-0141 01-LEC,800,980,0,1,0,0,0,17,1,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+EC-0159 01-LEC,630,705,0,1,0,1,0,9,0,Joyce Cummings Center 076,Joyce Cummings Center 280,1
+CS-0162 01-LEC,990,1065,0,1,0,1,0,8,0,Joyce Cummings Center 076,Granoff Music Center 252,1
+PSY-0112 01-LEC,1080,1155,0,1,0,1,0,17,1,Joyce Cummings Center 076,Research Lab Wing TTC 223,1
+CS-0153 02-LEC / DS-0153 02-LEC,810,885,1,0,1,0,0,12,0,Joyce Cummings Center 076,Anderson Wing TTC Comp Lab318,1
+CS-0260 01-LEC / MATH-0221 01-LEC,900,975,1,0,1,0,0,17,0,Joyce Cummings Center 076,Joyce Cummings Center 076,0
+EM-0054 01-LEC,990,1065,1,0,1,0,0,20,0,Joyce Cummings Center 076,Granoff Music Center 271,1
+EM-0052 02-LEC,1080,1155,1,0,1,0,0,18,0,Joyce Cummings Center 076,Anderson Wing TTC Comp Lab318,1
+EM-0120 01-LEC / ENT-0120 01-LEC / TML-0120 01-LEC,510,690,0,0,0,0,1,18,1,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+DATA-0201 LA-LAB,900,975,0,0,0,1,0,10,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+ENT-0103 02-LEC,1080,1260,0,0,0,1,0,19,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+ENT-0163 01-LEC,1080,1260,0,0,1,0,0,35,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+ENT-0100 01-LEC,1080,1260,0,1,0,0,0,26,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+CS-0150 03-LEC,540,615,0,1,0,1,0,14,0,Joyce Cummings Center 140,Granoff Music Center 038,1
+MATH-0063 01-LEC,630,705,0,1,0,1,0,14,0,Joyce Cummings Center 140,Granoff Music Center 038,1
+CS-0012 01-LEC / CS-0201 01-LEC,720,795,0,1,0,1,0,11,0,Joyce Cummings Center 140,Aidekman Arts Ctr Costume Sho,1
+DATA-0201 01-LEC,810,885,0,1,0,1,0,11,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+EE-0020 01-LEC,990,1065,0,1,0,1,0,35,0,Joyce Cummings Center 140,Anderson Wing TTC 211,1
+ENT-0101 04-LEC,1080,1260,1,0,0,0,0,31,0,Joyce Cummings Center 140,Joyce Cummings Center 140,0
+MATH-0135 01-LEC,540,615,1,0,1,0,0,24,0,Joyce Cummings Center 140,Anderson Wing TTC 022(Blake,1
+AAST-0094 01-LEC / RCD-0094 08-LEC / SOC-0006 01-LEC / SOC-0149 05-LEC,630,705,1,0,1,0,0,37,1,Joyce Cummings Center 140,Miner Hall 224,1
+MATH-0087 01-LEC,810,885,1,0,1,0,0,34,0,Joyce Cummings Center 140,Anderson Wing TTC 306,1
+MATH-0065 02-LEC,900,975,1,0,1,0,0,30,0,Joyce Cummings Center 140,Anderson Wing TTC 022(Blake,1
+CS-0177 01-LEC,990,1065,1,0,1,0,0,19,0,Joyce Cummings Center 140,Granoff Music Center 251,1
+CS-0291 01-LEC,900,975,0,0,0,1,0,40,0,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+ENT-0014 01-LEC / TML-0014 01-LEC,900,975,0,1,0,0,0,24,1,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+CS-0020 01-LEC,540,615,0,1,0,1,0,12,0,Joyce Cummings Center 160,Granoff Music Center 252,1
+EC-0107 01-LEC / EC-0109 01-LEC,630,705,0,1,0,1,0,30,0,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+EC-0050 02-LEC,720,795,0,1,0,1,0,81,0,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+EC-0050 01-LEC,810,885,0,1,0,1,0,49,0,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+MATH-0065 01-LEC,990,1065,0,1,0,1,0,30,0,Joyce Cummings Center 160,Granoff Music Center 271,1
+MATH-0287 01-LEC,1080,1155,0,1,0,1,0,10,0,Joyce Cummings Center 160,Joyce Cummings Center 160,0
+MATH-0146 01-LEC,810,885,1,0,1,0,0,11,0,Joyce Cummings Center 160,Anderson Wing TTC 112(Nelson),1
+CS-0121 01-LEC,900,975,1,0,1,0,0,29,0,Joyce Cummings Center 160,Anderson Wing TTC 312,1
+CHBE-0160 01-LEC,990,1065,1,0,1,0,0,39,0,Joyce Cummings Center 160,Anderson Wing TTC 211,1
+CS-0115 01-LEC,1080,1155,1,0,1,0,0,56,0,Joyce Cummings Center 160,Anderson Wing TTC 206,1
+CS-0061 01-LEC / MATH-0061 01-LEC,570,620,1,0,1,0,1,24,0,Joyce Cummings Center 160,Anderson Wing TTC 208,1
+CS-0061 02-LEC / MATH-0061 02-LEC,630,680,1,0,1,0,1,35,0,Joyce Cummings Center 160,Anderson Wing TTC 206,1
+EC-0201 RA-RCT,570,620,0,0,0,0,1,11,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+EE-0191 01-LEC,630,720,0,0,0,0,1,23,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+PSY-0022 01-LEC,540,690,0,0,0,1,0,17,1,Joyce Cummings Center 170,Research Lab Wing TTC 120,1
+ENT-0101 03-LEC,800,980,0,0,0,1,0,27,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+EC-0008 RC-RCT,1080,1130,0,0,0,1,0,21,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+EM-0203 02-LEC / EM-0255 01-SEM / TML-0203 02-LEC,800,980,0,0,1,0,0,21,1,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+EM-0221 01-SEM,540,720,0,1,0,0,0,21,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+ENT-0103 01-LEC,800,980,0,1,0,0,0,43,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+MATH-0021 03-LEC,990,1065,0,1,0,1,0,30,0,Joyce Cummings Center 170,Research Lab Wing TTC 029D,1
+CSHD-0211 01-LEC,810,960,1,0,0,0,0,43,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+ENT-0105 02-LEC,1035,1215,1,0,0,0,0,31,0,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+UEP-0250 01-LEC,540,615,1,0,1,0,0,17,1,Joyce Cummings Center 170,Joyce Cummings Center 170,0
+BIO-0110 01-LEC,630,705,1,0,1,0,0,80,0,Joyce Cummings Center 170,Robinson Wing TTC 253,1
+BIO-0132 RC-RCT,600,720,0,0,0,0,1,35,0,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+EC-0013 RB-RCT,1080,1130,0,0,0,1,0,25,0,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+MATH-0032 R22-RCT,1170,1245,0,0,0,1,0,15,0,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+EM-0153 01-LEC,1080,1260,0,0,1,0,0,28,0,Joyce Cummings Center 180,Anderson Wing TTC 022(Blake,1
+CS-0023 01-LEC,1080,1260,0,1,0,0,0,7,0,Joyce Cummings Center 180,Granoff Music Center 038,1
+EC-0008 01-LEC / EC-0009 01-LEC,540,615,0,1,0,1,0,70,0,Joyce Cummings Center 180,Paige Hall Crane 113,1
+CS-0138 01-LEC,630,705,0,1,0,1,0,41,0,Joyce Cummings Center 180,Aidekman Arts Center 012,1
+CS-0112 01-LEC,720,795,0,1,0,1,0,22,0,Joyce Cummings Center 180,Jackson Hall,1
+BME-0011 01-LEC,810,885,0,1,0,1,0,59,0,Joyce Cummings Center 180,Anderson Wing TTC 206,1
+EN-0001 14-LEC,900,975,0,1,0,1,0,22,0,Joyce Cummings Center 180,574 Boston Avenue 404,1
+CS-0131 01-LEC,990,1065,0,1,0,1,0,44,0,Joyce Cummings Center 180,Granoff Music Center 155,1
+PSY-0025 01-LEC,1110,1260,1,0,0,0,0,17,1,Joyce Cummings Center 180,Eaton Hall 370,1
+MATH-0019 02-LEC,540,615,1,0,1,0,0,30,0,Joyce Cummings Center 180,Anderson Wing TTC 312,1
+CSHD-0064 01-LEC,630,705,1,0,1,0,0,81,0,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+ACL-0101 01-LEC / ACL-0101 02-LEC,720,795,1,0,1,0,0,76,0,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+BIO-0144 A-LEC,810,885,1,0,1,0,0,39,0,Joyce Cummings Center 180,Granoff Music Center 155,1
+CEE-0101 01-LEC / EE-0193 03-LEC / ENV-0161 01-LEC / ME-0174 01-LEC / STS-0101 01-LEC / UEP-0133 01-LEC,900,975,1,0,1,0,0,43,1,Joyce Cummings Center 180,Joyce Cummings Center 180,0
+MATH-0166 01-LEC,990,1065,1,0,1,0,0,56,0,Joyce Cummings Center 180,Anderson Wing TTC 206,1
+EM-0242 01-SEM,540,720,0,0,0,1,0,21,0,Joyce Cummings Center 201,Joyce Cummings Center 201,0
+ENT-0015 01-LEC / TML-0015 01-LEC,510,690,0,1,0,0,0,21,1,Joyce Cummings Center 201,Joyce Cummings Center 201,0
+PHTM-0065 01-STU,870,1020,0,0,1,1,0,8,0,Joyce Cummings Center 220,Joyce Cummings Center 220,0
+PHTM-0065 02-STU,1020,1170,0,0,1,1,0,12,0,Joyce Cummings Center 220,Joyce Cummings Center 220,0
+GIS-0112 01-LEC,540,690,0,0,0,0,1,23,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+ECS-0101 01-LEC / ECS-0102 01-LEC / GIS-0110 01-LEC / GIS-0111 01-LEC,570,720,0,0,0,0,1,22,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+UEP-0293 LB-LAB,720,780,0,0,0,0,1,13,1,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+ME-0010 L5-LAB,810,885,0,0,0,0,1,27,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+CSHD-0254 01-LEC,540,720,0,0,0,1,0,18,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+ME-0010 L1-LAB,720,795,0,0,0,1,0,14,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+ME-0010 L2-LAB,810,885,0,0,0,1,0,29,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+UEP-0293 LA-LAB,900,960,0,0,0,1,0,13,1,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+ENV-0121 01-LEC / UEP-0121 01-LEC,540,690,0,0,1,0,0,17,1,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+CEE-0187 01-LEC,990,1170,0,0,1,0,0,30,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+CSHD-0146 01-LEC / LEAD-0274 01-LEC,540,690,1,0,0,0,0,19,0,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+CEE-0193 03-LEC / GIS-0205 01-LEC,810,960,1,0,0,0,0,9,0,Joyce Cummings Center 225,Granoff Music Center 038,1
+UEP-0293 LC-LAB,960,1020,1,0,0,0,0,13,1,Joyce Cummings Center 225,Joyce Cummings Center 225,0
+EN-0001 18L1-LAB,540,615,0,0,0,0,1,4,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0040 LA-LAB,630,705,0,0,0,0,1,15,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0040 LC-LAB,720,795,0,0,0,0,1,16,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0040 LE-LAB,810,885,0,0,0,0,1,3,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+EN-0001 18-LEC,630,705,0,0,0,1,0,7,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0011 LA-LAB,540,615,0,0,1,0,0,12,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0011 LC-LAB,630,705,0,0,1,0,0,13,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0011 LE-LAB,810,885,0,0,1,0,0,18,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0011 LG-LAB,900,975,0,0,1,0,0,2,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0015 LA-LAB,540,615,0,1,0,0,0,9,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0015 LB-LAB,630,705,0,1,0,0,0,12,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0015 LD-LAB,810,885,0,1,0,0,0,7,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0015 LF-LAB,900,975,0,1,0,0,0,19,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0015 LJ-LAB,1080,1155,0,1,0,0,0,10,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+EN-0001 18L2-LAB,540,615,1,0,0,0,0,3,0,Joyce Cummings Center 235,Joyce Cummings Center 235,0
+CS-0040 LB-LAB,630,705,0,0,0,0,1,9,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0040 LD-LAB,720,795,0,0,0,0,1,1,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0040 LF-LAB,810,885,0,0,0,0,1,10,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0011 LB-LAB,630,705,0,0,1,0,0,18,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0011 LD-LAB,810,885,0,0,1,0,0,21,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0011 LF-LAB,900,975,0,0,1,0,0,11,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0011 LH-LAB,990,1065,0,0,1,0,0,9,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0011 LJ-LAB,1080,1155,0,0,1,0,0,12,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0015 LC-LAB,630,705,0,1,0,0,0,8,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0015 LE-LAB,810,885,0,1,0,0,0,5,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+CS-0015 LG-LAB,900,975,0,1,0,0,0,7,0,Joyce Cummings Center 240,Joyce Cummings Center 240,0
+MATH-0135 R01-RCT,570,620,0,0,0,0,1,25,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+EC-0107 RA-RCT,630,680,0,0,0,0,1,30,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+MATH-0032 R20-RCT,1170,1245,0,0,0,1,0,9,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+ENT-0105 01-LEC,800,980,0,0,1,0,0,35,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+EC-0060 RC-RCT,1170,1220,0,1,0,0,0,25,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+CS-0133 01-LEC,540,615,0,1,0,1,0,13,0,Joyce Cummings Center 260,Jackson Hall Dance Studio,1
+EC-0030 01-LEC,630,705,0,1,0,1,0,32,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+MATH-0128 01-LEC,810,885,0,1,0,1,0,25,0,Joyce Cummings Center 260,Granoff Music Center 251,1
+MATH-0185 01-LEC,900,975,0,1,0,1,0,9,0,Joyce Cummings Center 260,Granoff Music Center 251,1
+EC-0150 01-LEC,990,1065,0,1,0,1,0,35,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+EC-0151 01-LEC,1080,1155,0,1,0,1,0,29,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+EM-0201 02-LEC / TML-0201 02-LEC,800,980,1,0,0,0,0,17,1,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+EC-0014 01-LEC / EC-0017 01-LEC,540,615,1,0,1,0,0,24,0,Joyce Cummings Center 260,Anderson Wing TTC 309,1
+CH-0112 01-LEC / EC-0048 01-LEC,630,705,1,0,1,0,0,21,0,Joyce Cummings Center 260,Joyce Cummings Center 260,0
+CS-0118 01-LEC,990,1065,1,0,1,0,0,32,0,Joyce Cummings Center 260,Anderson Wing TTC 312,1
+CS-0153 03-LEC,1080,1155,1,0,1,0,0,5,0,Joyce Cummings Center 260,Research Lab Wing TTC 120,1
+MATH-0134 R01-RCT,570,620,0,0,0,0,1,12,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EC-0012 RD-RCT,1080,1130,0,0,0,1,0,25,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+MATH-0034 R10-RCT,1170,1245,0,0,0,1,0,2,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EC-0060 RE-RCT,1080,1130,0,0,1,0,0,26,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EC-0012 RC-RCT,1080,1130,0,1,0,0,0,25,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EC-0150 02-LEC,540,615,0,1,0,1,0,24,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+MATH-0145 01-LEC,630,705,0,1,0,1,0,25,0,Joyce Cummings Center 265,Granoff Music Center 251,1
+CS-0171 01-LEC,720,795,0,1,0,1,0,32,0,Joyce Cummings Center 265,Tisch Library 304-Auditorium,1
+EC-0203 01-LEC,810,885,0,1,0,1,0,14,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EE-0104 01-LEC,900,975,0,1,0,1,0,47,0,Joyce Cummings Center 265,Granoff Music Center 155,1
+EC-0161 01-LEC,990,1065,0,1,0,1,0,30,0,Joyce Cummings Center 265,Cabot Intercultural Ctr ASEAN,1
+DATA-0221 01-LEC,1080,1260,1,0,0,0,0,12,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+BIO-0162 01-LEC / BME-0162 01-LEC / CHBE-0162 01-LEC,540,615,1,0,1,0,0,43,0,Joyce Cummings Center 265,Granoff Music Center 075,1
+MATH-0134 02-LEC,810,885,1,0,1,0,0,12,0,Joyce Cummings Center 265,Anderson Wing TTC 022(Blake,1
+CS-0113 01-LEC,900,975,1,0,1,0,0,20,0,Joyce Cummings Center 265,Research Lab Wing TTC 027A,1
+MATH-0021 01-LEC,990,1065,1,0,1,0,0,42,0,Joyce Cummings Center 265,Anderson Wing TTC 112(Nelson),1
+EN-0001 08-LEC,630,705,1,0,1,0,1,30,0,Joyce Cummings Center 265,Joyce Cummings Center 265,0
+EC-0203 RA-RCT,630,680,0,0,0,0,1,14,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+EM-0292 06-SEM / EM-0295 06-SEM,900,990,0,0,0,1,0,20,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+EC-0215 01-LEC,900,975,0,1,0,0,0,4,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+PS-0112 01-LEC,540,615,0,1,0,1,0,17,1,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+CS-0011 02-LEC,630,705,0,1,0,1,0,58,0,Joyce Cummings Center 270,Granoff Music Center 155,1
+CS-0011 01-LEC,720,795,0,1,0,1,0,58,0,Joyce Cummings Center 270,Granoff Music Center 155,1
+CS-0170 01-LEC / MATH-0191 01-LEC,810,885,0,1,0,1,0,94,0,Joyce Cummings Center 270,Aidekman Arts Center Cohen Au,1
+PSY-0032 01-LEC,990,1065,0,1,0,1,0,17,1,Joyce Cummings Center 270,Research Lab Wing TTC 120,1
+EC-0035 01-LEC,540,615,1,0,1,0,0,37,0,Joyce Cummings Center 270,Anderson Wing TTC 206,1
+CS-0105 01-LEC,630,705,1,0,1,0,0,82,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+EC-0013 01-LEC,810,885,1,0,1,0,0,109,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+CS-0010 01-LEC,900,975,1,0,1,0,0,147,0,Joyce Cummings Center 270,Joyce Cummings Center 270,0
+PSY-0026 01-LEC,1080,1155,1,0,1,0,0,17,1,Joyce Cummings Center 270,Eaton Hall 273,1
+EM-0221 RA-RCT,540,720,0,0,0,0,1,21,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+MATH-0051 R11-RCT,1170,1245,0,0,0,1,0,6,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+MATH-0051 R08-RCT,1170,1245,0,1,0,0,0,3,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0157 01-LEC,540,615,0,1,0,1,0,36,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+MATH-0016 01-LEC,630,705,0,1,0,1,0,38,0,Joyce Cummings Center 280,Jackson Hall 006,1
+MATH-0019 01-LEC,720,795,0,1,0,1,0,39,0,Joyce Cummings Center 280,Aidekman Arts Center 012,1
+EC-0119 01-LEC,810,885,0,1,0,1,0,29,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0170 01-LEC,900,975,0,1,0,1,0,37,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0016 01-LEC,990,1065,0,1,0,1,0,23,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0024 01-LEC,1080,1155,0,1,0,1,0,20,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0011 RG-RCT,1170,1220,1,0,0,0,0,19,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0162 01-LEC,540,615,1,0,1,0,0,31,0,Joyce Cummings Center 280,Miner Hall 224,1
+EC-0162 02-LEC,630,705,1,0,1,0,0,35,0,Joyce Cummings Center 280,Paige Hall Terrace 010,1
+EC-0201 01-LEC,810,885,1,0,1,0,0,11,0,Joyce Cummings Center 280,Joyce Cummings Center 280,0
+EC-0015 02-LEC,900,975,1,0,1,0,0,29,0,Joyce Cummings Center 280,Anderson Wing TTC 210,1
+EC-0015 03-LEC,990,1065,1,0,1,0,0,24,0,Joyce Cummings Center 280,Research Lab Wing TTC 029D,1
+MATH-0155 01-LEC,1080,1155,1,0,1,0,0,15,0,Joyce Cummings Center 280,Research Lab Wing TTC 327,1
+ENT-0107 02-LEC,510,690,0,0,0,1,0,23,0,Joyce Cummings Center 301,Joyce Cummings Center 301,0
+ENT-0164 01-LEC,800,980,0,0,0,1,0,12,0,Joyce Cummings Center 301,Joyce Cummings Center 301,0
+ENT-0107 01-LEC,510,690,0,1,0,0,0,27,0,Joyce Cummings Center 301,Joyce Cummings Center 301,0
+CVS-0180 01-LEC / ENT-0142 01-LEC,800,980,1,0,0,0,0,22,0,Joyce Cummings Center 301,Joyce Cummings Center 301,0
+EC-0012 RE-RCT,510,560,0,0,0,0,1,25,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0011 RD-RCT,570,620,0,0,0,0,1,18,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0013 RE-RCT,630,680,0,0,0,0,1,17,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0013 RD-RCT,720,770,0,0,0,0,1,23,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+MATH-0165 R05-RCT,810,860,0,0,0,0,1,28,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+CS-0160 RA-RCT / CS-0160 RB-RCT,720,795,0,0,0,1,0,24,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+CS-0160 RE-RCT,900,975,0,0,0,1,0,24,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0005 RN-RCT,1080,1130,0,0,0,1,0,3,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+ENT-0011 02-LEC / TML-0011 02-LEC,800,980,0,0,1,0,0,30,1,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+CS-0170 RD-RCT / MATH-0191 RD-RCT,990,1065,0,0,1,0,0,29,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0011 RH-RCT,1170,1220,0,0,1,0,0,23,0,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+ENT-0112 01-LEC / TML-0112 01-LEC,1080,1260,0,1,0,0,0,27,1,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+UEP-0254 01-LEC,540,615,0,1,0,1,0,17,1,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0015 01-LEC,630,705,0,1,0,1,0,30,0,Joyce Cummings Center 302,Paige Hall Terrace 010,1
+CEE-0006 02-LEC / CH-0116 02-LEC,810,885,0,1,0,1,0,29,0,Joyce Cummings Center 302,Anderson Wing TTC 208,1
+MATH-0019 03-LEC,990,1065,0,1,0,1,0,31,0,Joyce Cummings Center 302,Jackson Hall 006,1
+ENT-0011 01-LEC / TML-0011 01-LEC,800,980,1,0,0,0,0,30,1,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EM-0126 A-LEC / ENT-0126 A-LEC / TML-0126 A-LEC,1080,1260,1,0,0,0,0,27,1,Joyce Cummings Center 302,Joyce Cummings Center 302,0
+EC-0015 04-LEC,540,615,1,0,1,0,0,10,0,Joyce Cummings Center 302,Research Lab Wing TTC 223,1
+EE-0152 01-LEC,630,705,1,0,1,0,0,29,0,Joyce Cummings Center 302,Anderson Wing TTC 022(Blake,1
+CS-0202 01-LEC,630,705,0,0,0,0,1,9,0,Joyce Cummings Center 402,Joyce Cummings Center 402,0
+ENT-0101 02-LEC,510,690,0,1,0,0,0,10,0,Joyce Cummings Center 402,Joyce Cummings Center 402,0
+CS-0117 01-LEC,990,1065,0,1,0,1,0,17,0,Joyce Cummings Center 402,Aidekman Arts Ctr Costume Sho,1
+CS-0013 01-LEC / CS-0202 01-LEC,630,705,1,0,1,0,0,9,0,Joyce Cummings Center 402,Joyce Cummings Center 402,0
+CS-0152 02-LEC,810,885,1,0,1,0,0,18,0,Joyce Cummings Center 402,Granoff Music Center 085,1
+CS-0291 02-LEC / ME-0291 03-LEC,810,870,0,0,0,0,1,7,0,Joyce Cummings Center 435,Joyce Cummings Center 435,0
+MATH-0070 R01-RCT,540,615,0,0,0,0,1,17,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0165 R02-RCT,630,680,0,0,0,0,1,29,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0165 R03-RCT,720,770,0,0,0,0,1,29,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0165 R04-RCT,810,860,0,0,0,0,1,29,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0042 R12-RCT,540,615,0,0,0,1,0,19,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0042 R09-RCT,900,975,0,0,0,1,0,19,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0051 R09-RCT,990,1065,0,0,0,1,0,14,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0032 R04-RCT,1080,1155,0,0,0,1,0,15,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0070 R08-RCT,1170,1245,0,0,0,1,0,10,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0042 R06-RCT,540,615,0,1,0,0,0,19,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0042 R14-RCT,720,795,0,1,0,0,0,20,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0051 R07-RCT,1080,1155,0,1,0,0,0,6,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0042 R19-RCT,1170,1245,0,1,0,0,0,10,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0275 01-LEC,630,705,0,1,0,1,0,9,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+CS-0150 02-LEC,810,885,0,1,0,1,0,5,0,Joyce Cummings Center 502,Granoff Music Center 252,1
+MATH-0235 01-LEC,540,615,1,0,1,0,0,16,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0245 01-LEC,630,705,1,0,1,0,0,6,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0255 01-LEC,810,885,1,0,1,0,0,6,0,Joyce Cummings Center 502,Joyce Cummings Center 502,0
+MATH-0015 01-LEC,1080,1155,1,0,1,0,0,29,0,Joyce Cummings Center 502,Anderson Wing TTC 312,1
+EC-0011 RB-RCT,510,560,0,0,0,0,1,10,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+MATH-0165 R01-RCT,570,620,0,0,0,0,1,28,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+MATH-0032 R24-RCT,630,705,0,0,0,0,1,16,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+CS-0201 01-LEC,720,795,0,0,0,0,1,11,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0005 RO-RCT,810,860,0,0,0,0,1,22,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0005 RP-RCT,870,920,0,0,0,0,1,12,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0015 01RA-RCT,1080,1130,0,0,0,1,0,30,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0013 RA-RCT,1170,1220,0,0,0,1,0,19,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EM-0292 02-SEM,540,720,0,0,1,0,0,20,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0060 RD-RCT,1170,1220,0,0,1,0,0,22,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0120 01-LEC,540,615,0,1,0,1,0,29,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+EC-0175 01-LEC,630,705,0,1,0,1,0,30,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+CS-0107 01-LEC,720,795,0,1,0,1,0,11,0,Joyce Cummings Center 610,Granoff Music Center 252,1
+PSY-0126 01-LEC,900,975,0,1,0,1,0,17,1,Joyce Cummings Center 610,Research Lab Wing TTC 027E,1
+CS-0152 01-LEC,990,1065,0,1,0,1,0,10,0,Joyce Cummings Center 610,Jackson Hall 002B - Drama Lab,1
+ENT-0090 01-LEC,1080,1260,1,0,0,0,0,23,0,Joyce Cummings Center 610,Joyce Cummings Center 610,0
+CS-0150 04-LEC,810,885,1,0,1,0,0,6,0,Joyce Cummings Center 610,Bromfield-Pearson 007,1
+CS-0150 01-LEC,900,975,1,0,1,0,0,5,0,Joyce Cummings Center 610,Granoff Music Center 252,1
+CS-0151 02-LEC,990,1065,1,0,1,0,0,13,0,Joyce Cummings Center 610,Research Lab Wing TTC 223,1
+EC-0005 RE-RCT,510,560,0,0,0,0,1,19,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RF-RCT,570,620,0,0,0,0,1,24,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RG-RCT,630,680,0,0,0,0,1,23,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0299 01-SEM,720,795,0,0,0,0,1,19,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+CVS-0133 01-SEM / EC-0136 01-SEM,810,960,0,0,0,0,1,18,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0231 01-LEC,735,885,0,0,0,1,0,6,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0011 RF-RCT,1170,1220,0,0,0,1,0,22,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0011 RA-RCT,510,560,0,0,1,0,0,1,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0011 RC-RCT,570,620,0,0,1,0,0,11,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0211 01-LEC,840,890,0,0,1,0,0,7,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RA-RCT,1080,1130,0,0,1,0,0,24,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RD-RCT,1170,1220,0,0,1,0,0,10,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0114 01-LEC,600,750,0,1,0,0,0,25,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0011 RE-RCT,1170,1220,0,1,0,0,0,19,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+MATH-0125 01-LEC,990,1065,0,1,0,1,0,18,0,Joyce Cummings Center 614,Granoff Music Center 085,1
+EC-0207 01-LEC,1080,1155,0,1,0,1,0,8,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RB-RCT,1080,1130,1,0,0,0,0,24,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+EC-0005 RC-RCT,1170,1220,1,0,0,0,0,14,0,Joyce Cummings Center 614,Joyce Cummings Center 614,0
+MATH-0153 01-LEC,900,975,1,0,1,0,0,22,0,Joyce Cummings Center 614,Anderson Wing TTC 208,1
+BIO-0105 RA-RCT,810,860,0,0,0,0,1,86,0,Lane Hall 100,Lane Hall 100,0
+CSHD-0191 01-LEC,810,960,0,0,0,1,0,39,0,Lane Hall 100,Lane Hall 100,0
+CLS-0039 RB-RCT / HIST-0058 RB-RCT / MDVL-0058 RB-RCT,990,1045,0,0,0,1,0,47,0,Lane Hall 100,Lane Hall 100,0
+HIST-0053 RB-RCT,1080,1130,0,0,0,1,0,46,0,Lane Hall 100,Lane Hall 100,0
+HIST-0053 RC-RCT,1170,1220,0,0,0,1,0,22,0,Lane Hall 100,Lane Hall 100,0
+ACL-0100 04-LEC,720,795,0,0,1,0,0,7,0,Lane Hall 100,Lane Hall 100,0
+EXP-0016 F-LEC,1080,1230,0,0,1,0,0,20,0,Lane Hall 100,Lane Hall 100,0
+PSY-0012 01-LEC,810,960,0,1,0,0,0,17,1,Lane Hall 100,Robinson Wing TCC 357,1
+HIST-0089 WH-LEC,1080,1155,0,1,0,0,0,41,0,Lane Hall 100,Barnum Dana Complex LL08,1
+LAS-0072 01-LEC / SOC-0072 01-LEC,540,615,0,1,0,1,0,37,1,Lane Hall 100,Eaton Hall 250,1
+CSHD-0061 01-LEC,630,705,0,1,0,1,0,43,0,Lane Hall 100,Lane Hall 100,0
+BIO-0190 01-LEC,720,795,0,1,0,1,0,15,0,Lane Hall 100,Granoff Music Center 038,1
+ACL-0100 03-LEC,720,795,1,0,0,0,0,6,0,Lane Hall 100,Lane Hall 100,0
+ARCH-0026 01-LEC / ARCH-0126 01-LEC / CLS-0026 01-LEC / HIST-0076 01-LEC / ILVS-0026 01-LEC,630,705,1,0,1,0,0,69,0,Lane Hall 100,Granoff Music Center 075,1
+CLS-0034 01-LEC / HIST-0049 01-LEC,810,885,1,0,1,0,0,55,0,Lane Hall 100,Granoff Music Center 075,1
+ANTH-0126 01-LEC,900,975,1,0,1,0,0,76,0,Lane Hall 100,Lane Hall 100,0
+ANTH-0149 03-LEC / ARCH-0052 01-LEC / CLS-0096 02-LEC / HAA-0092 04-LEC / HAA-0192 04-LEC,990,1065,1,0,1,0,0,32,0,Lane Hall 100,Miner Hall 224,1
+CLS-0041 RE-RCT / CVS-0018 RE-RCT / PHIL-0041 RE-RCT / PS-0041 RE-RCT,810,860,0,0,0,0,1,20,1,Lane Hall 100A,Lane Hall 100A,0
+CS-0170 RC-RCT / MATH-0191 RC-RCT,900,975,0,0,1,0,0,21,0,Lane Hall 100A,Lane Hall 100A,0
+ACL-0100 01-LEC,720,795,0,1,0,0,0,11,0,Lane Hall 100A,Lane Hall 100A,0
+ENG-0001 02-LEC,540,615,0,1,0,1,0,14,0,Lane Hall 100A,Lane Hall 100A,0
+ENG-0067 01-LEC / ILVS-0030 01-LEC,630,705,0,1,0,1,0,15,0,Lane Hall 100A,Braker Hall 223,1
+SPN-0030 A-LEC,810,885,0,1,0,1,0,17,1,Lane Hall 100A,Olin Language Arts Ctr 116,1
+ENG-0001 31-LEC,900,975,0,1,0,1,0,14,0,Lane Hall 100A,Lane Hall 100A,0
+PS-0167 01-LEC,990,1065,0,1,0,1,0,17,1,Lane Hall 100A,Lane Hall 100A,0
+ENG-0001 29-LEC,540,615,1,0,1,0,0,12,0,Lane Hall 100A,Lane Hall 100A,0
+ENG-0001 13-LEC,630,705,1,0,1,0,0,15,0,Lane Hall 100A,Lane Hall 100A,0
+PS-0188 02-LEC,810,885,1,0,1,0,0,17,1,Lane Hall 100A,Lane Hall 100A,0
+POR-0011 A-LEC,990,1065,1,0,1,0,0,17,1,Lane Hall 100A,Olin Language Arts Ctr 002,1
+SPN-0002 L-LEC,1080,1130,1,1,0,1,0,17,1,Lane Hall 100A,Olin Language Arts Ctr 113,1
+PS-0008 01-LEC,720,795,0,0,0,0,1,17,1,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+ED-0241 01-LEC / ED-0241 02-LEC,810,990,0,0,0,1,0,27,0,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+EC-0008 RA-RCT,990,1045,0,0,0,1,0,25,0,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+CLS-0186 01-LEC / DH-0150 01-LEC / EXP-0020 01-LEC,1080,1260,0,0,0,1,0,6,0,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+GRK-0003 01-LEC / GRK-0113 01-LEC,810,960,0,1,0,0,0,16,0,Lincoln-Filene Ctr 201,Barnum Dana Complex LL26,1
+CVS-0061 RC-RCT / PS-0061 RC-RCT,990,1040,0,1,0,0,0,20,1,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+HAA-0081 01-LEC / HAA-0181 01-LEC,540,615,0,1,0,1,0,30,0,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+PHIL-0002 10-LEC,630,705,0,1,0,1,0,15,0,Lincoln-Filene Ctr 201,Barnum Dana Complex LL34,1
+SOC-0181 01-SEM / WGSS-0181 01-SEM,810,960,1,0,0,0,0,6,1,Lincoln-Filene Ctr 201,Miner Hall 221,1
+ENG-0002 10-LEC,540,615,1,0,1,0,0,12,0,Lincoln-Filene Ctr 201,Lincoln-Filene Ctr 201,0
+PHIL-0048 01-LEC,630,705,1,0,1,0,0,26,0,Lincoln-Filene Ctr 201,Braker Hall 226,1
+CVS-0014 01RC-RCT / PHIL-0024 01RC-RCT,570,620,0,0,0,0,1,26,0,Miner Hall 112,Miner Hall 112,0
+CVS-0014 01RD-RCT / PHIL-0024 01RD-RCT,630,680,0,0,0,0,1,23,0,Miner Hall 112,Miner Hall 112,0
+ED-0243 01-LEC,540,720,0,0,0,1,0,22,0,Miner Hall 112,Miner Hall 112,0
+CVS-0014 01RB-RCT / PHIL-0024 01RB-RCT,1080,1130,0,0,0,1,0,25,0,Miner Hall 112,Miner Hall 112,0
+PHIL-0191 02-LEC,540,690,0,1,0,0,0,20,0,Miner Hall 112,Barnum Dana Complex 100 Rabb,1
+CVS-0014 01RA-RCT / PHIL-0024 01RA-RCT,1080,1130,0,1,0,0,0,24,0,Miner Hall 112,Miner Hall 112,0
+LAT-0003 01-LEC / LAT-0113 01-LEC,720,795,0,1,0,1,0,25,0,Miner Hall 112,Olin Language Arts Ctr 007,1
+CLS-0154 01-LEC / PHIL-0154 01-LEC,810,885,0,1,0,1,0,10,0,Miner Hall 112,Barnum Dana Complex LL34,1
+PHIL-0191 03-LEC,900,975,0,1,0,1,0,5,0,Miner Hall 112,Barnum Dana Complex LL34,1
+PHIL-0046 01-LEC / PHIL-0195 01-LEC,990,1065,0,1,0,1,0,12,0,Miner Hall 112,Barnum Dana Complex 104,1
+PHIL-0191 05-LEC,1080,1260,1,0,0,0,0,15,0,Miner Hall 112,Braker Hall 113,1
+CLS-0151 01-LEC / PHIL-0151 01-LEC,540,615,1,0,1,0,0,24,0,Miner Hall 112,Braker Hall 222,1
+PHIL-0131 01-LEC / STS-0131 01-LEC,630,705,1,0,1,0,0,22,1,Miner Hall 112,Braker Hall 118,1
+ENG-0001 07-LEC,900,975,1,0,1,0,0,15,0,Miner Hall 112,574 Boston Avenue 202,1
+ENG-0001 08-LEC,990,1065,1,0,1,0,0,14,0,Miner Hall 112,Miner Hall 112,0
+PHIL-0297 01-LEC,810,930,0,0,0,0,1,8,0,Miner Hall 221,Miner Hall 221,0
+ENG-0006 05-LEC,800,980,0,0,0,1,0,11,0,Miner Hall 221,Braker Hall 225,1
+SOC-0184 01-SEM,810,960,0,0,1,0,0,6,1,Miner Hall 221,Miner Hall 221,0
+ENG-0006 04-LEC,800,980,0,1,0,0,0,12,0,Miner Hall 221,Braker Hall 225,1
+ENG-0002 09-LEC,540,615,0,1,0,1,0,12,0,Miner Hall 221,Miner Hall 221,0
+PHIL-0191 04-LEC,720,795,0,1,0,1,0,6,0,Miner Hall 221,Barnum Dana Complex LL34,1
+MATH-0021 02-LEC,630,705,0,1,0,1,0,39,0,Miner Hall 224,Anderson Wing TTC 211,1
+CVS-0017 01-LEC / PHIL-0045 01-LEC,720,795,0,1,0,1,0,25,0,Miner Hall 224,Barnum Dana Complex 104,1
+PS-0110 01-LEC,810,885,0,1,0,1,0,17,1,Miner Hall 224,Joyce Cummings Center 074,1
+ENG-0068 01-LEC / WGSS-0085 68-LEC,900,975,0,1,0,1,0,32,1,Miner Hall 224,Braker Hall 113,1
+PHIL-0118 01-LEC / STS-0118 01-LEC,990,1065,0,1,0,1,0,19,1,Miner Hall 224,Barnum Dana Complex 216F,1
+HIST-0079 01-LEC,630,705,1,0,1,0,0,34,0,Miner Hall 224,Aidekman Arts Center 012,1
+PHIL-0091 01-LEC / PHIL-0091 NC-LEC,720,795,1,0,1,0,0,29,0,Miner Hall 224,Braker Hall 113,1
+SOC-0050 01-LEC,810,885,1,0,1,0,0,17,1,Miner Hall 224,Miner Hall 224,0
+PHIL-0091 05-LEC,900,975,1,0,1,0,0,19,0,Miner Hall 224,Braker Hall 226,1
+PHIL-0191 01-LEC,660,735,0,0,0,0,1,9,0,Miner Hall 225,Miner Hall 225,0
+HIST-0046 RB-RCT,810,860,0,0,0,0,1,14,0,Miner Hall 225,Miner Hall 225,0
+PS-0011 RA-RCT,1080,1130,0,0,0,1,0,19,1,Miner Hall 225,Miner Hall 225,0
+PHIL-0002 01-LEC,540,615,0,1,0,1,0,11,0,Miner Hall 225,Barnum Dana Complex 204,1
+PHIL-0002 02-LEC,630,705,0,1,0,1,0,15,0,Miner Hall 225,Barnum Dana Complex 200,1
+CLS-0123 01-LEC / CVS-0114 01-LEC / PHIL-0123 01-LEC,810,885,0,1,0,1,0,28,0,Miner Hall 225,Barnum Dana Complex 208,1
+PHIL-0121 01-LEC,900,975,0,1,0,1,0,22,0,Miner Hall 225,Barnum Dana Complex LL08,1
+PHIL-0091 02-LEC,990,1065,0,1,0,1,0,23,0,Miner Hall 225,Barnum Dana Complex 100 Rabb,1
+PHIL-0002 04-LEC,540,615,1,0,1,0,0,12,0,Miner Hall 225,Braker Hall 118,1
+LING-0112 01-LEC / PHIL-0112 01-LEC / PSY-0151 01-LEC,630,705,1,0,1,0,0,22,1,Miner Hall 225,Eaton Hall 370,1
+LING-0103 01-LEC / PHIL-0103 01-LEC,900,975,1,0,1,0,0,13,0,Miner Hall 225,Braker Hall 118,1
+PHIL-0091 03-LEC / PHIL-0191 06-LEC,990,1065,1,0,1,0,0,19,0,Miner Hall 225,Braker Hall 225,1
+EC-0155 01-LEC,720,795,0,1,0,1,0,36,0,Mugar Hall 200,Joyce Cummings Center 140,1
+HIST-0147 01-LEC,900,1040,0,1,0,0,0,20,0,Mugar Hall 235,Cabot Intercultural Ctr 205,1
+HEB-0021 01-LEC,540,590,0,0,0,0,1,6,0,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+SPN-0004 RL-RCT,1035,1075,0,0,0,1,0,10,1,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+POR-0001 RA-RCT,720,760,0,0,1,0,0,10,1,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+POR-0001 RB-RCT,765,805,0,0,1,0,0,10,1,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+SPN-0002 RD-RCT,1035,1075,1,0,0,0,0,10,1,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+SPN-0002 RE-RCT,1080,1120,1,0,0,0,0,10,1,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+HEB-0021 01-LEC,540,615,1,0,1,0,0,6,0,Olin Language Arts Ctr 001,Olin Language Arts Ctr 001,0
+CHNS-0003 D-LEC,570,620,0,0,0,0,1,14,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0021 C-LEC,630,680,0,0,0,0,1,14,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0001 A-LEC,720,770,0,0,0,0,1,15,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+ARB-0001 A-LEC,810,860,0,0,0,0,1,8,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+JPN-0001 C-LEC,930,980,0,0,0,0,1,6,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+MATH-0032 R13-RCT,540,615,0,0,0,1,0,14,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+JPN-0003 C-LEC,1080,1130,0,0,0,1,0,15,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+POR-0011 RA-RCT,720,760,0,0,1,0,0,19,1,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+POR-0011 RB-RCT,765,805,0,0,1,0,0,19,1,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CH-0099 02-LEC,1110,1260,0,1,0,0,0,19,0,Olin Language Arts Ctr 002,Anderson Wing TTC 208,1
+ARB-0003 A-LEC,630,705,0,1,0,1,0,12,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0001 A-LEC,720,795,0,1,0,1,0,15,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 103,1
+HIST-0082 02-LEC / SPN-0091 A-LEC,810,885,0,1,0,1,0,20,1,Olin Language Arts Ctr 002,Cabot Intercultural Ctr 205,1
+SPN-0032 A-LEC,900,975,0,1,0,1,0,17,1,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+JPN-0062 01-LEC,990,1065,0,1,0,1,0,19,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0003 D-LEC,545,620,0,1,1,0,0,14,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+ARB-0003 A-LEC,570,620,1,0,0,0,0,12,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0021 C-LEC,630,705,1,0,1,0,0,14,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 006,1
+SPN-0033 A-LEC,810,885,1,0,1,0,0,17,1,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+JPN-0115 01-LEC,900,975,1,0,1,0,0,20,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+JPN-0001 C-LEC,990,1065,1,0,1,0,0,6,0,Olin Language Arts Ctr 002,Cabot Intercultural Ctr ASEAN,1
+JPN-0003 C-LEC,1080,1155,1,0,1,0,0,15,0,Olin Language Arts Ctr 002,Olin Language Arts Ctr 002,0
+CHNS-0003 F-LEC,570,620,0,0,0,0,1,8,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+CHNS-0021 E-LEC,810,860,0,0,0,0,1,14,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+SPN-0003 G-LEC,870,920,0,0,0,0,1,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+POR-0003 RA-RCT,720,760,0,0,1,0,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+POR-0003 RB-RCT,765,805,0,0,1,0,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+SPN-0022 RD-RCT,990,1030,0,1,0,0,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+SPN-0022 RE-RCT,1035,1075,0,1,0,0,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+CHNS-0003 F-LEC,540,615,0,1,0,1,0,8,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0003 C-LEC,630,680,0,1,0,1,0,16,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0003 E-LEC,810,860,0,1,0,1,0,12,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+SPN-0022 E-LEC,900,975,0,1,0,1,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0004 A-LEC,720,770,0,1,0,1,1,16,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0003 C-LEC,570,620,1,0,0,0,0,16,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0022 B-LEC,630,705,1,0,1,0,0,15,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+CHNS-0021 E-LEC,810,885,1,0,1,0,0,14,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+SPN-0003 G-LEC,900,950,1,0,1,0,0,16,1,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+FR-0021 C-LEC,990,1040,1,0,1,1,0,15,0,Olin Language Arts Ctr 005,Olin Language Arts Ctr 005,0
+CHNS-0021 A-LEC,720,770,0,0,0,0,1,15,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-0001 B-LEC,870,920,0,0,0,0,1,14,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0002 C-LEC,930,980,0,0,0,0,1,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0004 RH-RCT,720,760,0,0,1,0,0,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0004 RJ-RCT,765,805,0,0,1,0,0,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-01/2 01-LEC,630,705,0,1,0,1,0,15,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-0021 A-LEC,720,795,0,1,0,1,0,15,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-0001 B-LEC,810,885,0,1,0,1,0,14,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-0121 B-LEC,900,975,0,1,0,1,0,12,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0021 B-LEC,990,1040,0,1,0,1,0,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-0121 B-LEC,990,1040,1,0,0,0,0,12,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0004 RD-RCT,1080,1130,1,0,0,0,0,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+SPN-0002 C-LEC,900,950,1,0,1,0,0,15,1,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+CHNS-01/2 01-LEC,570,620,1,1,1,0,1,15,0,Olin Language Arts Ctr 006,Olin Language Arts Ctr 006,0
+FR-0003 D-LEC,720,770,0,0,0,0,1,15,0,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+SPN-0003 N-LEC,870,920,0,0,0,0,1,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+SPN-0002 H-LEC,930,980,0,0,0,0,1,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+ILCS-0091 01-LEC / JPN-0091 01-LEC,630,705,0,1,0,1,0,17,0,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+SPN-0022 B-LEC,720,795,0,1,0,1,0,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 002,1
+SPN-0002 H-LEC,990,1040,0,1,0,1,0,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+FMS-0094 01-LEC / ILCS-0092 01-LEC / ILVS-0091 01-LEC,1080,1155,0,1,0,1,0,20,0,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+SPN-0002 G-LEC,570,620,0,1,1,0,1,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+ILCS-0060 01-LEC,630,705,1,0,1,0,0,16,0,Olin Language Arts Ctr 007,Halligan Hall Adv EE Lab 267,1
+RUS-0061 01-LEC,810,885,1,0,1,0,0,17,1,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+FR-0147 A-LEC,900,975,1,0,1,0,0,15,0,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+ITAL-0077 A-LEC,990,1065,1,0,1,0,0,25,0,Olin Language Arts Ctr 007,Olin Language Arts Ctr 007,0
+ILCS-0173 01-LEC / ILVS-0119 01-LEC / JPN-0119 01-LEC / PHIL-0119 01-LEC,1110,1260,0,1,0,0,0,29,0,Olin Language Arts Ctr 011,Barnum Dana Complex 208,1
+FR-0176 A-LEC,540,615,0,1,0,1,0,12,0,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+CST-0094 05-LEC / ILCS-0091 02-LEC / RCD-0094 07-LEC,630,705,0,1,0,1,0,17,1,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+HEB-0061 01-LEC / JS-0087 01-LEC / REL-0023 01-LEC,720,795,0,1,0,1,0,17,1,Olin Language Arts Ctr 011,Cabot Intercultural Ctr 205,1
+SPN-0053 A-LEC,810,885,0,1,0,1,0,17,1,Olin Language Arts Ctr 011,East Hall 016,1
+ILCS-0070 01-LEC / ILVS-0060 01-LEC,900,975,0,1,0,1,0,13,0,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+GER-0070 01-LEC / GER-0170 01-LEC / WGSS-0070 01-LEC,990,1065,0,1,0,1,0,27,1,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+FMS-0063 01-LEC / FR-0075 A-LEC / WGSS-0075 01-LEC,540,615,1,0,1,0,0,30,1,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+SPN-0129 A-LEC,630,705,1,0,1,0,0,17,1,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+SPN-0191 C-LEC,810,885,1,0,1,0,0,17,1,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+JPN-0073 01-LEC,990,1065,1,0,1,0,0,21,0,Olin Language Arts Ctr 011,Olin Language Arts Ctr 011,0
+FR-0004 B-LEC,810,860,0,0,0,0,1,15,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+CS-0004 01-LEC,990,1170,0,0,0,1,0,18,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+FR-0022 A-LEC,540,615,0,1,0,1,0,16,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+AFR-0013 01-LEC / HIST-0013 01-LEC,630,705,0,1,0,1,0,40,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+FR-0001 B-LEC,720,770,0,1,0,1,0,15,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+CHNS-0077 01-LEC,810,885,0,1,0,1,0,24,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+FR-0003 F-LEC,900,950,0,1,0,1,0,16,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+CHNS-0061 01-LEC / CLS-0046 01-LEC,900,975,1,0,1,0,0,22,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+CHNS-0071 01-LEC,990,1065,1,0,1,0,0,22,0,Olin Language Arts Ctr 012,Olin Language Arts Ctr 012,0
+ITAL-0021 RA-RCT,720,760,0,0,1,0,0,10,0,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+SPN-0002 RF-RCT,990,1030,0,1,0,0,0,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+SPN-0002 RG-RCT,1035,1075,0,1,0,0,0,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+FR-0032 B-LEC,630,705,0,1,0,1,0,9,0,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+ITAL-0003 B-LEC,810,860,0,1,0,1,0,10,0,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+SPN-0003 B-LEC,720,770,0,1,0,1,1,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+SPN-0022 RA-RCT,720,760,1,0,0,0,0,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+SPN-0022 RB-RCT,765,805,1,0,0,0,0,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+ITAL-0003 B-LEC,810,860,1,0,0,0,0,10,0,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+POR-0003 A-LEC,630,705,1,0,1,0,0,16,1,Olin Language Arts Ctr 101,Olin Language Arts Ctr 101,0
+ARB-0021 A-LEC,630,680,0,0,0,0,1,13,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+FR-0001 B-LEC,720,770,0,0,0,0,1,15,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+FR-0002 C-LEC,810,860,0,0,0,0,1,15,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0191 A-LEC,630,705,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0031 C-LEC,720,795,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+LST-0023 A-LEC / SPN-0023 A-LEC,810,885,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0030 B-LEC,900,975,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+LING-0145 01-LEC / SPN-0145 A-LEC,990,1065,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0128 B-LEC,1080,1155,0,1,0,1,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+FR-0003 A-LEC,510,560,0,1,0,1,1,13,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+FR-0021 A-LEC,570,620,0,1,1,0,1,13,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+ITAL-0003 RA-RCT,720,760,1,0,0,0,0,8,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+ITAL-0003 RB-RCT,765,805,1,0,0,0,0,11,0,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0021 B-LEC,900,950,1,0,0,0,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0031 A-LEC,630,705,1,0,1,0,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+CH-0124 01-LEC / LAS-0148 01-LEC / SPN-0148 A-LEC,810,885,1,0,1,0,0,18,1,Olin Language Arts Ctr 102,Joyce Cummings Center 265,1
+LAS-0153 01-LEC / SPN-0153 A-LEC,990,1065,1,0,1,0,0,18,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+SPN-0128 A-LEC,1080,1155,1,0,1,0,0,17,1,Olin Language Arts Ctr 102,Olin Language Arts Ctr 102,0
+ARB-0121 01-LEC,570,620,0,0,0,0,1,7,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0001 C-LEC,630,680,0,0,0,0,1,13,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0001 D-LEC,720,770,0,0,0,0,1,10,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0003 B-LEC,810,860,0,0,0,0,1,13,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+SPN-0002 RM-RCT,1035,1075,0,0,0,1,0,16,1,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0021 RE-RCT,720,760,0,0,1,0,0,9,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0021 RF-RCT,765,805,0,0,1,0,0,9,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0022 RE-RCT,990,1030,0,0,1,0,0,7,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+SPN-0004 RK-RCT,1035,1075,0,0,1,0,0,16,1,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0021 RC-RCT,990,1030,0,1,0,0,0,11,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0001 D-LEC,720,795,0,1,0,1,0,10,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 001,1
+FR-0004 B-LEC,810,860,0,1,0,1,0,15,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ITAL-0003 C-LEC,900,950,0,1,0,1,0,12,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0121 01-LEC,545,620,0,1,1,0,0,7,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0021 RA-RCT,720,760,1,0,0,0,0,12,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+FR-0004 RB-RCT,765,805,1,0,0,0,0,9,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ITAL-0003 C-LEC,990,1040,1,0,0,0,0,12,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0001 C-LEC,630,705,1,0,1,0,0,13,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+ARB-0003 B-LEC,810,885,1,0,1,0,0,13,0,Olin Language Arts Ctr 103,Olin Language Arts Ctr 103,0
+JPN-0021 A-LEC,570,620,0,0,0,0,1,9,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+JPN-0001 B-LEC,810,860,0,0,0,0,1,9,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+RUS-0003 A-LEC,870,920,0,0,0,0,1,16,1,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+CHNS-0003 C-LEC,930,980,0,0,0,0,1,16,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+SPN-0002 RN-RCT,765,805,0,0,1,0,0,16,1,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+SPN-0021 RJ-RCT,1035,1075,0,0,1,0,0,16,1,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0001 A-LEC,630,705,0,1,0,1,0,16,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+RUS-0003 A-LEC,810,885,0,1,0,1,0,16,1,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0001 B-LEC,900,975,0,1,0,1,0,10,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0003 B-LEC,990,1065,0,1,0,1,0,14,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+FR-0002 B-LEC,720,770,0,1,0,1,1,15,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+JPN-0021 A-LEC,545,620,0,1,1,0,0,9,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0001 A-LEC,570,620,1,0,0,0,0,16,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+FR-0022 RA-RCT,720,760,1,0,0,0,0,10,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+FR-0022 RB-RCT,765,805,1,0,0,0,0,10,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0001 B-LEC,990,1040,1,0,0,0,0,10,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+GER-0003 B-LEC,1080,1130,1,0,0,0,0,14,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+ARB-0021 A-LEC,630,705,1,0,1,0,0,13,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+JPN-0001 B-LEC,810,885,1,0,1,0,0,9,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+CHNS-0003 C-LEC,900,975,1,0,1,0,0,16,0,Olin Language Arts Ctr 107,Olin Language Arts Ctr 107,0
+EXP-0112 F-LEC,720,810,0,0,0,0,1,7,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+FR-0001 C-LEC,870,920,0,0,0,0,1,14,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+ITAL-0001 C-LEC,930,980,0,0,0,0,1,14,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0022 RF-RCT,720,760,0,0,1,0,0,19,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0022 C-LEC,540,615,0,1,0,1,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0022 A-LEC,630,705,0,1,0,1,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+FR-0003 D-LEC,720,770,0,1,0,1,0,15,0,Olin Language Arts Ctr 108,Cabot Intercultural Ctr ASEAN,1
+FR-0001 C-LEC,810,860,0,1,0,1,0,14,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0121 A-LEC,900,975,0,1,0,1,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+ITAL-0021 A-LEC,990,1065,0,1,0,1,0,10,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 334,1
+SPN-0021 RA-RCT,720,760,1,0,0,0,0,19,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0003 I-LEC,990,1040,1,0,0,0,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+FR-0121 A-LEC,540,615,1,0,1,0,0,14,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+SPN-0022 D-LEC,630,705,1,0,1,0,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 012,1
+ITAL-0001 C-LEC,900,950,1,0,1,0,0,14,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+ITAL-0001 B-LEC,810,860,1,0,1,0,1,16,0,Olin Language Arts Ctr 108,Olin Language Arts Ctr 112,1
+SPN-0021 A-LEC,1080,1130,1,0,1,1,0,17,1,Olin Language Arts Ctr 108,Olin Language Arts Ctr 108,0
+ITAL-0003 A-LEC,930,980,0,0,0,0,1,14,0,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 RG-RCT,720,760,0,0,1,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 RH-RCT,765,805,0,0,1,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0002 RK-RCT,1035,1075,0,0,1,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0002 RL-RCT,1080,1120,0,0,1,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 F-LEC,630,680,0,1,0,1,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+FR-0002 C-LEC,810,860,0,1,0,1,0,15,0,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0004 H-LEC,900,950,0,1,0,1,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+FR-0191 C-LEC,990,1065,0,1,0,1,0,1,0,Olin Language Arts Ctr 109,Joyce Cummings Center 235,1
+SPN-0004 E-LEC,510,560,0,1,0,1,1,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+ITAL-0001 A-LEC,720,770,0,1,0,1,1,14,0,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 D-LEC,570,620,0,1,1,0,1,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 F-LEC,570,620,1,0,0,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0004 RB-RCT,720,760,1,0,0,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0004 RC-RCT,765,805,1,0,0,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0004 H-LEC,990,1040,1,0,0,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+POR-0001 A-LEC,810,885,1,0,1,0,0,16,1,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+ITAL-0003 A-LEC,900,950,1,0,1,0,0,14,0,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+SPN-0021 C-LEC,630,680,1,0,1,0,1,16,1,Olin Language Arts Ctr 109,Cabot Intercultural Ctr 205,1
+FR-0001 E-LEC,1080,1130,1,1,0,1,0,16,0,Olin Language Arts Ctr 109,Olin Language Arts Ctr 109,0
+FR-0003 E-LEC,810,860,0,0,0,0,1,12,0,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0003 I-LEC,990,1040,0,0,1,1,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0004 A-LEC,630,680,0,1,0,1,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0001 D-LEC,900,950,0,1,0,1,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0003 A-LEC,510,560,0,1,0,1,1,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0021 E-LEC,720,770,0,1,0,1,1,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0004 F-LEC,570,620,0,1,1,0,1,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0004 A-LEC,570,620,1,0,0,0,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0004 RA-RCT,720,760,1,0,0,0,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0001 D-LEC,990,1040,1,0,0,0,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+POR-0126 A-LEC,900,975,1,0,1,0,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0003 C-LEC,630,680,1,0,1,0,1,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0003 J-LEC,1080,1130,1,0,1,1,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+SPN-0021 G-LEC,810,860,1,1,0,1,0,16,1,Olin Language Arts Ctr 110,Olin Language Arts Ctr 110,0
+JPN-0001 A-LEC,630,680,0,0,0,0,1,13,0,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 A-LEC,570,620,0,0,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0004 RG-RCT,720,760,0,0,1,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0022 RG-RCT,765,805,0,0,1,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+FR-0002 RC-RCT,1035,1075,0,0,1,0,0,9,0,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+FR-0002 RD-RCT,1080,1120,0,0,1,0,0,4,0,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 B-LEC,630,680,0,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0005 A-LEC,720,795,0,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0142 A-LEC,810,885,0,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0003 O-LEC,900,950,0,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 F-LEC,510,560,0,1,0,1,1,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 B-LEC,570,620,1,0,0,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 RA-RCT,720,760,1,0,0,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 RO-RCT,765,805,1,0,0,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0002 A-LEC,510,560,1,0,1,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+JPN-0001 A-LEC,630,705,1,0,1,0,0,13,0,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0022 F-LEC,900,975,1,0,1,0,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0004 B-LEC,810,860,1,0,1,0,1,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0003 F-LEC,990,1040,1,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+SPN-0001 E-LEC,1080,1130,1,1,0,1,0,14,1,Olin Language Arts Ctr 111,Olin Language Arts Ctr 111,0
+CVS-0186 01-LEC / LST-0146 01-LEC / SPN-0146 A-LEC,480,620,0,0,1,0,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 RH-RCT,720,760,0,0,1,0,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 RJ-RCT,765,805,0,0,1,0,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+FR-0021 B-LEC,630,680,0,1,0,1,0,16,0,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+FR-0031 A-LEC,810,885,0,1,0,1,0,13,0,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0003 K-LEC,510,560,0,1,0,1,1,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 J-LEC,570,620,0,1,0,1,1,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0004 G-LEC,720,770,0,1,0,1,1,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0003 M-LEC,990,1040,0,1,1,1,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+FR-0021 B-LEC,570,620,1,0,0,0,0,16,0,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 RB-RCT,720,760,1,0,0,0,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 RC-RCT,765,805,1,0,0,0,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+FR-0003 F-LEC,990,1040,1,0,0,0,0,16,0,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0002 D-LEC,630,680,1,0,1,0,1,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+SPN-0003 D-LEC,810,860,1,0,1,0,1,16,1,Olin Language Arts Ctr 112,Cabot Intercultural Ctr 205,1
+SPN-0003 H-LEC,930,975,1,0,1,1,0,16,1,Olin Language Arts Ctr 112,Olin Language Arts Ctr 112,0
+RUS-0001 B-LEC,630,680,0,0,0,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0003 L-LEC,720,770,0,0,0,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0004 C-LEC,870,920,0,0,0,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0004 D-LEC,930,980,0,0,0,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0022 RC-RCT,720,760,0,0,1,0,0,10,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0022 RD-RCT,765,805,0,0,1,0,0,10,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0001 G-LEC,630,680,0,1,0,1,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0032 A-LEC,720,795,0,1,0,1,0,17,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0004 C-LEC,810,860,0,1,0,1,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0004 C-LEC,900,950,0,1,0,1,0,13,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0001 A-LEC,510,560,0,1,0,1,1,9,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0001 A-LEC,570,620,0,1,1,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0001 F-LEC,990,1040,0,1,1,1,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0001 G-LEC,570,620,1,0,0,0,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0002 RA-RCT,720,760,1,0,0,0,0,12,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0002 RB-RCT,765,805,1,0,0,0,0,10,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+FR-0004 C-LEC,990,1040,1,0,0,0,0,13,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 101,1
+FR-0178 A-LEC,630,705,1,0,1,0,0,17,0,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0004 D-LEC,900,950,1,0,1,0,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0001 C-LEC,810,860,1,0,1,0,1,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 113,0
+SPN-0003 E-LEC,1080,1130,1,1,0,1,0,17,1,Olin Language Arts Ctr 113,Olin Language Arts Ctr 011,1
+CHNS-0003 B-LEC,630,680,0,0,0,0,1,19,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0001 D-LEC,720,770,0,0,0,0,1,10,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0003 A-LEC,810,860,0,0,0,0,1,16,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0021 B-LEC,870,920,0,0,0,0,1,15,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0003 B-LEC,930,980,0,0,0,0,1,14,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+HEB-0132 01-LEC / ILVS-0132 01-LEC / JS-0132 01-LEC / REL-0186 01-LEC,990,1140,0,0,1,0,0,17,1,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0003 A-LEC,630,705,0,1,0,1,0,13,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0001 D-LEC,720,795,0,1,0,1,0,10,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0021 B-LEC,810,885,0,1,0,1,0,15,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 318,1
+CHNS-0003 E-LEC,900,975,0,1,0,1,0,14,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 218,1
+CHNS-0126 01-LEC,990,1065,0,1,0,1,0,10,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+FR-0002 A-LEC,510,560,0,1,0,1,1,6,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+FR-0003 B-LEC,570,620,0,1,1,0,1,16,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0003 A-LEC,570,620,1,0,0,0,0,13,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+FR-0004 RA-RCT,720,760,1,0,0,0,0,10,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+FR-0021 RB-RCT,765,805,1,0,0,0,0,9,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0003 E-LEC,990,1040,1,0,0,0,0,14,0,Olin Language Arts Ctr 116,Cabot Intercultural Ctr 205,1
+SPN-0022 RC-RCT,1080,1120,1,0,0,0,0,19,1,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+CHNS-0003 B-LEC,630,705,1,0,1,0,0,19,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0003 A-LEC,810,885,1,0,1,0,0,16,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+JPN-0003 B-LEC,900,975,1,0,1,0,0,14,0,Olin Language Arts Ctr 116,Olin Language Arts Ctr 116,0
+HEB-0001 A-LEC,630,680,0,0,0,0,1,12,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+RUS-0001 A-LEC,720,770,0,0,0,0,1,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+JPN-0001 E-LEC,870,920,0,0,0,0,1,11,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+SPN-0021 RK-RCT,1035,1075,0,0,0,1,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+ITAL-0003 RC-RCT,720,760,0,0,1,0,0,7,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+ITAL-0003 RD-RCT,765,805,0,0,1,0,0,9,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+SPN-0021 RE-RCT,990,1030,0,1,0,0,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+SPN-0002 RP-RCT,1035,1075,0,1,0,0,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+RUS-0001 B-LEC,630,705,0,1,0,1,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+RUS-0001 A-LEC,720,795,0,1,0,1,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+JPN-0001 E-LEC,810,885,0,1,0,1,0,11,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 334,1
+FR-0031 B-LEC,900,975,0,1,0,1,0,7,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 001,1
+SPN-0021 RB-RCT,720,760,1,0,0,0,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+SPN-0021 RC-RCT,765,805,1,0,0,0,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+SPN-0021 RD-RCT,1080,1120,1,0,0,0,0,16,1,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+HEB-0001 A-LEC,630,705,1,0,1,0,0,12,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+ITAL-0032 A-LEC,990,1065,1,0,1,0,0,11,0,Olin Language Arts Ctr 218,Olin Language Arts Ctr 218,0
+ARB-0093 01-IND,720,795,0,0,0,1,0,4,0,Olin Language Arts Ctr 301,Olin Language Arts Ctr 301,0
+JPN-0121 01-LEC,630,680,0,0,0,0,1,2,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+ARB-0001 B-LEC,810,860,0,0,0,0,1,11,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+FR-0004 RE-RCT,990,1030,0,0,0,1,0,6,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+FR-0004 RC-RCT,720,760,0,0,1,0,0,9,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+FR-0004 RD-RCT,765,805,0,0,1,0,0,9,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+SPN-0004 RE-RCT,990,1030,0,1,0,0,0,16,1,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+SPN-0004 RF-RCT,1035,1075,0,1,0,0,0,16,1,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+CHNS-0121 A-LEC,630,705,0,1,0,1,0,10,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+ARB-0001 A-LEC,810,885,0,1,0,1,0,8,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 001,1
+GER-0021 B-LEC,900,950,0,1,0,1,0,8,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+GER-0121 01-LEC,570,620,0,1,1,0,1,5,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+CHNS-0121 A-LEC,570,620,1,0,0,0,0,10,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+GER-0021 B-LEC,990,1040,1,0,0,0,0,8,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+JPN-0121 01-LEC,630,705,1,0,1,0,0,2,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+ARB-0001 B-LEC,810,885,1,0,1,0,0,11,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+FR-0021 D-LEC,1080,1130,1,1,0,1,0,6,0,Olin Language Arts Ctr 318,Olin Language Arts Ctr 318,0
+RUS-0121 01-LEC,630,680,0,0,0,0,1,12,1,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+RUS-0021 01-LEC,720,770,0,0,0,0,1,12,1,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+RUS-0021 01-LEC,720,795,0,1,0,1,0,12,1,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+HEB-0121 01-LEC,810,885,0,1,0,1,0,6,0,Olin Language Arts Ctr 334,Mugar Hall 235,1
+GER-0074 01-LEC / GER-0174 01-LEC,540,615,1,0,1,0,0,8,0,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+ILCS-0197 01-LEC,630,705,1,0,1,0,0,6,0,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+GER-0061 01-LEC,810,885,1,0,1,0,0,7,0,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+RUS-0121 01-LEC,990,1065,1,0,1,0,0,12,1,Olin Language Arts Ctr 334,Olin Language Arts Ctr 334,0
+PS-0139 01-LEC,540,690,0,0,0,1,0,15,1,Packard Hall Conference,Packard Hall Conference,0
+PS-0159 01-LEC,810,960,0,0,0,1,0,15,1,Packard Hall Conference,Packard Hall Conference,0
+ENG-0013 02-LEC,540,690,0,0,1,0,0,8,0,Packard Hall Conference,Braker Hall 113,1
+INTR-0197 01-LEC / PS-0198 01-LEC,810,960,0,0,1,0,0,15,1,Packard Hall Conference,Packard Hall Conference,0
+PS-0185 01-LEC,540,690,0,1,0,0,0,15,1,Packard Hall Conference,Packard Hall Conference,0
+ENG-0015 01-LEC,810,960,0,1,0,0,0,7,0,Packard Hall Conference,Paige Hall 007 Garden,1
+PS-0189 01-LEC,1110,1260,0,1,0,0,0,15,1,Packard Hall Conference,Packard Hall Conference,0
+ED-0231 01-LEC,840,960,0,0,0,1,0,6,0,Paige Hall 007 Garden,Paige Hall 007 Garden,0
+ED-0257 03-LEC,960,1080,0,0,0,1,0,6,0,Paige Hall 007 Garden,Paige Hall 007 Garden,0
+ED-0231 02-LEC,840,960,0,0,0,1,0,5,0,Paige Hall Conference 201,Paige Hall Conference 201,0
+ED-0257 01-LEC,1020,1140,0,0,0,1,0,5,0,Paige Hall Conference 201,Paige Hall Conference 201,0
+ED-0207 01-SEM,990,1170,0,1,0,0,0,6,0,Paige Hall Conference 201,Paige Hall Conference 201,0
+ED-0231 04-LEC,840,960,0,0,0,1,0,6,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+ED-0251 01-LEC,1020,1230,0,0,0,1,0,23,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+ED-0110 01-LEC / ED-0113 01-LEC,990,1170,0,0,1,0,0,6,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+ED-0220 01-LEC,720,810,0,1,0,0,0,27,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+BIO-0035 01-LEC,810,885,0,1,0,0,0,56,0,Paige Hall Crane 113,Granoff Music Center 075,1
+ED-0222 01-LEC,990,1110,0,1,0,0,0,15,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+AFR-0022 01-LEC / ENG-0020 01-LEC / ILVS-0020 01-LEC,630,705,0,1,0,1,0,50,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+PS-0118 01-LEC,540,615,1,0,1,0,0,17,1,Paige Hall Crane 113,Paige Hall Crane 113,0
+HAA-0001 01-LEC,630,680,1,0,1,0,0,69,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+HIST-0046 01-LEC,810,885,1,0,1,0,0,28,0,Paige Hall Crane 113,Aidekman Arts Center 012,1
+ANTH-0051 01-LEC / ARCH-0031 01-LEC,900,975,1,0,1,0,0,49,0,Paige Hall Crane 113,Paige Hall Crane 113,0
+CLS-0039 RA-RCT / HIST-0058 RA-RCT / MDVL-0058 RA-RCT,810,860,0,0,0,1,0,41,0,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+ED-0257 02-LEC,960,1080,0,0,0,1,0,5,0,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+ED-0111 01-LEC / ED-0112 01-LEC / ED-0119 01-LEC / STS-0111 01-LEC / STS-0112 01-LEC / STS-0119 01-LEC,990,1155,0,0,1,0,0,19,1,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+ED-0237 01-LEC,810,990,0,1,0,0,0,14,0,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+ED-0237 02-LEC,990,1170,0,1,0,0,0,13,0,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+PS-0144 01-LEC,540,615,0,1,0,1,0,17,1,Paige Hall Terrace 010,Paige Hall Terrace 010,0
+CLS-0075 01-LEC / ILVS-0073 01-LEC,630,705,0,1,0,1,0,50,0,Paige Hall Terrace 010,Sci-Tech Ctr 136,1
+CVS-0181 01-LEC / ENV-0150 01-LEC,810,885,1,0,1,0,0,35,0,Paige Hall Terrace 010,Joyce Cummings Center 435,1
+CLS-0037 01-LEC / CLS-0191 01-LEC / HIST-0050 01-LEC,900,975,1,0,1,0,0,39,0,Paige Hall Terrace 010,Aidekman Arts Center 012,1
+CHEM-0001 RW-RCT,810,860,0,0,0,0,1,25,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0043 RV-RCT,870,920,0,0,0,0,1,19,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0031 01-LEC,630,705,0,0,1,0,1,80,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0002 RF-RCT,510,560,0,1,0,0,0,24,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0003 01-LEC,570,620,0,1,0,0,0,96,0,Pearson Hall 104,Pearson Hall 104,0
+AST-0006 01-LEC / BIO-0006 01-LEC / CHEM-0006 01-LEC,630,705,0,1,0,1,0,196,0,Pearson Hall 104,Granoff Music Center 120,1
+EC-0005 01-LEC,810,885,0,1,0,1,0,201,0,Pearson Hall 104,Cabot Intercultural Ctr ASEAN,1
+EC-0005 02-LEC,900,975,0,1,0,1,0,99,0,Pearson Hall 104,Braker Hall 001,1
+MATH-0165 01-LEC,990,1065,0,1,0,1,0,143,0,Pearson Hall 104,Aidekman Arts Center Cohen Au,1
+CHEM-0011 01-LEC,720,795,0,1,0,1,1,82,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0045 01-LEC,630,680,1,0,0,0,0,69,0,Pearson Hall 104,Pearson Hall 104,0
+CHEM-0001 RB-RCT,1080,1130,1,0,0,0,0,29,0,Pearson Hall 104,Pearson Hall 104,0
+MATH-0032 01-LEC,540,615,1,0,1,0,0,164,0,Pearson Hall 104,Joyce Cummings Center 270,1
+CHEM-0172 01-LEC,810,885,1,0,1,0,0,84,0,Pearson Hall 104,Granoff Music Center 120,1
+CHEM-0001 02-LEC,900,975,1,0,1,0,0,201,0,Pearson Hall 104,Granoff Music Center 120,1
+CS-0160 01-LEC,990,1065,1,0,1,0,0,92,0,Pearson Hall 104,Joyce Cummings Center 270,1
+CHEM-0002 01-LEC,480,530,1,0,1,0,1,198,0,Pearson Hall 104,Granoff Music Center 120,1
+CHEM-0002 RU-RCT,630,680,0,0,0,0,1,34,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0172 RV-RCT,720,770,0,0,0,0,1,33,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0172 RX-RCT,780,830,0,0,0,0,1,18,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0291 01-LEC,900,960,0,0,0,0,1,30,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0002 RQ-RCT,1170,1220,0,0,0,1,0,13,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0281 01-SEM,720,795,0,0,1,0,0,26,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0031 RK-RCT,810,860,0,0,1,0,0,21,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0002 RL-RCT,990,1040,0,0,1,0,0,31,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0001 RM-RCT,1080,1130,0,0,1,0,0,30,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0001 RG-RCT,570,620,0,1,0,0,0,30,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0133 01-LEC,485,560,0,1,0,1,0,11,0,Pearson Hall 106,Granoff Music Center 085,1
+LING-0033 01-LEC / PHIL-0033 01-LEC,630,680,0,1,0,1,0,78,0,Pearson Hall 106,Barnum Dana Complex LL08,1
+CHEM-0176 01-LEC,720,795,0,1,0,1,0,37,0,Pearson Hall 106,Granoff Music Center 271,1
+CHEM-0150 01-LEC,810,885,0,1,0,1,0,29,0,Pearson Hall 106,Granoff Music Center 271,1
+CHEM-0043 RA-RCT,510,560,1,0,0,0,0,29,0,Pearson Hall 106,Pearson Hall 106,0
+LING-0033 01-LEC / PHIL-0033 01-LEC,570,620,1,0,0,0,0,78,0,Pearson Hall 106,Braker Hall 001,1
+CHEM-0033 01-LEC,810,860,1,0,0,0,0,61,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0051 RE-RCT,1080,1130,1,0,0,0,0,28,0,Pearson Hall 106,Pearson Hall 106,0
+CHEM-0147 01-LEC,630,705,1,0,1,0,0,36,0,Pearson Hall 106,Anderson Wing TTC 309,1
+CHEM-0061 01-LEC / CHEM-0161 01-LEC,900,975,1,0,1,0,0,22,0,Pearson Hall 106,Anderson Wing TTC 306,1
+CHEM-0001 RU-RCT,510,560,0,0,0,0,1,22,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0010 03-LEC,570,620,0,0,0,0,1,6,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RV-RCT,630,680,0,0,0,0,1,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RW-RCT,870,920,0,0,0,0,1,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RX-RCT,930,980,0,0,0,0,1,20,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RP-RCT,570,620,0,0,0,1,0,24,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0031 RP-RCT,720,770,0,0,0,1,0,24,0,Pearson Hall 112,Pearson Hall 112,0
+MATH-0034 R03-RCT,810,885,0,0,0,1,0,15,0,Pearson Hall 112,Pearson Hall 112,0
+PHY-0011 RB-RCT,900,950,0,0,0,1,0,28,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0031 RQ-RCT,990,1045,0,0,0,1,0,14,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RR-RCT,1080,1130,0,0,0,1,0,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RS-RCT,1170,1220,0,0,0,1,0,20,0,Pearson Hall 112,Pearson Hall 112,0
+PHY-0012 RD-RCT,570,620,0,0,1,0,0,23,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RK-RCT,810,860,0,0,1,0,0,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0002 RK-RCT,900,950,0,0,1,0,0,19,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RL-RCT,990,1040,0,0,1,0,0,24,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RN-RCT,1170,1220,0,0,1,0,0,18,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 RF-RCT,510,560,0,1,0,0,0,23,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RG-RCT,570,620,0,1,0,0,0,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RH-RCT,630,680,0,1,0,0,0,22,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0002 RG-RCT,810,860,0,1,0,0,0,24,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0011 RF-RCT,900,950,0,1,0,0,0,23,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0063 01-LEC,990,1040,0,1,0,0,0,20,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0011 RH-RCT,1080,1130,0,1,0,0,0,15,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0010 02-LEC,1170,1220,0,1,0,0,0,12,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0002 RA-RCT,570,620,1,0,0,0,0,25,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RB-RCT,810,860,1,0,0,0,0,26,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RC-RCT,900,950,1,0,0,0,0,26,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RD-RCT,990,1040,1,0,0,0,0,26,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0010 01-LEC,1080,1130,1,0,0,0,0,13,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0051 RF-RCT,1170,1220,1,0,0,0,0,24,0,Pearson Hall 112,Pearson Hall 112,0
+CHEM-0001 LFA-LAB / CHEM-0001 LFB-LAB / CHEM-0011 LFA-LAB,510,690,0,0,0,0,1,13,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LFJ-LAB / CHEM-0001 LFK-LAB,800,980,0,0,0,0,1,13,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0002 LDA-LAB / CHEM-0002 LDB-LAB,510,690,0,0,0,1,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LDH-LAB / CHEM-0001 LDJ-LAB,800,980,0,0,0,1,0,13,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0002 LDQ-LAB / CHEM-0002 LDR-LAB,1080,1260,0,0,0,1,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LCA-LAB / CHEM-0001 LCB-LAB / CHEM-0011 LCA-LAB,510,690,0,0,1,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0002 LCH-LAB / CHEM-0002 LCJ-LAB,800,980,0,0,1,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LCQ-LAB / CHEM-0001 LCR-LAB,1080,1260,0,0,1,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0002 LBA-LAB / CHEM-0002 LBB-LAB,510,690,0,1,0,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LBH-LAB / CHEM-0001 LBJ-LAB,800,980,0,1,0,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0002 LBQ-LAB / CHEM-0002 LBR-LAB,1080,1260,0,1,0,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0011 LAH-LAB / CHEM-0011 LAJ-LAB,800,980,1,0,0,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LAQ-LAB / CHEM-0001 LAS-LAB / CHEM-0001 LAT-LAB / CHEM-0011 LAQ-LAB / CHEM-0011 LAR-LAB,1080,1260,1,0,0,0,0,14,0,Pearson Hall 200 - Chem Lab,Pearson Hall 200 - Chem Lab,0
+CHEM-0001 LFC-LAB / CHEM-0001 LFD-LAB,510,690,0,0,0,0,1,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LFH-LAB / CHEM-0001 LFL-LAB,800,980,0,0,0,0,1,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LDC-LAB / CHEM-0001 LDD-LAB,510,690,0,0,0,1,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LDK-LAB / CHEM-0001 LDL-LAB,800,980,0,0,0,1,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0002 LDS-LAB / CHEM-0002 LDT-LAB,1080,1260,0,0,0,1,0,13,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LCC-LAB / CHEM-0001 LCD-LAB,510,690,0,0,1,0,0,13,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0002 LCK-LAB / CHEM-0002 LCL-LAB,800,980,0,0,1,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LCS-LAB / CHEM-0001 LCT-LAB,1080,1260,0,0,1,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LBC-LAB / CHEM-0001 LBD-LAB,510,690,0,1,0,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0001 LBK-LAB / CHEM-0001 LBL-LAB,800,980,0,1,0,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0002 LBS-LAB,1080,1260,0,1,0,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0011 LAK-LAB / CHEM-0011 LAL-LAB,800,980,1,0,0,0,0,14,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0011 LAS-LAB,1080,1260,1,0,0,0,0,0,0,Pearson Hall 201 - Chem Lab,Pearson Hall 201 - Chem Lab,0
+CHEM-0045 LDA-LAB,510,690,0,0,0,1,0,9,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LDB-LAB,800,980,0,0,0,1,0,11,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LDC-LAB,1080,1260,0,0,0,1,0,8,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LCB-LAB,800,980,0,0,1,0,0,7,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LBB-LAB,800,980,0,1,0,0,0,11,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LBC-LAB,1080,1260,0,1,0,0,0,11,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0045 LAC-LAB,1080,1260,1,0,0,0,0,12,0,Pearson Hall 204 - Chem Lab,Pearson Hall 204 - Chem Lab,0
+CHEM-0063 LDA-LAB,510,690,0,0,0,1,0,10,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0063 LDB-LAB,800,980,0,0,0,1,0,10,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LCB-LAB,800,980,0,0,1,0,0,12,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LCC-LAB,1080,1260,0,0,1,0,0,12,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LBA-LAB,510,690,0,1,0,0,0,6,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LBB-LAB,800,980,0,1,0,0,0,8,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LBC-LAB,1080,1260,0,1,0,0,0,12,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0033 LAC-LAB,1080,1260,1,0,0,0,0,11,0,Pearson Hall 207A - Chem Lab,Pearson Hall 207A - Chem Lab,0
+CHEM-0053 LFC-LAB,800,980,0,0,0,0,1,18,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LDC-LAB,800,980,0,0,0,1,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LCA-LAB,510,690,0,0,1,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LCC-LAB,800,980,0,0,1,0,0,22,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LCE-LAB,1080,1260,0,0,1,0,0,22,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LBA-LAB,510,690,0,1,0,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LBC-LAB,800,980,0,1,0,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LBE-LAB,1080,1260,0,1,0,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LAA-LAB,510,690,1,0,0,0,0,23,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LAC-LAB,800,980,1,0,0,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LAE-LAB,1080,1260,1,0,0,0,0,24,0,Pearson Hall 210,Pearson Hall 210,0
+CHEM-0053 LDE-LAB,1080,1260,0,0,0,1,0,23,0,Pearson Hall 210C - Chem Lab,Pearson Hall 210C - Chem Lab,0
+PSY-0031 LE-LAB,540,615,0,0,0,0,1,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0031 LF-LAB,615,690,0,0,0,0,1,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0207 LA-LAB,720,795,0,0,0,0,1,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 02LH-LAB,540,690,0,0,0,1,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0031 LA-LAB,810,885,0,0,0,1,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0031 LB-LAB,885,960,0,0,0,1,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0031 LC-LAB,1110,1185,0,0,0,1,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0031 LD-LAB,1185,1260,0,0,0,1,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 02LE-LAB,540,690,0,0,1,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 02LF-LAB,810,960,0,0,1,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 02LG-LAB,990,1140,0,0,1,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 01LC-LAB,540,690,0,1,0,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 01LD-LAB,810,960,0,1,0,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0110 01-LEC,990,1140,0,1,0,0,0,17,1,Psychology Building 109,Anderson Wing TTC Comp Lab318,1
+PSY-0032 01LA-LAB,540,690,1,0,0,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0032 01LB-LAB,810,960,1,0,0,0,0,13,1,Psychology Building 109,Psychology Building 109,0
+PSY-0181 01-LEC,1110,1260,0,0,0,1,0,17,1,Psychology Building 111,Anderson Wing TTC 210,1
+PSY-0181 02-LEC,1110,1260,0,0,1,0,0,17,1,Psychology Building 111,Eaton Hall 371,1
+PSY-0196 10-LEC,810,960,0,0,1,0,0,17,1,Psychology Building 201,Eaton Hall 171,1
+PSY-0201 01-LEC,900,975,1,0,0,0,0,17,1,Psychology Building 201,Psychology Building 201,0
+PSY-0207 01-LEC,990,1065,1,0,1,0,0,17,1,Psychology Building 201,Psychology Building 201,0
+PSY-0116 01-LEC / PSY-0216 01-SEM,810,960,0,0,0,0,1,17,1,Psychology Building 301,Eaton Hall 215,1
+PSY-0138 01-LEC,810,960,0,0,1,0,0,17,1,Psychology Building 301,Eaton Hall 112,1
+PSY-0233 01-LEC,630,705,0,0,1,0,1,17,1,Psychology Building 301,Psychology Building 301,0
+BIO-0055 RCT-RCT,720,795,0,0,0,0,1,18,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BIO-0050 B-LAB,780,1020,0,0,0,1,0,16,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BIO-0168 01-LEC / BME-0168 01-LEC / CHBE-0168 01-LEC,1080,1290,0,0,0,1,0,20,0,Research Lab Wing TTC 027A,Granoff Music Center 155,1
+BIO-0055 01-LAB,540,720,0,0,1,0,0,18,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BIO-0050 A-LAB,1080,1320,0,0,1,0,0,14,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BIO-0049 B-LAB,510,690,0,1,0,0,0,15,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BIO-0049 A-LAB,510,690,1,0,0,0,0,16,0,Research Lab Wing TTC 027A,Research Lab Wing TTC 027A,0
+BME-0033 L4-LAB,1080,1260,0,0,0,1,0,9,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BME-0175 01-LEC,540,720,0,0,1,0,0,19,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BIO-0196 19-LEC,810,960,0,0,1,0,0,10,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BME-0033 L3-LAB,1080,1260,0,0,1,0,0,16,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BME-0033 L2-LAB,1080,1260,0,1,0,0,0,16,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BME-0033 L1-LAB,1080,1260,1,0,0,0,0,16,0,Research Lab Wing TTC 027E,Research Lab Wing TTC 027E,0
+BIO-0015 LG-LAB,810,990,0,0,0,1,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LO-LAB,1080,1260,0,0,0,1,0,28,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LQ-LAB,540,720,0,0,1,0,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LE-LAB,810,990,0,0,1,0,0,29,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LM-LAB,1080,1260,0,0,1,0,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LC-LAB,810,990,0,1,0,0,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LK-LAB,1080,1260,0,1,0,0,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LA-LAB,810,990,1,0,0,0,0,30,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0015 LI-LAB,1080,1260,1,0,0,0,0,26,0,Research Lab Wing TTC 029A,Research Lab Wing TTC 029A,0
+BIO-0260B B-LEC,600,780,0,0,0,0,1,18,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LH-LAB,810,990,0,0,0,1,0,29,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LP-LAB,1080,1260,0,0,0,1,0,29,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LR-LAB,540,720,0,0,1,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LF-LAB,810,990,0,0,1,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LN-LAB,1080,1260,0,0,1,0,0,29,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LD-LAB,810,990,0,1,0,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LL-LAB,1080,1260,0,1,0,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LB-LAB,810,990,1,0,0,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0015 LJ-LAB,1080,1260,1,0,0,0,0,30,0,Research Lab Wing TTC 029D,Research Lab Wing TTC 029D,0
+BIO-0200 12-SEM,900,990,0,0,1,0,0,1,0,Research Lab Wing TTC 120,Research Lab Wing TTC 120,0
+BIO-0200 07-SEM,780,900,0,0,0,0,1,3,0,Research Lab Wing TTC 223,Research Lab Wing TTC 223,0
+BIO-0200 05-SEM,540,630,0,0,0,1,0,5,0,Research Lab Wing TTC 223,Research Lab Wing TTC 223,0
+BIO-0196 24-LEC / BIO-0246 01-LEC,810,960,0,0,0,1,0,9,0,Research Lab Wing TTC 223,Research Lab Wing TTC 223,0
+BIO-0200 16-SEM,540,660,0,0,0,1,0,2,0,Research Lab Wing TTC 327,Research Lab Wing TTC 327,0
+BIO-0293 01-LEC,720,780,0,0,1,0,0,7,0,Research Lab Wing TTC 327,Research Lab Wing TTC 327,0
+BIO-0200 11-SEM,780,855,0,0,0,0,1,4,0,Research Lab Wing TTC 338,Research Lab Wing TTC 338,0
+BIO-0200 14-SEM,870,960,0,0,1,0,0,3,0,Research Lab Wing TTC 338,Research Lab Wing TTC 338,0
+BIO-0200 13-SEM,840,930,0,0,0,0,1,2,0,Robinson Wing TCC 357,Robinson Wing TCC 357,0
+BIO-0200 17-SEM,840,930,0,0,1,0,0,1,0,Robinson Wing TCC 357,Robinson Wing TCC 357,0
+BIO-0200 06-SEM,930,1050,0,0,1,0,0,8,0,Robinson Wing TCC 357,Robinson Wing TCC 357,0
+BIO-0183 01-LEC,800,980,0,1,0,0,0,8,0,Robinson Wing TCC 357,Granoff Music Center 085,1
+BIO-0200 19-SEM,870,990,1,0,0,0,0,2,0,Robinson Wing TCC 357,Robinson Wing TCC 357,0
+ME-0291 01-LEC,630,705,0,0,0,0,1,52,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+CEE-0292 01-SEM,720,780,0,0,0,0,1,5,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+BIO-0201 01-LEC,900,1020,0,0,0,0,1,45,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+PSY-0032 02-LEC,1110,1260,0,0,0,1,0,17,1,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+PHY-0011 01-LEC,630,705,0,1,0,1,0,129,0,Robinson Wing TTC 253,Pearson Hall 104,1
+PHY-0012 01-LEC,720,795,0,1,0,1,0,103,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+EC-0060 01-LEC,810,885,0,1,0,1,0,146,0,Robinson Wing TTC 253,Joyce Cummings Center 270,1
+PHY-0011 03-LEC,900,975,0,1,0,1,0,97,0,Robinson Wing TTC 253,Granoff Music Center 120,1
+PHY-0011 02-LEC,990,1065,0,1,0,1,0,119,0,Robinson Wing TTC 253,Granoff Music Center 120,1
+BIO-0010 01-LEC / ENV-0010 01-LEC,570,620,0,1,1,0,1,63,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+BIO-0200 01-SEM,510,615,1,0,0,0,0,1,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+PHY-0001 01-LEC,630,705,1,0,1,0,0,107,0,Robinson Wing TTC 253,Aidekman Arts Center Cohen Au,1
+PHY-0001 02-LEC,810,885,1,0,1,0,0,91,0,Robinson Wing TTC 253,Pearson Hall 104,1
+MATH-0042 02-LEC,900,975,1,0,1,0,0,156,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+MATH-0034 01-LEC,990,1065,1,0,1,0,0,154,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+MATH-0034 02-LEC,1080,1155,1,0,1,0,0,107,0,Robinson Wing TTC 253,Robinson Wing TTC 253,0
+PHY-0001 LN-LAB,540,690,0,0,0,1,0,12,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+PHY-0001 LQ-LAB,810,960,0,0,0,1,0,12,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+PHY-0001 LT-LAB,975,1125,0,0,0,1,0,7,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+PHY-0001 LLG-LAB,1140,1290,0,0,0,1,0,11,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+PHY-0001 LLL-LAB,975,1125,0,0,1,0,0,12,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+PHY-0001 LLO-LAB,1140,1290,0,0,1,0,0,8,0,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+BME-0215 LA-LAB / PHY-0031 LA-LAB / PHY-0115 LA-LAB,630,720,1,0,0,0,0,12,1,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+BME-0215 LB-LAB / PHY-0031 LB-LAB / PHY-0115 LB-LAB,810,900,1,0,0,0,0,12,1,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+BME-0215 LC-LAB / PHY-0031 LC-LAB / PHY-0115 LC-LAB,1080,1170,1,0,0,0,0,12,1,Sci-Tech Ctr 120,Sci-Tech Ctr 120,0
+CHBE-0202 01-LEC,990,1065,0,1,0,1,0,3,0,Sci-Tech Ctr 132,Sci-Tech Ctr 132,0
+PSY-0120 01-LEC / PSY-0220 01-SEM,810,960,0,1,0,0,0,17,1,Sci-Tech Ctr 134,Research Lab Wing TTC 338,1
+CHBE-0147 01-LEC,540,615,0,1,0,1,0,8,0,Sci-Tech Ctr 134,Aidekman Arts Center 021,1
+CHBE-0194 01-LEC,630,705,0,1,0,1,0,7,0,Sci-Tech Ctr 134,Research Lab Wing TTC 223,1
+BME-0193 02-LEC,900,975,1,0,1,0,0,15,0,Sci-Tech Ctr 134,Granoff Music Center 075,1
+CHBE-0201 01-LEC,990,1065,1,0,1,0,0,4,0,Sci-Tech Ctr 134,Sci-Tech Ctr 134,0
+PHY-0011 RI-RCT,570,620,0,0,0,1,0,27,0,Sci-Tech Ctr 135,Sci-Tech Ctr 135,0
+PHY-0011 RD-RCT,1080,1130,0,0,0,1,0,28,0,Sci-Tech Ctr 135,Sci-Tech Ctr 135,0
+PHY-0001 RF-RCT,900,950,0,1,0,0,0,21,0,Sci-Tech Ctr 135,Sci-Tech Ctr 135,0
+EC-0060 RB-RCT,1080,1130,0,1,0,0,0,27,0,Sci-Tech Ctr 135,Sci-Tech Ctr 135,0
+CEE-0006 03-LEC / CH-0116 03-LEC,630,705,0,1,0,1,0,30,0,Sci-Tech Ctr 135,Research Lab Wing TTC 029D,1
+BME-0173 01-LEC,720,795,0,1,0,1,0,21,0,Sci-Tech Ctr 135,Research Lab Wing TTC 029D,1
+EN-0001 02-LEC,810,885,0,1,0,1,0,24,0,Sci-Tech Ctr 135,Sci-Tech Ctr 135,0
+CHBE-0175 01-LEC / MSE-0139 01-LEC,990,1065,0,1,0,1,0,27,0,Sci-Tech Ctr 135,Anderson Wing TTC 212,1
+BME-0143 01-LEC,540,615,1,0,1,0,0,18,0,Sci-Tech Ctr 135,Research Lab Wing TTC 120,1
+CEE-0042 01-LEC,630,705,1,0,1,0,0,26,0,Sci-Tech Ctr 135,Anderson Wing TTC 210,1
+CHBE-0109 01-LEC,810,885,1,0,1,0,0,24,0,Sci-Tech Ctr 135,Anderson Wing TTC 309,1
+BME-0006 01-LEC,900,975,1,0,1,0,0,23,0,Sci-Tech Ctr 135,Bromfield-Pearson 007,1
+BME-0169 01-LEC,990,1065,1,0,1,0,0,22,0,Sci-Tech Ctr 135,Anderson Wing TTC 022(Blake,1
+BME-0155 01-LEC,1080,1155,1,0,1,0,0,5,0,Sci-Tech Ctr 135,Research Lab Wing TTC 338,1
+BME-0007 01-LEC,600,720,0,0,0,0,1,9,0,Sci-Tech Ctr 136,Granoff Music Center 038,1
+EN-0001 02-LEC,810,885,0,0,0,0,1,24,0,Sci-Tech Ctr 136,Sci-Tech Ctr 136,0
+CHBE-0010 01-LEC,900,950,0,0,0,0,1,34,0,Sci-Tech Ctr 136,Granoff Music Center 155,1
+BME-0165 01-LEC,1080,1260,0,0,0,1,0,36,0,Sci-Tech Ctr 136,Granoff Music Center 075,1
+BME-0153 01-LEC / CHBE-0164 01-LEC / MSE-0151 01-LEC,540,615,0,1,0,1,0,39,0,Sci-Tech Ctr 136,Aidekman Arts Center 012,1
+CHBE-0022 01-LEC,630,705,0,1,0,1,0,31,0,Sci-Tech Ctr 136,Anderson Wing TTC 306,1
+CS-0136 01-LEC,720,795,0,1,0,1,0,32,0,Sci-Tech Ctr 136,Anderson Wing TTC 306,1
+CHBE-0010 01-LEC,810,885,0,1,0,1,0,34,0,Sci-Tech Ctr 136,Anderson Wing TTC 306,1
+BME-0141 01-LEC,900,975,0,1,0,1,0,44,0,Sci-Tech Ctr 136,Anderson Wing TTC 112(Nelson),1
+BME-0131 01-LEC,990,1065,0,1,0,1,0,33,0,Sci-Tech Ctr 136,Anderson Wing TTC 108(Burden),1
+BME-0291 01-SEM,630,705,1,0,0,0,0,65,0,Sci-Tech Ctr 136,Sci-Tech Ctr 136,0
+CHBE-0291 01-SEM,720,795,1,0,0,0,0,38,0,Sci-Tech Ctr 136,Sci-Tech Ctr 136,0
+BME-0250 01-LEC / EE-0250 01-LEC,1080,1260,1,0,0,0,0,39,0,Sci-Tech Ctr 136,Sci-Tech Ctr 136,0
+BME-0066 01-LEC,540,615,1,0,1,0,0,27,0,Sci-Tech Ctr 136,Anderson Wing TTC 306,1
+CS-0149 01-LEC / EE-0127 01-LEC,810,885,1,0,1,0,0,21,0,Sci-Tech Ctr 136,Anderson Wing TTC 210,1
+CHBE-0159 01-LEC,900,975,1,0,1,0,0,33,0,Sci-Tech Ctr 136,Anderson Wing TTC 309,1
+CHBE-0051 03-LEC,800,980,0,0,0,1,0,12,0,Sci-Tech Ctr 138,Anderson Wing TTC Comp Lab318,1
+CHBE-0051 01-LEC,800,980,0,1,0,0,0,12,0,Sci-Tech Ctr 138,Anderson Wing TTC 022(Blake,1
+BME-0045 L4-LAB,1080,1260,0,0,0,1,0,18,0,Sci-Tech Ctr 252,Sci-Tech Ctr 252,0
+BME-0045 L1-LAB,800,980,0,1,0,0,0,15,0,Sci-Tech Ctr 252,Sci-Tech Ctr 252,0
+BME-0045 L2-LAB,1080,1260,0,1,0,0,0,17,0,Sci-Tech Ctr 252,Sci-Tech Ctr 252,0
+EXP-0070 F-LEC,990,1080,0,0,0,1,0,11,0,Tisch Library 103,Tisch Library 103,0
+HIST-0193 02-LEC / REL-0192 01-LEC,810,960,1,0,0,0,0,15,1,Tisch Library 103,Aidekman Arts Center 021,1
+VMS-0001 01-LEC,540,690,0,0,0,0,1,17,1,Tisch Library 304-Auditorium,Tisch Library 304-Auditorium,0
+EC-0015 04RA-RCT,990,1040,0,1,0,0,0,10,0,Tisch Library 304-Auditorium,Tisch Library 304-Auditorium,0
+HIST-0040 01-LEC / HIST-0240 01-IND,630,705,0,1,0,1,0,48,0,Tisch Library 304-Auditorium,Tisch Library 304-Auditorium,0
+FMS-0086 01-LEC / ILVS-0054 01-LEC / TPS-0022 01-LEC,810,885,0,1,0,1,0,31,1,Tisch Library 304-Auditorium,Tisch Library 304-Auditorium,0
+ARB-0057 01-LEC / FMS-0076 01-LEC / ILCS-0082 01-LEC / ILVS-0087 01-LEC,900,975,0,1,0,1,0,49,0,Tisch Library 304-Auditorium,Cabot Intercultural Ctr ASEAN,1
+ENG-0081 01-LEC / FMS-0087 01-LEC / ILVS-0089 01-LEC,630,705,1,0,1,0,0,68,0,Tisch Library 304-Auditorium,Braker Hall 001,1
+FMS-0001 02-LEC / ILVS-0051 02-LEC / TPS-0020 02-LEC,810,885,1,0,1,0,0,22,1,Tisch Library 304-Auditorium,Tisch Library 304-Auditorium,0
+EE-0193 01-LEC,900,975,1,0,1,0,0,10,0,Tisch Library 304-Auditorium,Joyce Cummings Center 502,1
+ENG-0005 07-LEC,810,960,0,0,1,0,0,11,0,Tisch Library 310,Braker Hall 225,1
+ENG-0001 11-LEC,540,615,0,1,0,1,0,15,0,Tisch Library 310,Tisch Library 310,0
+ENG-0003 03-LEC,630,705,0,1,0,1,0,15,0,Tisch Library 310,Tisch Library 310,0
+ENG-0003 01-LEC,810,885,0,1,0,1,0,15,0,Tisch Library 310,Tisch Library 310,0
+ENG-0291 01-LEC,800,980,1,0,0,0,0,8,0,Tisch Library 310,Tisch Library 310,0
+SPN-0001 B-LEC,630,680,1,0,1,0,1,15,1,Tisch Library 310,Olin Language Arts Ctr 109,1
+VMS-0001 01-LEC,540,690,0,0,0,0,1,17,1,Tisch Library 314,Tisch Library 314,0
+ENG-0291 02-LEC,800,980,0,0,0,1,0,7,0,Tisch Library 314,Tisch Library 314,0
+FMS-0071 01-LEC / ILCS-0080 01-LEC / ILVS-0100 01-LEC,990,1065,0,0,0,1,0,15,0,Tisch Library 314,Tisch Library 314,0
+PS-0011 RB-RCT,1080,1130,0,0,0,1,0,19,1,Tisch Library 314,Tisch Library 314,0
+CVS-0061 RE-RCT / PS-0061 RE-RCT,990,1040,0,0,1,0,0,20,1,Tisch Library 314,Tisch Library 314,0
+CVS-0061 RF-RCT / PS-0061 RF-RCT,1080,1130,0,0,1,0,0,19,1,Tisch Library 314,Tisch Library 314,0
+MATH-0042 R04-RCT,630,705,0,1,0,0,0,20,0,Tisch Library 314,Tisch Library 314,0
+ENG-0005 02-LEC,810,960,0,1,0,0,0,12,0,Tisch Library 314,Paige Hall Crane 113,1
+FMS-0071 01-LEC / ILCS-0080 01-LEC / ILVS-0100 01-LEC,990,1170,0,1,0,0,0,15,0,Tisch Library 314,Tisch Library 314,0
+ENG-0001 35-LEC,720,795,0,1,0,1,0,14,0,Tisch Library 314,Tisch Library 314,0
+CVS-0061 RA-RCT / PS-0061 RA-RCT,990,1040,1,0,0,0,0,20,1,Tisch Library 314,Tisch Library 314,0
+ENG-0001 24-LEC,900,975,1,0,1,0,0,12,0,Tisch Library 314,Tisch Library 314,0
+SPN-0002 E-LEC,810,860,1,0,1,0,1,17,1,Tisch Library 314,Olin Language Arts Ctr 108,1
+VMS-0001 01-LEC,540,690,0,0,0,0,1,17,1,Tisch Library 316,Tisch Library 316,0
+CLS-0172 01-LEC,810,960,0,0,0,1,0,13,0,Tisch Library 316,Tisch Library 316,0
+EC-0015 03RA-RCT,990,1045,0,0,0,1,0,24,0,Tisch Library 316,Tisch Library 316,0
+CLS-0041 RC-RCT / CVS-0018 RC-RCT / PHIL-0041 RC-RCT / PS-0041 RC-RCT,1080,1130,0,0,0,1,0,19,1,Tisch Library 316,Tisch Library 316,0
+EC-0008 RB-RCT,990,1040,0,1,0,0,0,24,0,Tisch Library 316,Tisch Library 316,0
+EXP-0012 F-LEC,1080,1230,0,1,0,0,0,14,0,Tisch Library 316,Tisch Library 316,0
+EN-0001 06-LEC,540,615,0,1,0,1,0,20,0,Tisch Library 316,Tisch Library 316,0
+HAA-0061 01-LEC / HAA-0161 01-LEC,630,705,0,1,0,1,0,26,0,Tisch Library 316,Lincoln-Filene Ctr 201,1
+HIST-0063 01-LEC,720,795,0,1,0,1,0,23,0,Tisch Library 316,Barnum Dana Complex 216F,1
+PSY-0212 01-LEC,540,615,1,0,1,0,0,17,1,Tisch Library 316,Tisch Library 316,0
+AFR-0092 01-LEC / AMER-0094 01-LEC / CST-0094 01-LEC / RCD-0094 05-LEC,810,885,1,0,1,0,0,26,1,Tisch Library 316,Tisch Library 316,0
+HIST-0082 01-LEC,900,975,1,0,1,0,0,25,0,Tisch Library 316,Granoff Music Center 155,1
+ENG-0008 01-LEC / ENV-0095 01-LEC,990,1065,1,0,1,0,0,13,0,Tisch Library 316,Braker Hall 001,1
+UEP-0245 01-SEM,870,1035,0,0,0,0,1,6,1,Tisch Library Data Lab,Tisch Library Data Lab,0
+ENV-0170 RA-RCT,990,1155,0,0,0,1,0,23,0,Tisch Library Data Lab,Tisch Library Data Lab,0
+GIS-0202 01-LEC,810,960,0,0,1,0,0,22,0,Tisch Library Data Lab,Sci-Tech Ctr 136,1
+ENV-0170 01-LEC,990,1065,0,1,0,0,0,23,0,Tisch Library Data Lab,Robinson Wing TCC 357,1
+GIS-0201 01-LEC / LEAD-0275 01-LEC,720,795,0,1,0,1,0,28,0,Tisch Library Data Lab,Tisch Library Data Lab,0
+CVS-0148 01-LEC / PS-0103 01-LEC,810,885,0,1,0,1,0,25,1,Tisch Library Data Lab,Tisch Library Data Lab,0
+ENV-0107 01-LEC / GIS-0101 01-LEC,810,960,1,0,0,0,0,23,0,Tisch Library Data Lab,Joyce Cummings Center 235,1
+BIO-0196 22-LEC,630,705,1,0,1,0,0,8,0,Tisch Library Data Lab,Tisch Library Data Lab,0
+PE-0042 A-LEC,630,705,0,1,0,1,0,15,0,Tisch Sports Multi-Purpose,Tisch Sports Multi-Purpose,0
+PE-0006 F-LEC,720,795,0,1,0,1,0,28,0,Tisch Sports Multi-Purpose,Tisch Sports Multi-Purpose,0
+PE-0006 D-LEC,810,885,0,1,0,1,0,21,0,Tisch Sports Multi-Purpose,Tisch Sports Multi-Purpose,0
+PE-0006 G-LEC,630,705,1,0,1,0,0,31,0,Tisch Sports Multi-Purpose,Tisch Sports Multi-Purpose,0
