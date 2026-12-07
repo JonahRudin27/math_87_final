@@ -1,0 +1,122 @@
+meet_id,course,class_no,start_min,end_min,mo,tu,we,th,fr,class_size,old_room,new_room,moved
+1,MATH-0032,83766,630,705,1,0,1,0,0,245,Cabot Center ASEAN,Cabot Center ASEAN,0
+2,MATH-0032,83820,1170,1245,0,0,0,1,0,15,Joyce Cummings Center (JCC) 180,Barnum Hall 200,1
+3,MATH-0135,81726,540,615,1,0,1,0,0,24,Joyce Cummings Center (JCC) 140,Joyce Cummings Center (JCC) 140,0
+4,MATH-0135,83750,570,620,0,0,0,0,1,25,Joyce Cummings Center (JCC) 260,Joyce Cummings Center (JCC) 260,0
+5,MATH-0165,83053,990,1065,0,1,0,1,0,143,Pearson Chemical Laboratory 104,Cabot Center ASEAN,1
+6,MATH-0165,83281,630,680,0,0,0,0,1,29,Joyce Cummings Center (JCC) 502,Joyce Cummings Center (JCC) 502,0
+7,MATH-0051,81376,810,885,1,0,1,0,0,143,Cabot Center ASEAN,Cabot Center ASEAN,0
+8,MATH-0051,81721,1080,1155,0,1,0,0,0,6,Joyce Cummings Center (JCC) 502,Dowling Hall 701A,1
+9,MATH-0136,81381,540,615,1,0,1,0,0,35,Tsungming Tu Complex (TTC) 206,Tsungming Tu Complex (TTC) 206,0
+10,MATH-0165,83282,720,770,0,0,0,0,1,29,Joyce Cummings Center (JCC) 502,Barnum Hall 104,1
+11,MATH-0051,81719,900,975,0,0,0,1,0,17,Eaton Hall 171,Eaton Hall 171,0
+12,MATH-0165,83280,570,620,0,0,0,0,1,28,Joyce Cummings Center (JCC) 610,Joyce Cummings Center (JCC) 610,0
+13,MATH-0155,82257,1080,1155,1,0,1,0,0,15,Joyce Cummings Center (JCC) 280,Olin Center 002,1
+14,MATH-0165,86000,810,860,0,0,0,0,1,28,Joyce Cummings Center (JCC) 302,Eaton Hall 201,1
+15,MATH-0065,83257,900,975,1,0,1,0,0,30,Joyce Cummings Center (JCC) 140,Braker Hall 226,1
+16,MATH-0061,81744,570,620,1,0,1,0,1,24,Joyce Cummings Center (JCC) 160,,1
+17,MATH-0042,82234,900,975,1,0,1,0,0,156,Tsungming Tu Complex (TTC) 253,Cabot Center ASEAN,1
+18,MATH-0042,81709,990,1065,0,0,0,1,0,20,Aidekman Arts Center 013,Granoff Music Center 155,1
+19,MATH-0042,81706,1080,1155,0,0,0,1,0,18,Eaton Hall 371,Braker Hall 226,1
+20,MATH-0051,83250,990,1065,0,0,0,1,0,14,Joyce Cummings Center (JCC) 502,Olin Center 006,1
+21,MATH-0145,81896,540,615,0,1,0,1,0,18,Tsungming Tu Complex (TTC) 309,Tsungming Tu Complex (TTC) 309,0
+22,MATH-0145,83846,630,680,0,0,0,0,1,26,Tsungming Tu Complex (TTC) 312,Tsungming Tu Complex (TTC) 312,0
+23,MATH-0165,83283,810,860,0,0,0,0,1,29,Joyce Cummings Center (JCC) 502,Paige Hall Terrace Room 010,1
+24,MATH-0032,83830,630,705,0,0,0,0,1,15,Eaton Hall 371,Eaton Hall 371,0
+25,MATH-0191,82186,810,885,0,1,0,1,0,94,Joyce Cummings Center (JCC) 270,Granoff Music Center 120,1
+26,MATH-0191,82189,900,975,0,0,1,0,0,21,Lane Hall 100A,Barnum Hall 100 (Rabb),1
+27,MATH-0153,81897,900,975,1,0,1,0,0,22,Joyce Cummings Center (JCC) 614,Tisch Library Data Lab,1
+28,MATH-0042,81701,540,615,1,0,1,0,0,220,Barnum Hall LL08,Barnum Hall LL08,0
+29,MATH-0042,83276,540,615,0,1,0,0,0,20,Eaton Hall 170,Eaton Hall 170,0
+30,MATH-0191,82191,1080,1155,0,0,1,0,0,12,Tsungming Tu Complex (TTC) 211,Braker Hall 225,1
+31,MATH-0032,83765,540,615,1,0,1,0,0,164,Pearson Chemical Laboratory 104,Pearson Chemical Laboratory 104,0
+32,MATH-0032,83770,630,705,0,0,0,0,1,15,CLIC (574 Boston Ave) 204,CLIC (574 Boston Ave) 204,0
+33,MATH-0042,81708,720,795,0,0,0,1,0,20,Joyce Cummings Center (JCC) 076,,1
+34,MATH-0087,81728,810,885,1,0,1,0,0,34,Joyce Cummings Center (JCC) 140,Granoff Music Center 075,1
+35,MATH-0065,83255,990,1065,0,1,0,1,0,30,Joyce Cummings Center (JCC) 160,Braker Hall 001,1
+36,MATH-0145,83848,720,770,0,0,0,0,1,17,Eaton Hall 225,Miner Hall 224,1
+37,MATH-0032,83807,720,795,0,0,0,0,1,14,Bromfield-Pearson 007,Bromfield-Pearson 007,0
+38,MATH-0042,81713,540,615,0,0,0,1,0,19,Joyce Cummings Center (JCC) 502,Joyce Cummings Center (JCC) 502,0
+39,MATH-0134,85572,810,885,1,0,1,0,0,12,Joyce Cummings Center (JCC) 265,Miner Hall 225,1
+40,MATH-0134,85573,570,620,0,0,0,0,1,12,Joyce Cummings Center (JCC) 265,Joyce Cummings Center (JCC) 265,0
+41,MATH-0032,83787,540,615,0,0,0,1,0,14,Olin Center 002,Olin Center 002,0
+42,MATH-0051,81718,810,885,0,1,0,0,0,18,Eaton Hall 370,Paige Hall Crane Room 113,1
+43,MATH-0034,81891,1080,1155,1,0,1,0,0,107,Tsungming Tu Complex (TTC) 253,Braker Hall 001,1
+44,MATH-0034,81893,630,705,0,0,0,0,1,15,Bromfield-Pearson 006,Joyce Cummings Center (JCC) 201,1
+45,MATH-0135,84227,720,795,0,1,0,1,0,11,Braker Hall 223,Miner Hall 225,1
+46,MATH-0042,81705,630,705,0,1,0,0,0,20,Tisch Library 314,Tisch Library 314,0
+47,MATH-0034,81373,990,1065,1,0,1,0,0,154,Tsungming Tu Complex (TTC) 253,Cabot Center ASEAN,1
+48,MATH-0034,81699,1080,1155,0,0,0,1,0,10,Eaton Hall 112,Granoff Music Center 252,1
+49,MATH-0032,83815,1170,1245,0,0,0,1,0,9,Joyce Cummings Center (JCC) 260,Granoff Music Center 271,1
+50,MATH-0063,83117,630,705,0,1,0,1,0,14,Joyce Cummings Center (JCC) 140,Granoff Music Center 075,1
+51,MATH-0021,81370,630,705,0,1,0,1,0,39,Miner Hall 224,Cabot Center 205,1
+52,MATH-0051,83252,1170,1245,0,0,0,1,0,6,Joyce Cummings Center (JCC) 280,East Hall 015,1
+53,MATH-0051,81716,630,705,0,1,0,0,0,20,Bromfield-Pearson 003,Tsungming Tu Complex (TTC) 022 (Blake),1
+54,MATH-0034,81689,720,795,0,0,0,1,0,14,Bromfield-Pearson 006,Eaton Hall 112,1
+55,MATH-0042,81702,540,615,0,0,0,1,0,19,Eaton Hall 273,Eaton Hall 273,0
+56,MATH-0191,82188,810,885,0,0,1,0,0,30,Tsungming Tu Complex (TTC) 206,Olin Center 012,1
+57,MATH-0051,83251,1080,1155,0,0,0,1,0,9,Eaton Hall 215,Olin Center 101,1
+58,MATH-0042,81704,540,615,0,1,0,0,0,19,Eaton Hall 171,Eaton Hall 171,0
+59,MATH-0032,83767,540,615,0,0,0,1,0,15,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+60,MATH-0042,82237,990,1065,0,1,0,0,0,20,Bromfield-Pearson 007,Granoff Music Center 085,1
+61,MATH-0166,84281,990,1065,1,0,1,0,0,56,Joyce Cummings Center (JCC) 180,Barnum Hall 104,1
+62,MATH-0125,82482,990,1065,0,1,0,1,0,18,Joyce Cummings Center (JCC) 614,Eaton Hall 273,1
+63,MATH-0146,82780,810,885,1,0,1,0,0,11,Joyce Cummings Center (JCC) 160,Miner Hall 112,1
+64,MATH-0070,81729,810,885,0,1,0,1,0,142,Cabot Center ASEAN,Cabot Center ASEAN,0
+65,MATH-0070,81978,810,885,0,0,0,0,1,5,Eaton Hall 273,Miner Hall 112,1
+66,MATH-0032,83829,540,615,0,0,0,1,0,15,Eaton Hall 371,Eaton Hall 371,0
+67,MATH-0042,82236,900,975,0,0,0,1,0,20,Eaton Hall 370,Eaton Hall 370,0
+68,MATH-0145,81725,630,705,0,1,0,1,0,25,Joyce Cummings Center (JCC) 265,Miner Hall 224,1
+69,MATH-0042,81714,990,1065,0,1,0,0,0,20,Eaton Hall 273,Braker Hall 225,1
+70,MATH-0032,83769,1080,1155,0,0,0,1,0,15,Joyce Cummings Center (JCC) 502,East Hall 015,1
+71,MATH-0070,81736,1080,1155,0,0,0,1,0,17,Eaton Hall 211,Cabot Center 205,1
+72,MATH-0021,81369,990,1065,1,0,1,0,0,42,Joyce Cummings Center (JCC) 265,Cabot Center 205,1
+73,MATH-0034,83038,540,615,0,0,0,1,0,16,Eaton Hall 170,Eaton Hall 170,0
+74,MATH-0070,81730,540,615,0,0,0,0,1,17,Joyce Cummings Center (JCC) 502,Joyce Cummings Center (JCC) 502,0
+75,MATH-0135,84416,630,680,0,0,0,0,1,10,Tsungming Tu Complex (TTC) 306,Joyce Cummings Center (JCC) 220,1
+76,MATH-0032,83785,720,795,0,0,0,0,1,15,Joyce Cummings Center (JCC) 074,Miner Hall 112,1
+77,MATH-0034,81688,720,795,0,0,0,1,0,14,Eaton Hall 171,Eaton Hall 171,0
+78,MATH-0032,83826,630,705,0,0,0,0,1,16,Joyce Cummings Center (JCC) 610,Joyce Cummings Center (JCC) 610,0
+79,MATH-0034,84019,990,1065,0,0,0,1,0,15,Bromfield-Pearson 007,Tisch Library Data Lab,1
+80,MATH-0034,81698,810,885,0,0,0,0,1,13,Eaton Hall 370,Miner Hall 224,1
+81,MATH-0042,81711,540,615,0,0,0,1,0,20,Eaton Hall 171,Eaton Hall 171,0
+82,MATH-0032,83782,630,705,0,0,0,0,1,16,Tsungming Tu Complex (TTC) 208,Tsungming Tu Complex (TTC) 208,0
+83,MATH-0034,81691,900,975,0,0,0,1,0,14,Eaton Hall 273,Olin Center 007,1
+84,MATH-0042,83278,1170,1245,0,1,0,0,0,10,Joyce Cummings Center (JCC) 502,Cabot Center ASEAN,1
+85,MATH-0070,81733,630,705,0,0,0,0,1,19,Eaton Hall 171,Joyce Cummings Center (JCC) 301,1
+86,MATH-0185,83514,900,975,0,1,0,1,0,9,Joyce Cummings Center (JCC) 260,East Hall 016,1
+87,MATH-0166,85480,1080,1130,0,1,0,0,0,18,Eaton Hall 215,Olin Center 116,1
+88,MATH-0015,83507,1080,1155,1,0,1,0,0,29,Joyce Cummings Center (JCC) 502,Cabot Center 205,1
+89,MATH-0034,81700,540,615,0,0,0,0,1,13,Bromfield-Pearson 002,Bromfield-Pearson 002,0
+90,MATH-0123,81379,540,615,0,1,0,1,0,26,Braker Hall 222,Braker Hall 222,0
+91,MATH-0032,83806,540,615,0,0,0,0,1,14,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+92,MATH-0042,83279,990,1065,0,0,0,1,0,19,Eaton Hall 370,Barnum Hall 216F,1
+93,MATH-0042,81710,900,975,0,0,0,1,0,19,Joyce Cummings Center (JCC) 502,Tsungming Tu Complex (TTC) 212,1
+94,MATH-0128,83512,810,885,0,1,0,1,0,25,Joyce Cummings Center (JCC) 260,Joyce Cummings Center (JCC) 260,0
+95,MATH-0191,82190,990,1065,0,0,1,0,0,29,Joyce Cummings Center (JCC) 302,Braker Hall 222,1
+96,MATH-0032,83824,540,615,0,0,0,1,0,15,Joyce Cummings Center (JCC) 076,Joyce Cummings Center (JCC) 076,0
+97,MATH-0032,83783,1080,1155,0,0,0,1,0,14,Braker Hall 118,Miner Hall 224,1
+98,MATH-0002,81909,1080,1130,0,1,0,0,0,20,Eaton Hall 171,Tsungming Tu Complex (TTC) 022 (Blake),1
+99,MATH-0032,83811,990,1065,0,0,0,1,0,14,Eaton Hall 273,Granoff Music Center 038,1
+100,MATH-0034,81692,720,795,0,0,0,1,0,16,Bromfield-Pearson 002,Braker Hall 225,1
+101,MATH-0190,83266,810,885,1,0,1,0,0,4,Tsungming Tu Complex (TTC) 312,Cabot Center 205,1
+102,MATH-0034,81892,1170,1245,0,0,0,1,0,2,Joyce Cummings Center (JCC) 265,Granoff Music Center 038,1
+103,MATH-0051,81715,540,615,0,0,0,1,0,18,Eaton Hall 225,Eaton Hall 225,0
+104,MATH-0070,81732,540,615,0,0,0,0,1,8,Eaton Hall 171,Eaton Hall 171,0
+105,MATH-0032,83768,810,885,0,0,0,0,1,14,Bromfield-Pearson 003,Bromfield-Pearson 003,0
+106,MATH-0002,81908,1020,1070,1,0,0,0,0,20,Bromfield-Pearson 003,Joyce Cummings Center (JCC) 201,1
+107,MATH-0070,81737,1170,1245,0,0,0,1,0,10,Joyce Cummings Center (JCC) 502,Cabot Center 205,1
+108,MATH-0051,81720,990,1065,0,1,0,0,0,15,Eaton Hall 170,Eaton Hall 170,0
+109,MATH-0032,83818,990,1065,0,0,0,1,0,16,Halligan Hall 169,Cabot Center 205,1
+110,MATH-0032,83784,540,615,0,0,0,0,1,13,Joyce Cummings Center (JCC) 074,Joyce Cummings Center (JCC) 074,0
+111,MATH-0019,81368,720,795,0,1,0,1,0,39,Joyce Cummings Center (JCC) 280,Paige Hall Terrace Room 010,1
+112,MATH-0190,83267,540,615,0,1,0,1,0,18,Tsungming Tu Complex (TTC) 112 (Nelson),Tsungming Tu Complex (TTC) 112 (Nelson),0
+113,MATH-0042,82092,720,795,0,1,0,0,0,20,Joyce Cummings Center (JCC) 502,Joyce Cummings Center (JCC) 502,0
+114,MATH-0061,81740,630,680,1,0,1,0,1,35,Joyce Cummings Center (JCC) 160,Cabot Center 205,1
+115,MATH-0042,81707,540,615,0,1,0,0,0,19,Joyce Cummings Center (JCC) 502,Joyce Cummings Center (JCC) 502,0
+116,MATH-0042,83277,1080,1155,0,1,0,0,0,20,Halligan Hall 169,,1
+117,MATH-0032,83781,810,885,0,0,0,0,1,16,Eaton Hall 170,Aidekman Arts Center 1,1
+118,MATH-0070,81735,990,1065,0,0,0,1,0,17,Tsungming Tu Complex (TTC) 112 (Nelson),Olin Center 007,1
+119,MATH-0034,81696,810,885,0,0,0,0,1,13,CLIC (574 Boston Ave) 206,CLIC (574 Boston Ave) 206,0
+120,MATH-0034,84020,1080,1155,0,0,0,1,0,16,Bromfield-Pearson 006,Bromfield-Pearson 006,0
+121,MATH-0034,81694,1080,1155,0,0,0,1,0,13,CLIC (574 Boston Ave) 206,CLIC (574 Boston Ave) 206,0
